@@ -2,7 +2,7 @@
 
 Pre-requisites: installed plugin **region_type_plugin_com_jk64_report_google_map v0.4** *(yet to be released)*
 
-1. Add a JK64 Report Google Map plugin region to a page
+1. Add a **JK64 Report Google Map** plugin region to a page
 
 2. Give the region a static id, e.g. `mymap`
 
