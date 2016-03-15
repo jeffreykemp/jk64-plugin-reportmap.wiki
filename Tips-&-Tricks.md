@@ -20,7 +20,7 @@ Pre-requisites: installed plugin **region_type_plugin_com_jk64_report_google_map
 
    Code =
 
-       var trafficLayer = new google.maps.TrafficLayer();
-       trafficLayer.setMap(this.data.map);
+           var trafficLayer = new google.maps.TrafficLayer();
+           trafficLayer.setMap(this.data.map);
 
    Fire On Page Load = **No**
