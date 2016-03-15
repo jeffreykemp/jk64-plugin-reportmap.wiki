@@ -1,6 +1,6 @@
-# Add a Traffic Layer to a map
+# Add a Layer to a map
 
-This overlays the Google Maps Traffic Layer on the map, e.g. red lines where traffic is currently heavy.
+This overlays the Google Maps **Traffic Layer** or **Transit Layer** on the map, e.g. red lines where traffic is currently heavy, and/or the public transport routes.
 
 ## Pre-requisites:
 
@@ -25,9 +25,14 @@ This overlays the Google Maps Traffic Layer on the map, e.g. red lines where tra
 
    Action = **Execute Javascript Code**
 
-   Code =
+   Code (for traffic layer) =
 
-           var trafficLayer = new google.maps.TrafficLayer();
-           trafficLayer.setMap(this.data.map);
+           var lyr = new google.maps.TrafficLayer();
+           lyr.setMap(this.data.map);
+
+   Code (for transit layer) =
+
+           var lyr = new google.maps.TransitLayer();
+           lyr.setMap(this.data.map);
 
    Fire On Page Load = **No**
