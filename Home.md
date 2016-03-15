@@ -1,4 +1,4 @@
-# Welcome to the jk64-plugin-reportmap wiki!
+Welcome to the jk64-plugin-reportmap wiki!
 
 ## Useful links:
 
