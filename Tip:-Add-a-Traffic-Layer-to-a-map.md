@@ -1,6 +1,11 @@
 **Add a Traffic Layer to a map**
 
-Pre-requisites: installed plugin **region_type_plugin_com_jk64_report_google_map v0.4** *(yet to be released)*
+This overlays the Google Maps Traffic Layer on the map, e.g. red lines where traffic is currently heavy.
+
+Pre-requisites:
+
+* You have installed plugin **region_type_plugin_com_jk64_report_google_map v0.4** *(yet to be released)* to the application
+* You have set a valid Google API Key
 
 1. Add a **JK64 Report Google Map** plugin region to a page
 
