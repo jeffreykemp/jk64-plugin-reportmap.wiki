@@ -1,5 +1,10 @@
 Welcome to the jk64-plugin-reportmap wiki!
 
+## Plugin Reference
+
+* [[Plugin Attributes|plugin-attributes-reference]]
+* [[Plugin Events|plugin-events-reference]]
+
 ## Useful links:
 
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
