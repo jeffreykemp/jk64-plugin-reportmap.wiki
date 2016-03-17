@@ -2,7 +2,7 @@ Welcome to the jk64-plugin-reportmap wiki!
 
 ## Plugin Reference
 
-* [[SQL Query samples|plugin-sql-query]]
+* [[SQL Query samples|SQL-Query-Samples]]
 * [[Plugin Attributes|plugin-attributes-reference]]
 * [[Plugin Events|plugin-events-reference]]
 * [[Version History|plugin-version-history]]
