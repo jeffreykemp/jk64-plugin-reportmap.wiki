@@ -39,6 +39,6 @@
 
 *Population map (show circles instead of pins):* **new in version 0.4**
 
-    SELECT lat, lng, name, id, info, '' AS icon,
+    SELECT lat, lng, name, id, '' AS info, '' AS icon,
            radius_km, '#cc0000' AS color, '0.05' as transparency
     FROM mydata;
