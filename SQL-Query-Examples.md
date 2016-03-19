@@ -1,5 +1,9 @@
 *Basic query:*
 
+    SELECT lat, lng, name, id FROM mydata;
+
+*Add some popup info (HTML content allowed) when the user clicks a point:*
+
     SELECT lat, lng, name, id, info FROM mydata;
 
 *Show each point with a selected icon:*
@@ -42,3 +46,5 @@
     SELECT lat, lng, name, id, '' AS info, '' AS icon,
            radius_km, '#cc0000' AS color, '0.05' as transparency
     FROM mydata;
+
+  Note: the last two columns (color and transparency) are optional.
