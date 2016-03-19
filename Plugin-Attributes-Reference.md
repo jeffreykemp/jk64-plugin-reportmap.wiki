@@ -6,7 +6,7 @@
 
 ## Component-level Attributes
 
-* **SQL Query**
+* **SQL Query** - refer to [[SQL Query examples|SQL-query-examples]]
 
 * **Min. Map Height**
 
