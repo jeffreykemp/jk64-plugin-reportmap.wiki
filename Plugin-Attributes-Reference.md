@@ -48,6 +48,14 @@
 
    Leave blank to allow geocoding to find any place on earth. Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country.
 
+* **Map Style**
+
+   Change the default map style. Easiest way is to copy one from a site like <https://snazzymaps.com/>.
+
+* **Address Item**
+
+   Google API Key required. When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here.
+
 * **Number of Rows**
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
