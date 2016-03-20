@@ -8,7 +8,7 @@ This overlays a Google Maps Layer on the map, e.g.
 
 ## Pre-requisites:
 
-* You have installed plugin **region_type_plugin_com_jk64_report_google_map v0.4** *(yet to be released)* to the application
+* You have installed plugin **region_type_plugin_com_jk64_report_google_map** to the application
 * You have set a valid Google API Key
 
 ## Instructions:
