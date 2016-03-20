@@ -59,3 +59,8 @@
 * **Number of Rows**
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
+
+## Geocode Search
+
+In this example, we have a Country list (which is used to set the Country attribute), a Search field (which is set on the Geocode Item attribute) and an Address item (which is set on the Address Item attribute).
+
