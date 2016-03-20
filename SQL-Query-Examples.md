@@ -41,7 +41,7 @@
               ,tol   => 0.0001 /*metres*/
               ,unit  => 'unit=KM') < :P1_RADIUS)
 
-*Population map (show circles instead of pins):* **new in version 0.4**
+*Population map (show circles instead of pins):*
 
     SELECT lat, lng, name, id, '' AS info, '' AS icon,
            radius_km, '#cc0000' AS color, '0.05' as transparency
