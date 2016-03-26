@@ -48,3 +48,11 @@
     FROM mydata;
 
   Note: the last two columns (color and transparency) are optional.
+
+*Flex fields - up to 10 extra data fields:*
+
+    SELECT lat, lng, name, id, '' AS info, '' AS icon, '' AS rad, '' AS col, '' as transp,
+           col1, col2, ... col10
+    FROM mydata;
+
+  The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
