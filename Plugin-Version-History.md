@@ -6,4 +6,4 @@
 
 * **v0.4** (20 Mar 2016) Support large datasets; Add Map Style attribute; Population map; Change references to console.log to apex.debug; Reverse geocoding; Add Geocoder item; Send google map object in all events; Add a trigger event fired after map is loaded; Enable Google Sign-in; Make Google API key an application-level attribute; Infinite loop after clearing Distance item - fixed
 
-* **v0.5** *(in progress)*
+* **v0.5** (27 Mar 2016) Geolocate user's current location; added Flex Fields; Directions service; show "No Data Found" message
