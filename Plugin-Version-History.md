@@ -5,3 +5,5 @@
 * **v0.3** (14 Mar 2016) Ajax refresh; allow multiple instances per page; delay rendering until page is loaded; allow page to programmatically "click" on a pin; center+distance map filter; accept Google API key. Thanks to Tobias Arnhold for his help with this release.
 
 * **v0.4** (20 Mar 2016) Support large datasets; Add Map Style attribute; Population map; Change references to console.log to apex.debug; Reverse geocoding; Add Geocoder item; Send google map object in all events; Add a trigger event fired after map is loaded; Enable Google Sign-in; Make Google API key an application-level attribute; Infinite loop after clearing Distance item - fixed
+
+* **v0.5** *(in progress)*
