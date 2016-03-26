@@ -56,10 +56,6 @@
 
    When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below). Google API Key required.
 
-* **Number of Rows**
-
-   Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
-
 * **Geolocate** *(v0.4)*
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
@@ -72,6 +68,14 @@
 * **Geolocate Zoom** *(v0.4)*
 
    If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
+
+* **Number of Rows**
+
+   Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
+
+* **No Data Found Message**
+
+   Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
 ## Geocode Search
 
