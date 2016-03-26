@@ -64,10 +64,10 @@
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
 
-    var mkr = new google.maps.Marker({
-      map: this.data.map,
-      position: {lat:this.data.lat,lng:this.data.lng},
-      title: "Your Location"});
+        var mkr = new google.maps.Marker({
+          map: this.data.map,
+          position: {lat:this.data.lat,lng:this.data.lng},
+          title: "Your Location"});
 
 * **Geolocate Zoom** *(v0.4)*
 
