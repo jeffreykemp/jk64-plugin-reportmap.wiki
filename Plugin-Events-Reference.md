@@ -25,3 +25,11 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the marker location
   * `this.data.lng` = the Longitude of the marker location
+
+* **geolocate** *(v0.4)*
+
+  This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.lat` = the approximate Latitude of the user's current location
+  * `this.data.lng` = the approximate Longitude of the user's current location
