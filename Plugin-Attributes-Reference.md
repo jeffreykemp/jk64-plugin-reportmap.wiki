@@ -69,6 +69,15 @@
 
    If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
 
+* **Directions** *(v0.5)*
+
+   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). Only works if you set the Google API Key. If this is set, the following options become available:
+
+   * **Directions Origin Item** - (required) page item that will hold the address or lat,lng of the Origin location.
+   * **Directions Destination Item** - (required) page item that will hold the address or lat,lng of the Destination location.
+   * **Show Calculated Distance** - (optional) page item that will be set to the calculated distance (in metres).
+   * **Show Calculated Duration** - (optional) page item that will be set to the calculated duration (in seconds).
+
 * **Number of Rows**
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
