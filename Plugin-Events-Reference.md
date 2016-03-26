@@ -26,7 +26,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the marker location
   * `this.data.lng` = the Longitude of the marker location
 
-* **geolocate** *(v0.5)*
+* **geolocate**
 
   This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
 
