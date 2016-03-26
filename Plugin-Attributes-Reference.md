@@ -60,6 +60,19 @@
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
 
+* **Geolocate** *(v0.4)*
+
+   If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
+
+    var mkr = new google.maps.Marker({
+      map: this.data.map,
+      position: {lat:this.data.lat,lng:this.data.lng},
+      title: "Your Location"});
+
+* **Geolocate Zoom** *(v0.4)*
+
+   If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
+
 ## Geocode Search
 
 In this example, we have a Country list (which is used to set the **Country** attribute), a Search field (which is set on the **Geocode Item** attribute) and an Address item (which is set on the **Address Item** attribute).
