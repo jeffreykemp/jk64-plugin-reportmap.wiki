@@ -48,7 +48,7 @@
 
 * **Map Style**
 
-   Change the default map style. Easiest way is to copy one from a site like <https://snazzymaps.com/>.
+   Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
 
 * **Address Item**
 
