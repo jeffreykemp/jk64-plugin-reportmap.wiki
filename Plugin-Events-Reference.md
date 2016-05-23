@@ -25,6 +25,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the marker location
   * `this.data.lng` = the Longitude of the marker location
+  * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`)
 
 * **geolocate**
 
