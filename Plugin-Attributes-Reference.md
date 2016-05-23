@@ -78,7 +78,7 @@
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
 
-* **No Data Found Message** *(v0.5)*
+* **No Data Found Message**
 
    Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
