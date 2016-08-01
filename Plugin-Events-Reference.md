@@ -42,4 +42,4 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.map` = the Google Map object
   * `this.data.lat` = the Latitude of the address location
   * `this.data.lng` = the Longitude of the address location
-  * `formatted_address` = a string containing the human-readable address of this location
+  * `this.data.formatted_address` = a string containing the human-readable address of this location
