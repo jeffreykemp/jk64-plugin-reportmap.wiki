@@ -43,5 +43,3 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the address location
   * `this.data.lng` = the Longitude of the address location
   * `formatted_address` = a string containing the human-readable address of this location
-  * `partial_match` = TRUE if the geocoder did not return an exact match for the original request, though it was able to match part of the requested address
-  * `address_components` = an array of [GeocoderAddressComponents](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each with `long_name`, `short_name`, and an array of `types`.
