@@ -37,7 +37,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **addressFound** (available in v0.7)
 
-  This fires if the user enters an address, and a geocode result is found. The event provides the following attributes accessible via Javascript:
+  This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
 
   * `this.data.map` = the Google Map object
   * `this.data.lat` = the Latitude of the address location
