@@ -35,7 +35,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the approximate Latitude of the user's current location
   * `this.data.lng` = the approximate Longitude of the user's current location
 
-* **addressFound** (available in v0.7)
+* **addressFound**
 
   This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
 
