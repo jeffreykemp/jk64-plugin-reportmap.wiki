@@ -1,23 +1,22 @@
-*Basic query:*
+**Basic query**
 
     SELECT lat, lng, name, id FROM mydata;
 
-*Add some popup info (HTML content allowed) when the user clicks a point:*
+**Add some popup info (HTML content allowed) when the user clicks a point**
 
     SELECT lat, lng, name, id, info FROM mydata;
 
-*Show each point with a selected icon:*
+**Show each point with a selected icon**
 
     SELECT lat, lng, name, id, info, icon FROM mydata;
 
-*Get only the data within a certain distance from a chosen point:*
+**Get only the data within a certain distance from a chosen point**
 
     SELECT t.lat AS lat
           ,t.lng AS lng
           ,t.name
           ,t.id AS id
           ,t.info
-          ,'' AS icon
     FROM   mytable t
     WHERE  t.lat IS NOT NULL
     AND    t.lng IS NOT NULL
@@ -41,18 +40,18 @@
               ,tol   => 0.0001 /*metres*/
               ,unit  => 'unit=KM') < :P1_RADIUS)
 
-*Population map (show circles instead of pins):*
+**Population map (show circles instead of pins)**
 
     SELECT lat, lng, name, id, '' AS info, '' AS icon,
            radius_km, '#cc0000' AS color, '0.05' as transparency
     FROM mydata;
 
-  Note: the last two columns (color and transparency) are optional.
+> Note: the last two columns (color and transparency) are optional.
 
-*Flex fields - up to 10 extra data fields:*
+**Flex fields - up to 10 extra data fields**
 
     SELECT lat, lng, name, id, '' AS info, '' AS icon, '' AS rad, '' AS col, '' as transp,
            col1, col2, ... col10
     FROM mydata;
 
-  The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
+> Note: The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
