@@ -74,6 +74,11 @@
    * **Show Calculated Distance** - (optional) page item that will be set to the calculated distance (in metres).
    * **Show Calculated Duration** - (optional) page item that will be set to the calculated duration (in seconds).
 
+* **Attribute1**
+
+    Normally, all flex fields are added as data items attached to each pin.
+    If Attributge1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
+
 * **Number of Rows**
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
