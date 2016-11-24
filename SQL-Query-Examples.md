@@ -55,3 +55,11 @@
     FROM mydata;
 
 > Note: The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
+
+**Labels**
+
+> The first flex field is interpreted as a 1-character label on each pin if you set the plugin property Attribute1 to "Label".
+
+    SELECT lat, lng, name, id, '' AS info, '' AS icon, '' AS rad, '' AS col, '' as transp,
+           lbl as label
+    FROM mydata;
