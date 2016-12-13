@@ -36,10 +36,6 @@
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
-* **Enable Google Sign-In**
-
-   Set to Yes to enable Google sign-in on the map. Only works if you set the Google API Key.
-
 * **Geocode Item**
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown. NOTE: requires a Google API key to be set at the application level.
@@ -67,17 +63,27 @@
 
 * **Directions**
 
-   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). Only works if you set the Google API Key. If this is set, the following options become available:
+   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). Only works if you set the Google API Key. If this is set, the following options become available:
 
-   * **Directions Origin Item** - (required) page item that will hold the address or lat,lng of the Origin location.
-   * **Directions Destination Item** - (required) page item that will hold the address or lat,lng of the Destination location.
+   * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
+   * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
    * **Show Calculated Distance** - (optional) page item that will be set to the calculated distance (in metres).
    * **Show Calculated Duration** - (optional) page item that will be set to the calculated duration (in seconds).
+   * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
 * **Attribute1**
 
     Normally, all flex fields are added as data items attached to each pin.
     If Attributge1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
+
+* **Default Map Type**
+
+    Initial map type shown on page load. The user may change the map type.
+
+    * **Roadmap** (default)
+    * **Satellite**
+    * **Hybrid**
+    * **Terrain**
 
 * **Number of Rows**
 
