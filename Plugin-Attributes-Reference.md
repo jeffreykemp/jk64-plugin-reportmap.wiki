@@ -84,7 +84,7 @@
 * **Attribute1**
 
     Normally, all flex fields are added as data items attached to each pin.
-    If Attributge1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
+    If Attribute1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
 
 * **Default Map Type**
 
