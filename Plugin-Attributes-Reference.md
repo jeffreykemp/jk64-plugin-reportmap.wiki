@@ -48,7 +48,7 @@
 
 * **Geocode Item**
 
-   Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown. NOTE: requires a Google API key to be set at the application level.
+   Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
    * **Restrict to Country code** - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
 
@@ -58,7 +58,7 @@
 
 * **Address Item**
 
-   When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below). Google API Key required.
+   When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below).
 
 * **Geolocate**
 
@@ -73,7 +73,7 @@
 
 * **Directions**
 
-   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). Only works if you set the Google API Key. If this is set, the following options become available:
+   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). If this is set, the following options become available:
 
    * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
    * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
