@@ -11,4 +11,5 @@ Welcome to the jk64-plugin-reportmap wiki!
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
 * [Get your Google API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key)
 * [Make your own Map Styles](https://mapstyle.withgoogle.com/)
+* [Snazzy Map Styles](https://snazzymaps.com/)
 * [apex.world](https://apex.world)
