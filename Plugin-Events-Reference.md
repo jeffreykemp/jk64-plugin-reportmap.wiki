@@ -2,6 +2,8 @@
 
 You can add Dynamic Actions to respond to various events from the map.
 
+*NOTE:* make sure to set **Fire on Initialization** to **No** on the Action for your dynamic actions; otherwise you'll get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
+
 * **mapClick**
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
