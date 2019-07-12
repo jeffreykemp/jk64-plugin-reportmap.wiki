@@ -68,7 +68,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lng` = the Longitude of the marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`)
 
---
+-----
 
 **this.data.result.address_components**
 
