@@ -32,7 +32,7 @@
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
-* **Initial Map Position** [v1.0 DEPRECATED]
+* **Initial Map Position**
 
    Set the latitude and longitude as a pair of numbers to be used to position the map on page load, if no pin coordinates have been provided by the page item.
 
