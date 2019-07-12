@@ -40,7 +40,7 @@
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
-* **Pan on click**
+* **Pan on click** [v1.0 DEPRECATED - use dynamic action instead]
 
    (default is Yes) If set on, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour.
 
@@ -50,7 +50,7 @@
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
-   * **Restrict to Country code** - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
+   * **Restrict to Country code**  [v1.0 DEPRECATED] - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
 
 * **Map Style**
 
