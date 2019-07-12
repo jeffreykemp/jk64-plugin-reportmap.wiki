@@ -32,6 +32,12 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
 
   Example: `reportmap.gotoPosByString (opt_mymap, "-24.8848,113.6566");`
 
+* **reportmap.parseLatLng**
+
+  Parse a string as a lat,long pair and return a `google.maps.LatLng` if possible.
+
+  Example: `reportmap.parseLatLng ("-24.8848,113.6566");`
+
 * **reportmap.searchAddress**
 
   Search for the closest address to the given lat / long position and raise addressfound trigger.
