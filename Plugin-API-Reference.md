@@ -96,3 +96,8 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
         northeast = {-33.7611, 151.3385};
     opt_mymap.map.fitBounds(new google.maps.LatLngBounds(southwest,northeast));
     ````
+
+  * Set tilt:
+    ````
+    opt_mymap.map.setTilt(45);
+    ````
