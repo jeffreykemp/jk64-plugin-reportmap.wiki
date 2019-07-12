@@ -43,3 +43,12 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
   Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
   Example: `reportmap.searchAddress (opt_mymap, -24.8848, 113.6566);`
+
+* **google.maps.Map**
+
+  The Google Map object created by the plugin can be used directly via `opt_mymap.map`; this supports the full range of capabilities as <strong>[documented here](https://developers.google.com/maps/documentation/javascript/reference/)</strong>.
+
+  Examples:
+
+  * Zoom the map to a particular level (0..23): `opt_mymap.map.setZoom(13);`
+  * Pan the map to a particular location: `opt_mymap.map.panTo({lat:-24.8848, lng:113.6566});`
