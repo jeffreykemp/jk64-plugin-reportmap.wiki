@@ -6,43 +6,64 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
 
   Search the report for a pin by its `id` value (as returned by the SQL query), and "click" it.
 
-  Example: `reportmap.click (opt_mymap, "12345");`
+  Example:
+  ````
+  reportmap.click (opt_mymap, "12345");
+  ````
 
 * **reportmap.geolocate**
 
   Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
 
-  Example: `reportmap.geolocate (opt_mymap);`
+  Example:
+  ````
+  reportmap.geolocate (opt_mymap);
+  ````
 
 * **reportmap.gotoAddress**
 
   Search the map for an address using `google.maps.Geocoder`; if found, put a pin at that location and raise addressfound trigger.
 
-  Example: `reportmap.gotoAddress (opt_mymap, "5 The Esplanade, Perth");`
+  Example:
+  ````
+  reportmap.gotoAddress (opt_mymap, "5 The Esplanade, Perth");
+  ````
 
 * **reportmap.gotoPos**
 
   Place or move the user's pin to the given location.
 
-  Example: `reportmap.gotoPos (opt_mymap, -24.8848, 113.6566);`
+  Example:
+  ````
+  reportmap.gotoPos (opt_mymap, -24.8848, 113.6566);
+  ````
 
 * **reportmap.gotoPosByString**
 
   Parse a string as a lat,long pair and put a pin at that location.
 
-  Example: `reportmap.gotoPosByString (opt_mymap, "-24.8848,113.6566");`
+  Example:
+  ````
+  reportmap.gotoPosByString (opt_mymap, "-24.8848,113.6566");
+  ````
 
 * **reportmap.parseLatLng**
 
   Parse a string as a lat,long pair and return a `google.maps.LatLng` if possible.
 
-  Example: `reportmap.parseLatLng ("-24.8848,113.6566");`
+  Example:
+  ````
+  reportmap.parseLatLng ("-24.8848,113.6566");
+  ````
 
 * **reportmap.searchAddress**
 
   Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
-  Example: `reportmap.searchAddress (opt_mymap, -24.8848, 113.6566);`
+  Example:
+  ````
+  reportmap.searchAddress (opt_mymap, -24.8848, 113.6566);
+  ````
 
 * **google.maps.Map**
 
@@ -50,5 +71,12 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
 
   Examples:
 
-  * Zoom the map to a particular level (0..23): `opt_mymap.map.setZoom(13);`
-  * Pan the map to a particular location: `opt_mymap.map.panTo({lat:-24.8848, lng:113.6566});`
+  * Zoom the map to a particular level (0..23):
+    ````
+    opt_mymap.map.setZoom(13);
+    ````
+  
+  * Pan the map to a particular location:
+    ````
+    opt_mymap.map.panTo({lat:-24.8848, lng:113.6566});
+    ````
