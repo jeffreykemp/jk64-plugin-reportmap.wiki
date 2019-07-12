@@ -90,3 +90,9 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
       east: 151.3385
     });
     ````
+    or
+    ````
+    var southwest = {-33.9337, 151.070},
+        northeast = {-33.7611, 151.3385};
+    opt_mymap.map.fitBounds(new google.maps.LatLngBounds(southwest,northeast));
+    ````
