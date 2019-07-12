@@ -109,3 +109,16 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
     opt_mymap.map.setMapTypeId("satellite");
     opt_mymap.map.setMapTypeId("terrain");
     ````
+
+  * Get the map's current center location:
+    ````
+    var pos = opt_mymap.map.getCenter();
+    console.log(pos.lat(), pos.lng());
+    ````
+
+  * Get the map's current bounds:
+    ````
+    var b = opt_mymap.map.getBounds();
+    console.log(b.getNorthEast().toString());
+    console.log(b.getSouthWest().toString());
+    ````
