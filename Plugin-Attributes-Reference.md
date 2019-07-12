@@ -12,7 +12,7 @@
 
    Desired height (in pixels) of the map region. Note: the width will adjust according to the available area of the containing window.
 
-* **Set Item Name to ID on Click**
+* **Set Item Name to ID on Click** [v1.0 DEPRECATED - use dynamic action instead]
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
 
@@ -24,15 +24,15 @@
 
    See also: **Pan on click** below.
 
-* **Synchronize with Item**
+* **Synchronize with Item** [v1.0 DEPRECATED]
 
    Position of the marker will be retrieved from and stored in this item as a Lat,Long value. Also, if the item value is changed, the marker will be moved on the map.
 
-* **Marker Icon** [v1.0 DEPRECATED - use icon column in SQL query instead]
+* **Marker Icon** [v1.0 DEPRECATED]
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
-* **Initial Map Position**
+* **Initial Map Position** [v1.0 DEPRECATED]
 
    Set the latitude and longitude as a pair of numbers to be used to position the map on page load, if no pin coordinates have been provided by the page item.
 
