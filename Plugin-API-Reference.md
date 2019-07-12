@@ -10,13 +10,13 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
 
 * **reportmap.geolocate**
 
-  Search for the user device's location if possible.
+  Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
 
   Example: `reportmap.geolocate (opt_mymap);`
 
 * **reportmap.gotoAddress**
 
-  Search the map for an address; if found, put a pin at that location and raise addressfound trigger.
+  Search the map for an address using `google.maps.Geocoder`; if found, put a pin at that location and raise addressfound trigger.
 
   Example: `reportmap.gotoAddress (opt_mymap, "5 The Esplanade, Perth");`
 
@@ -40,6 +40,6 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
 
 * **reportmap.searchAddress**
 
-  Search for the closest address to the given lat / long position and raise addressfound trigger.
+  Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
   Example: `reportmap.searchAddress (opt_mymap, -24.8848, 113.6566);`
