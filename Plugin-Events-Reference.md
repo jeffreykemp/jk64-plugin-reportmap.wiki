@@ -83,3 +83,12 @@ for (i=0; i<components.length; i++) {
 ```
 
    The various values that may be found in `types` may be found here: https://developers.google.com/maps/documentation/geocoding/start#Types
+
+* **directions**
+
+  This fires if directions are shown. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.distance` = total estimated distance, in metres
+  * `this.data.duration` = total estimated travel time, in seconds
+  * `this.data.legs` = number of legs (hops) in the journey
