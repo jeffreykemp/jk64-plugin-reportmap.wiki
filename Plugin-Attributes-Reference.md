@@ -28,7 +28,7 @@
 
    Position of the marker will be retrieved from and stored in this item as a Lat,Long value. Also, if the item value is changed, the marker will be moved on the map.
 
-* **Marker Icon**
+* **Marker Icon** [v1.0 DEPRECATED - use icon column in SQL query instead]
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
@@ -36,7 +36,7 @@
 
    Set the latitude and longitude as a pair of numbers to be used to position the map on page load, if no pin coordinates have been provided by the page item.
 
-* **Circle Radius Item**
+* **Circle Radius Item** [v1.0 DEPRECATED]
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
@@ -46,7 +46,7 @@
 
    NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
-* **Geocode Item**
+* **Geocode Item** [v1.0 DEPRECATED - use dynamic action instead]
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
@@ -56,11 +56,11 @@
 
    Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
 
-* **Address Item**
+* **Address Item** [v1.0 DEPRECATED - use dynamic action instead]
 
    When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below).
 
-* **Geolocate**
+* **Geolocate** [v1.0 DEPRECATED - use dynamic action instead]
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
 
@@ -75,13 +75,13 @@
 
    If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). If this is set, the following options become available:
 
-   * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
-   * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
-   * **Show Calculated Distance** - (optional) page item that will be set to the calculated distance (in metres).
-   * **Show Calculated Duration** - (optional) page item that will be set to the calculated duration (in seconds).
+   * **Directions Origin Item** [v1.0 DEPRECATED] - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
+   * **Directions Destination Item** [v1.0 DEPRECATED] - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
+   * **Show Calculated Distance** [v1.0 DEPRECATED - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
+   * **Show Calculated Duration** [v1.0 DEPRECATED - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
    * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
-* **Attribute1**
+* **Attribute1** [v1.0 DEPRECATED - use label column in SQL query instead] 
 
     Normally, all flex fields are added as data items attached to each pin.
     If Attribute1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
