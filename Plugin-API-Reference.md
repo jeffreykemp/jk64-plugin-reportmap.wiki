@@ -101,3 +101,11 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
     ````
     opt_mymap.map.setTilt(45);
     ````
+
+  * Change map type:
+    ````
+    opt_mymap.map.setMapTypeId("hybrid");
+    opt_mymap.map.setMapTypeId("roadmap");
+    opt_mymap.map.setMapTypeId("satellite");
+    opt_mymap.map.setMapTypeId("terrain");
+    ````
