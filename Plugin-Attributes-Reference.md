@@ -95,11 +95,11 @@
     * **Hybrid**
     * **Terrain**
 
-* **Zoom enabled**
+* **Zoom enabled** [v1.0 - changed to simple True/False]
 
    By default, the plugin allows the user to zoom the map interactively. To fix the map to the initial zoom level, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
-* **Pan enabled**
+* **Pan enabled** [v1.0 - changed to simple True/False]
 
    By default, the plugin allows the user to pan (move) the map view to different points interactively. To fix the map to the starting location, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
