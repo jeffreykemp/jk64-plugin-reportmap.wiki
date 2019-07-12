@@ -2,7 +2,45 @@
 
 You can add Dynamic Actions to respond to various events from the map.
 
+* addressFound
+* geolocate
+* mapClick
+* mapLoaded
+* markerClick
+
 *NOTE:* make sure to set **Fire on Initialization** to **No** on the Action for your dynamic actions; otherwise you'll get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
+
+* **addressFound**
+
+  This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.lat` = the Latitude of the address location
+  * `this.data.lng` = the Longitude of the address location
+  * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
+    * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`.
+    * `formatted_address` - the formatted address string (copied into Address Item)
+
+  Note: if you are using version 0.9.1 or earlier, you only get `this.data.formatted_address`. After upgrading, change any existing code to use `this.data.result.formatted_address` instead.
+
+  Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
+
+* **directions** [planned for v1.0]
+
+  This fires if directions are shown. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.distance` = total estimated distance, in metres
+  * `this.data.duration` = total estimated travel time, in seconds
+  * `this.data.legs` = number of legs (hops) in the journey
+
+* **geolocate**
+
+  This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.lat` = the approximate Latitude of the user's current location
+  * `this.data.lng` = the approximate Longitude of the user's current location
 
 * **mapClick**
 
@@ -29,28 +67,11 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lng` = the Longitude of the marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`)
 
-* **geolocate**
+--
 
-  This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
+**this.data.result.address_components**
 
-  * `this.data.map` = the Google Map object
-  * `this.data.lat` = the approximate Latitude of the user's current location
-  * `this.data.lng` = the approximate Longitude of the user's current location
-
-* **addressFound**
-
-  This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
-
-  * `this.data.map` = the Google Map object
-  * `this.data.lat` = the Latitude of the address location
-  * `this.data.lng` = the Longitude of the address location
-  * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
-    * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`.
-    * `formatted_address` - the formatted address string (copied into Address Item)
-
-  Note: if you are using version 0.9.1 or earlier, you only get `this.data.formatted_address`. After upgrading, change any existing code to use `this.data.result.formatted_address` instead.
-
-  For example, the following javascript could be put in a dynamic action which would search for certain desired components from the address and put them in items on the page:
+The following javascript could be put in a dynamic action which would search for certain desired components from the address and put them in items on the page:
 ```
 var components = this.data.result.address_components;
 
@@ -83,12 +104,3 @@ for (i=0; i<components.length; i++) {
 ```
 
    The various values that may be found in `types` may be found here: https://developers.google.com/maps/documentation/geocoding/start#Types
-
-* **directions** [planned for v1.0]
-
-  This fires if directions are shown. The event provides the following attributes accessible via Javascript:
-
-  * `this.data.map` = the Google Map object
-  * `this.data.distance` = total estimated distance, in metres
-  * `this.data.duration` = total estimated travel time, in seconds
-  * `this.data.legs` = number of legs (hops) in the journey
