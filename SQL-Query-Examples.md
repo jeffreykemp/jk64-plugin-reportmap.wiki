@@ -63,3 +63,10 @@
     SELECT lat, lng, name, id, '' AS info, '' AS icon, '' AS rad, '' AS col, '' as transp,
            lbl as label
     FROM mydata;
+
+**Labels** [v1.0 PLANNED]
+
+> A 1-character label on each pin.
+
+    SELECT lat, lng, name, id, info, '' as icon, lbl as label
+    FROM mydata;
