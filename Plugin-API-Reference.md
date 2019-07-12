@@ -80,3 +80,13 @@ Each function takes at minimum the opt_xxx object for the map region. It is reco
     ````
     opt_mymap.map.panTo({lat:-24.8848, lng:113.6566});
     ````
+
+  * Pan and zoom the map so that it shows the given extent:
+    ````
+    opt_mymap.map.fitBounds({
+      south:-33.9337,
+      west: 151.070,
+      north:-33.7611,
+      east: 151.3385
+    });
+    ````
