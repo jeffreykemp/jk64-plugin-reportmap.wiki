@@ -16,7 +16,7 @@
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
 
-* **Zoom Level on Click**
+* **Zoom Level on Click** [v1.0 DEPRECATED - use dynamic action instead]
 
    When the user clicks on a map marker, or adds a new marker, zoom the map to this level.
 
