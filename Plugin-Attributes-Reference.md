@@ -16,7 +16,7 @@
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
 
-* **Zoom Level on Click** [v1.0 DEPRECATED - use dynamic action instead]
+* **Zoom Level on Click**
 
    When the user clicks on a map marker, or adds a new marker, zoom the map to this level.
 
@@ -40,7 +40,7 @@
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
-* **Pan on click** [v1.0 DEPRECATED - use dynamic action instead]
+* **Pan on click**
 
    (default is Yes) If set on, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour.
 
