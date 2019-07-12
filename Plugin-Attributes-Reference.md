@@ -75,8 +75,8 @@
 
    If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). If this is set, the following options become available:
 
-   * **Directions Origin Item** [v1.0 DEPRECATED] - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
-   * **Directions Destination Item** [v1.0 DEPRECATED] - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
+   * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
+   * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
    * **Show Calculated Distance** [v1.0 DEPRECATED - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
    * **Show Calculated Duration** [v1.0 DEPRECATED - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
    * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
