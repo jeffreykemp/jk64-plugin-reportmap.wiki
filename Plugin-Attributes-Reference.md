@@ -12,6 +12,29 @@
 
    Desired height (in pixels) of the map region. Note: the width will adjust according to the available area of the containing window.
 
+* **Option: Pan on click**
+
+    If set, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour. NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
+
+* **Option: Lazy Load**
+
+    If set, the data for the map will be loaded in a separate ajax call after the map is loaded. Default is to load the data directly in the page load.
+
+* **Option: Draggable**
+
+    Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered.
+
+* **Option: Marker Clustering**
+
+    Use marker clusters to display a large number of markers on a map. The number on a cluster indicates how many markers it contains. As the user zooms into any of the cluster locations, the number on the cluster decreases, and they begin to see the individual markers on the map. Zooming out of the map consolidates the markers into clusters again.
+
+* **Option: Heatmap**
+
+    Visualise a large set of data points as a heat map rather than showing each individual point.
+    Note: cannot be used in conjunction with Marker Clustering.
+
+    This option allows the reportmap plugin to replace the old jk64 Geoheatmap plugin.
+
 * **Set Item Name to ID on Click** [REMOVED IN v1.0 - use dynamic action instead]
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
@@ -40,7 +63,7 @@
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
-* **Pan on click**
+* **Pan on click** [MOVED in v1.0 to Options, see above]
 
    (default is Yes) If set on, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour.
 
@@ -69,7 +92,7 @@
           position: {lat:this.data.lat,lng:this.data.lng},
           title: "Your Location"});
 
-   * **Geolocate Zoom** - If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
+   * **Geolocate Zoom** [REMOVED in v1.0] - If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
 
 * **Directions**
 
@@ -120,6 +143,8 @@ This option allows you to make scrolling more intuitive and less frustrating map
 * **Number of Rows**
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
+
+   For most cases, note that datasets that are very large (e.g. 1,000+) may perform poorly on the client's machine. However, if you use the Heatmap option this supports much larger datasets (because it sends minimal data to the client) of 10,000+ datapoints.
 
 * **No Data Found Message**
 
