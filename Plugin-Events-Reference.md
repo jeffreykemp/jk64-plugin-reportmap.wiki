@@ -8,6 +8,7 @@ You can add Dynamic Actions to respond to various events from the map.
 * mapClick
 * mapLoaded
 * markerClick
+* markerDrag *[planned for v1.0]*
 
 *NOTE:* make sure to set **Fire on Initialization** to **No** on the Action for your dynamic actions; otherwise you'll get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
@@ -66,7 +67,17 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the marker location
   * `this.data.lng` = the Longitude of the marker location
-  * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`)
+  * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`) [v1.0 DEPRECATED]
+
+* **markerDrag**
+
+  Only applicable if the Draggable option is switched on. This fires after the user drags one of the report markers to another location on the amp. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.id` = the value of the `id` column from the SQL Query
+  * `this.data.name` = the value of the `name` column from the SQL Query
+  * `this.data.lat` = the Latitude of the new marker location
+  * `this.data.lng` = the Longitude of the new marker location
 
 -----
 
