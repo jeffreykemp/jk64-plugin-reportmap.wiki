@@ -4,6 +4,18 @@
 
    Required. If you don't set this, you will get an error popup and a "NoApiKeys" error in the console log. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
 
+* **No Address Results message**
+
+   Optional. Set this to override the default message to display if an address search returns no results.
+
+* **Directions Not Found message**
+
+   Optional. Set this to override the default message to display if directions are requested for locations not found.
+
+* **Directions Zero Results message**
+
+   Optional. Set this to override the default message to display if directions is unable to find a route between any of the origin, destination or intervening waypoints.
+
 ## Component-level Attributes
 
 * **SQL Query** - refer to [[SQL Query examples|SQL-query-examples]]
@@ -12,40 +24,54 @@
 
    Desired height (in pixels) of the map region. Note: the width will adjust according to the available area of the containing window.
 
+* **Visualisation** [v1.0 PLANNED]
+
+   Required. This controls how the data is presented on the map. Set to one of the following options:
+
+   * **Pins**
+
+      Show a pin for every data point. The pin may optionally use an alternative icon, or show a single-character label. Each pin can also have an information window showing text (most HTML allowed) when the user selects the pin.
+
+   * **Marker Clustering**
+
+      Show a pin for every data point. Cluster pins where many pins are very close together.
+
+   * **Heatmap**
+
+      Show the data as a heat map. Suitable for larger volume of data points. Note: a different query structure is required (i.e. no pin labels or icons are used).
+
+   * **Directions**
+
+      Show a route using the data points from the query. Directions can be shown for Driving, Walking, Bicycling or Public Transport. A pin will also be shown at each point.
+
+
+* **Zoom Level on Click**
+
+   When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23).
+
+   Set to blank to not zoom on click.
+
+   See also: **Pan on click** below.
+
 * **Option: Pan on click**
 
-    If set, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour. NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
-
-* **Option: Lazy Load**
-
-    If set, the data for the map will be loaded in a separate ajax call after the map is loaded. Default is to load the data directly in the page load.
+    On by default. If set, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour. NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
 * **Option: Draggable**
 
     Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered.
 
-* **Option: Marker Clustering**
+* **Option: Pan Allowed**
 
-    Use marker clusters to display a large number of markers on a map. The number on a cluster indicates how many markers it contains. As the user zooms into any of the cluster locations, the number on the cluster decreases, and they begin to see the individual markers on the map. Zooming out of the map consolidates the markers into clusters again.
+    On by default. Set this to allow the user to pan (move) the map view to different points interactively. To fix the map to the starting location, switch this attribute off.
 
-* **Option: Heatmap**
+* **Option: Zoom Allowed**
 
-    Visualise a large set of data points as a heat map rather than showing each individual point.
-    Note: cannot be used in conjunction with Marker Clustering.
-
-    This option allows the reportmap plugin to replace the old jk64 Geoheatmap plugin.
+    On by default. Set this to allow the user to zoom the map interactively. To fix the map to the initial zoom level, switch this attribute off.
 
 * **Set Item Name to ID on Click** [REMOVED IN v1.0 - use dynamic action instead]
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
-
-* **Zoom Level on Click**
-
-   When the user clicks on a map marker, or adds a new marker, zoom the map to this level.
-
-   Set to blank to not zoom on click.
-
-   See also: **Pan on click** below.
 
 * **Synchronize with Item** [REMOVED IN v1.0]
 
@@ -57,7 +83,7 @@
 
 * **Initial Map Position**
 
-   Set the latitude and longitude as a pair of numbers to be used to position the map on page load, if no pin coordinates have been provided by the page item.
+   Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Note: number values must be expressed using dot (.) as the decimal separator.
 
 * **Circle Radius Item** [REMOVED IN v1.0]
 
@@ -73,7 +99,7 @@
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
-   * **Restrict to Country code** - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
+* **Restrict to Country code** - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
 
 * **Map Style**
 
@@ -94,9 +120,9 @@
 
    * **Geolocate Zoom** [REMOVED in v1.0] - If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
 
-* **Directions**
+* **Travel Mode**
 
-   If set, this specifies the mode of transport to show Directions between two locations. Possible values include Driving, Walking, Bicycling, and Transit (public transport). In addition, two directions modes may be selected: simple (origin to destination) or route (via waypoints supplied by the report query). If this is set, the following options become available:
+   Applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions between two locations. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport). The following optional attributes may be set:
 
    * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
    * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
@@ -118,11 +144,11 @@
     * **Hybrid**
     * **Terrain**
 
-* **Zoom enabled**
+* **Zoom enabled** [CHANGED in v1.0]
 
    By default, the plugin allows the user to zoom the map interactively. To fix the map to the initial zoom level, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
-* **Pan enabled**
+* **Pan enabled** [CHANGED in v1.0]
 
    By default, the plugin allows the user to pan (move) the map view to different points interactively. To fix the map to the starting location, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
@@ -149,6 +175,14 @@ This option allows you to make scrolling more intuitive and less frustrating map
 * **No Data Found Message**
 
    Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
+
+* **Initialization JavaScript Code**
+
+   Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to zoom to a user-selected zoom level:
+
+   ````
+   this.map.setZoom($v("P1_ZOOM_LEVEL"));
+   ````
 
 ## Geocode Search
 
