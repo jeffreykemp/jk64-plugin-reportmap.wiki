@@ -71,7 +71,7 @@
     SELECT lat, lng, name, id, info, '' as icon, lbl as label
     FROM mydata;
 
-**Heatmap**
+**Heatmap** [v1.0 PLANNED]
 
 > This query structure is required if you use Visualisation **Heatmap**.
 
