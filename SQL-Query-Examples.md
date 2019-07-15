@@ -40,7 +40,7 @@
               ,tol   => 0.0001 /*metres*/
               ,unit  => 'unit=KM') < :P1_RADIUS)
 
-**Population map (show circles instead of pins)** [v1.0 DEPRECATED]
+**Population map (show circles instead of pins)** [REMOVED in v1.0]
 
     SELECT lat, lng, name, id, '' AS info, '' AS icon,
            radius_km, '#cc0000' AS color, '0.05' as transparency
@@ -48,7 +48,7 @@
 
 > Note: the last two columns (color and transparency) are optional.
 
-**Flex fields - up to 10 extra data fields** [v1.0 DEPRECATED]
+**Flex fields - up to 10 extra data fields** [REMOVED in v1.0]
 
     SELECT lat, lng, name, id, '' AS info, '' AS icon, '' AS rad, '' AS col, '' as transp,
            col1, col2, ... col10
@@ -56,7 +56,7 @@
 
 > Note: The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
 
-**Labels** [v1.0 DEPRECATED]
+**Labels** [CHANGED in v1.0]
 
 > The first flex field is interpreted as a 1-character label on each pin if you set the plugin property Attribute1 to "Label".
 
@@ -69,4 +69,11 @@
 > A 1-character label on each pin.
 
     SELECT lat, lng, name, id, info, '' as icon, lbl as label
+    FROM mydata;
+
+**Heatmap**
+
+> This query structure is required if you use Visualisation **Heatmap**.
+
+    SELECT lat, lng, weight
     FROM mydata;
