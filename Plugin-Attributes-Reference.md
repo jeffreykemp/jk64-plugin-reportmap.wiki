@@ -122,10 +122,10 @@
 
 * **Travel Mode**
 
-   Applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions between two locations. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport). The following optional attributes may be set:
+   Applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport). The following optional attributes may be set:
 
-   * **Directions Origin Item** - (required for simple mode) page item that will hold the address or lat,lng of the Origin location.
-   * **Directions Destination Item** - (required for simple mode) page item that will hold the address or lat,lng of the Destination location.
+   * **Directions Origin Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Origin location.
+   * **Directions Destination Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Destination location.
    * **Show Calculated Distance** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
    * **Show Calculated Duration** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
    * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
