@@ -61,6 +61,20 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("searchAddress", -24.8848, 113.6566);
   ````
 
+* **showDirections**
+
+  Show a route from one point to another. Each point may be designated by a lat,long pair, or by a street address or other location description.
+
+  Parameters:
+    * origin = start location
+    * destination = end location
+    * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'`
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("showDirections", "-24.8848,113.6566", "Exmouth, WA", "DRIVING");
+  ````
+
 * **google.maps.Map**
 
   The Google Map object created by the plugin can be used directly; this supports the full range of capabilities as <strong>[documented here](https://developers.google.com/maps/documentation/javascript/reference/)</strong>.
