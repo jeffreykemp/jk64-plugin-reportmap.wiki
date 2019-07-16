@@ -72,7 +72,7 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Example:
   ````
-  $("#map_mymap").reportmap("showDirections", "-24.8848,113.6566", "Exmouth, WA", "DRIVING");
+  $("#map_mymap").reportmap("showDirections", "-24.8848,113.6566", "Exmouth, Western Australia", "DRIVING");
   ````
 
 * **google.maps.Map**
