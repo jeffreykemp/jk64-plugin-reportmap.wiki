@@ -5,7 +5,8 @@ Welcome to the jk64-plugin-reportmap wiki!
 * [[SQL Query examples|SQL-query-examples]]
 * [[Plugin Attributes|plugin-attributes-reference]]
 * [[Plugin Events|plugin-events-reference]]
-* [[Plugin API|plugin-api-reference]] *[planned for v1.0]*
+* [[Plugin API|plugin-api-reference]] *[NEW for v1.0]*
+* [[Upgrading from an earlier version|Upgrading]]
 
 ## Useful links:
 
