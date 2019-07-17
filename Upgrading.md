@@ -16,7 +16,9 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
 
-4. **On each page** that uses the plugin:
+4. Review the **Utilization** report (found under Shared Components / Plugins / Utilization) to see where the old version of the plugin is being used.
+
+5. **On each page** that uses the plugin:
 
    1. Right-click on the old plugin region and select **Duplicate**.
 
