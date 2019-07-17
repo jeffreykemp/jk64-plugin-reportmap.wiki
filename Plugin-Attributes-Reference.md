@@ -214,6 +214,10 @@ This option allows you to make scrolling more intuitive and less frustrating map
    this.map.setOptions({"disableDefaultUI":true});
    ````
 
+   Note: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly.
+
+   To have something run *after* the map data is loaded, use a dynamic action on the mapLoaded event - refer to [[Plugin Events Reference|Plugin-Events-Reference]].
+
 ## Geocode Search
 
 In this example, we have a Country list (which is used to set the **Country** attribute), a Search field (which is set on the **Geocode Item** attribute) and an Address item (which is set on the **Address Item** attribute).
