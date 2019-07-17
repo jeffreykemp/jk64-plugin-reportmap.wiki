@@ -12,7 +12,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
 1. **Take a backup** of your application by exporting it, in case you get stuck and need to revert all the changes.
 
-2. Install the plugin (**region_type_plugin_com_jk64_report_google_map.sql**). It will be created as a new plugin (i.e. it will leave any pre-1.0 version unchanged).
+2. Install the plugin (**region_type_plugin_com_jk64_report_google_map_r1.sql**). It will be created as a new plugin (i.e. it will leave any pre-1.0 version unchanged).
 
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
 
