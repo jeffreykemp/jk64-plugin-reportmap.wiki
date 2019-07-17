@@ -56,9 +56,11 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapLoaded**
 
-  This fires after the map has been initialised. The event has just the one attribute accessible via Javascript:
+  This fires after the map has been initialised and the data loaded. The event has just the one attribute accessible via Javascript:
 
   * `this.data.map` = the Google Map object
+
+  > If you need some code to run *before* the map data is loaded, use the Javascript Initialisation attribute on the region. Refer to [[Plugin Attributes Reference|Plugin-Attributes-Reference]]
 
 * **markerClick**
 
