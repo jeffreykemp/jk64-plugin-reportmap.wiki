@@ -2,7 +2,7 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
-## From any prior version to v1.0 ##
+## Release 1.0 (from any earlier version) ##
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
@@ -34,6 +34,6 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
 -----
 
-## From version 0.9.1 or earlier to v0.10 ##
+## From version 0.9.1 or earlier to version 0.10 ##
 
 Review the [Release Notes for v0.10](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/tag/v0.10)
