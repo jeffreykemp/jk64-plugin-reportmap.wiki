@@ -6,13 +6,19 @@
 
 * **No Address Results message**
 
+   > PLANNED for v1.0
+
    Optional. Set this to override the default message to display if an address search returns no results.
 
 * **Directions Not Found message**
 
+   > PLANNED for v1.0
+
    Optional. Set this to override the default message to display if directions are requested for locations not found.
 
 * **Directions Zero Results message**
+
+   > PLANNED for v1.0
 
    Optional. Set this to override the default message to display if directions is unable to find a route between any of the origin, destination or intervening waypoints.
 
@@ -24,7 +30,9 @@
 
    Desired height (in pixels) of the map region. Note: the width will adjust according to the available area of the containing window.
 
-* **Visualisation** [v1.0 PLANNED]
+* **Visualisation** 
+
+   > PLANNED for v1.0
 
    Required. This controls how the data is presented on the map. Set to one of the following options:
 
@@ -69,15 +77,21 @@
 
     On by default. Set this to allow the user to zoom the map interactively. To fix the map to the initial zoom level, switch this attribute off.
 
-* **Set Item Name to ID on Click** [REMOVED IN v1.0 - use dynamic action instead]
+* **Set Item Name to ID on Click**
+
+   > REMOVED IN v1.0 - instead, use a dynamic action on the `click` event
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
 
-* **Synchronize with Item** [REMOVED IN v1.0]
+* **Synchronize with Item**
+
+   > REMOVED in v1.0 - instead, use a dynamic action on change of the item that calls [gotoPosByString]()
 
    Position of the marker will be retrieved from and stored in this item as a Lat,Long value. Also, if the item value is changed, the marker will be moved on the map.
 
-* **Marker Icon** [REMOVED IN v1.0]
+* **Marker Icon**
+
+   > REMOVED in v1.0 - instead, specify an icon in the query for each pin
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
@@ -85,17 +99,23 @@
 
    Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Note: number values must be expressed using dot (.) as the decimal separator.
 
-* **Circle Radius Item** [REMOVED IN v1.0]
+* **Circle Radius Item**
+
+   > REMOVED in v1.0
 
    Set to an item which contains the distance (in Kilometres) to draw a circle around the click point. Leave blank to not draw a circle. If the item is changed, the circle will be updated. If you set this attribute, you must also set Synchronize with Item.
 
-* **Pan on click** [MOVED in v1.0 to Options, see above]
+* **Pan on click**
+
+   > MOVED in v1.0 to Options (see above)
 
    (default is Yes) If set on, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour.
 
    NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
 * **Geocode Item** [REMOVED IN v1.0 - use dynamic action instead]
+
+   > REMOVED in v1.0 - instead, use a dynamic action on change of the item which calls [gotoAddress]()
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
@@ -105,11 +125,15 @@
 
    Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
 
-* **Address Item** [REMOVED IN v1.0 - use dynamic action instead]
+* **Address Item**
+
+   > REMOVED IN v1.0 - use dynamic action instead which calls [getAddress]()
 
    When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below).
 
-* **Geolocate** [REMOVED IN v1.0 - use dynamic action instead]
+* **Geolocate**
+
+   > REMOVED IN v1.0 - use dynamic action instead which calls [geocode]()
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
 
@@ -130,7 +154,9 @@
    * **Show Calculated Duration** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
    * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
-* **Attribute1** [REMOVED IN v1.0 - use label column in SQL query instead] 
+* **Attribute1**
+
+    > REMOVED IN v1.0 - use label column in SQL query instead
 
     Normally, all flex fields are added as data items attached to each pin.
     If Attribute1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
@@ -144,11 +170,15 @@
     * **Hybrid**
     * **Terrain**
 
-* **Zoom enabled** [CHANGED in v1.0]
+* **Zoom enabled**
+
+   > MOVED in v1.0 to Options (see above)
 
    By default, the plugin allows the user to zoom the map interactively. To fix the map to the initial zoom level, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
-* **Pan enabled** [CHANGED in v1.0]
+* **Pan enabled**
+
+   > MOVED in v1.0 to Options (see above)
 
    By default, the plugin allows the user to pan (move) the map view to different points interactively. To fix the map to the starting location, set this attribute to a PL/SQL expression that evaluates to FALSE.
 
@@ -177,6 +207,8 @@ This option allows you to make scrolling more intuitive and less frustrating map
    Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
 * **Initialization JavaScript Code**
+
+   > PLANNED for v1.0
 
    Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to zoom to a user-selected zoom level:
 
