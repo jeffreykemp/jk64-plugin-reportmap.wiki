@@ -85,7 +85,7 @@
 
 * **Synchronize with Item**
 
-   > REMOVED in v1.0 - instead, use a dynamic action on change of the item that calls [gotoPosByString]()
+   > REMOVED in v1.0 - instead, use a dynamic action on change of the item that calls gotoPosByString - refer to [[Plugin API Reference|Plugin-API-Reference]]
 
    Position of the marker will be retrieved from and stored in this item as a Lat,Long value. Also, if the item value is changed, the marker will be moved on the map.
 
@@ -115,7 +115,7 @@
 
 * **Geocode Item** [REMOVED IN v1.0 - use dynamic action instead]
 
-   > REMOVED in v1.0 - instead, use a dynamic action on change of the item which calls [gotoAddress]()
+   > REMOVED in v1.0 - instead, use a dynamic action on change of the item which calls gotoAddress - refer to [[Plugin API Reference|Plugin-API-Reference]]
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
@@ -127,13 +127,13 @@
 
 * **Address Item**
 
-   > REMOVED IN v1.0 - use dynamic action instead which calls [getAddress]()
+   > REMOVED IN v1.0 - use dynamic action instead which calls getAddress - refer to [[Plugin API Reference|Plugin-API-Reference]]
 
    When the user clicks a point on the map, a Google Maps reverse geocode will be executed and the first result (usually the address) will be copied to the item you specify here (see example below).
 
 * **Geolocate**
 
-   > REMOVED IN v1.0 - use dynamic action instead which calls [geocode]()
+   > REMOVED IN v1.0 - use dynamic action instead which calls geocode - refer to [[Plugin API Reference|Plugin-API-Reference]]
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
 
