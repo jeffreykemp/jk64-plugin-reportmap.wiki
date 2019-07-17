@@ -1,24 +1,38 @@
 If you are using an older version of the plugin and wish to upgrade to the latest version, review the notes below for the version you are upgrading to.
 
+-----
+
 ## From any prior version to v1.0 ##
 
-Version 1.0 represents a major rework of the plugin, involving many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
+Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
 After installing v1.0, the two versions of the plugin can safely co-exist to give you time to update your application.
 
 > _**Don't be intimidated.** It'll probably be easier than the instructions below make it seem. Also, feel free to **[email me](mailto:jeff@jk64.com)** with any questions, and I will endeavour to respond within 24 hours with an answer._
 
 1. **Take a backup** of your application by exporting it, in case you get stuck and need to revert all the changes.
+
 2. Install the plugin (**region_type_plugin_com_jk64_report_google_map.sql**). It will be created as a new plugin (i.e. it will leave any pre-1.0 version unchanged).
+
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
+
 4. **On each page** that uses the plugin:
+
    1. Right-click on the old plugin region and select **Duplicate**.
+
    2. On the new region, change the region Type to **JK64 Report Google Map R1 [Plug-In]**.
+
    3. If your region was based on a SQL query, set the new region Source Location to Local Database and Type to SQL Query. Copy the query from the old region to the new region. Note: some query features are no longer supported - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
+
    4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
+
    5. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed.
+
    6. Delete the old plugin region.
+
    7. Test all features and behaviour related to the map region.
+
+-----
 
 ## From version 0.9.1 or earlier to v0.10 ##
 
