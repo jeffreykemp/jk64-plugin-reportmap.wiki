@@ -26,7 +26,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
 
-   5. Convert any **Dynamic Actions** to respond to the equivalent event for the new (R1) plugin.
+   5. Convert any **Dynamic Actions** to respond to the equivalent event for the new (R1) plugin. None of the event names have changed - refer to [[Plugin Events Reference|Plugin-Events-Reference]] for more information.
 
    6. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed.
 
