@@ -208,10 +208,10 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
    > PLANNED for v1.0
 
-   Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to zoom to a user-selected zoom level:
+   Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to hide most of the default UI elements that Google Maps renders on the map:
 
    ````
-   this.map.setZoom($v("P1_ZOOM_LEVEL"));
+   this.map.setOptions({"disableDefaultUI":true});
    ````
 
 ## Geocode Search
