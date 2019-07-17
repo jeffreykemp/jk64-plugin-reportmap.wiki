@@ -27,7 +27,9 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
 
-* **directions** *[planned for v1.0]*
+* **directions**
+
+  > PLANNED for v1.0
 
   This fires if directions are shown. The event provides the following attributes accessible via Javascript:
 
@@ -70,6 +72,8 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query (`col01`..`col10`) [REMOVED in v1.0]
 
 * **markerDrag**
+
+  > PLANNED for v1.0
 
   Only applicable if the Draggable option is switched on. This fires after the user drags one of the report markers to another location on the amp. The event has the following attributes accessible via Javascript:
 
