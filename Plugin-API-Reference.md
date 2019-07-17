@@ -1,10 +1,12 @@
-The following javascript functions are supported. *[Planned for v1.0]*
+> *PLANNED for v1.0*
 
-It is recommended that the **Static ID** attribute be set on the reportmap region. This can then be used to refer to the correct instance of the reportmap object. If your Static ID is `mymap`, the jQuery plugin ID will be `map_mymap`.
+To create custom interactions with a map on your page you can either write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below) or you can call any of the plugin API methods listed below.
+
+It is recommended that you set the **Static ID** attribute on your reportmap region. This makes it easy to refer to the correct instance of the reportmap object. If your Static ID is `mymap`, the jQuery plugin ID will be `map_mymap`. This ID is used in the examples below, you will need to replace this with your own.
 
 Most methods are invoked via the jQuery plugin, e.g.
   ````
-  $("#map_mymap").reportmap("method to call");
+  $("#map_mymap").reportmap("...method to call here...");
   ````
 
 * **click**
@@ -52,23 +54,23 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoPosByString", "-24.8848,113.6566");
   ````
 
-* **searchAddress**
+* **getAddress**
 
   Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
   Example:
   ````
-  $("#map_mymap").reportmap("searchAddress", -24.8848, 113.6566);
+  $("#map_mymap").reportmap("getAddress", -24.8848, 113.6566);
   ````
 
 * **showDirections**
 
-  Show a route from one point to another. Each point may be designated by a lat,long pair, or by a street address or other location description.
+  Show a route from one point to another. Each point may be designated by a lat,long pair, or by a street address or other location description. The default travel mode is "Driving".
 
   Parameters:
     * origin = start location
     * destination = end location
-    * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'`
+    * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'` (note: must be uppercase)
 
   Example:
   ````
@@ -84,19 +86,27 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Examples:
 
+  * Get the map object:
+    ````
+    var m = $("#map_mymap").reportmap("instance").map;
+    ````
+
   * Zoom the map to a particular level (0..23):
     ````
-    $("#map_mymap").reportmap("instance").map.setZoom(13);
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.setZoom(13);
     ````
   
   * Pan the map to a particular location:
     ````
-    $("#map_mymap").reportmap("instance").map.panTo({lat:-24.8848, lng:113.6566});
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.panTo({lat:-24.8848, lng:113.6566});
     ````
 
   * Pan and zoom the map so that it shows the given extent:
     ````
-    $("#map_mymap").reportmap("instance").map.fitBounds({
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.fitBounds({
       south:-33.9337,
       west: 151.070,
       north:-33.7611,
@@ -105,22 +115,25 @@ Most methods are invoked via the jQuery plugin, e.g.
     ````
     or
     ````
-    var southwest = {-33.9337, 151.070},
+    var m = $("#map_mymap").reportmap("instance").map,
+        southwest = {-33.9337, 151.070},
         northeast = {-33.7611, 151.3385};
-    $("#map_mymap").reportmap("instance").map.fitBounds(new google.maps.LatLngBounds(southwest,northeast));
+    m.fitBounds(new google.maps.LatLngBounds(southwest,northeast));
     ````
 
   * Set tilt:
     ````
-    $("#map_mymap").reportmap("instance").map.setTilt(45);
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.setTilt(45);
     ````
 
   * Change map type:
     ````
-    $("#map_mymap").reportmap("instance").map.setMapTypeId("hybrid");
-    $("#map_mymap").reportmap("instance").map.setMapTypeId("roadmap");
-    $("#map_mymap").reportmap("instance").map.setMapTypeId("satellite");
-    $("#map_mymap").reportmap("instance").map.setMapTypeId("terrain");
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.setMapTypeId("hybrid");
+    m.setMapTypeId("roadmap");
+    m.setMapTypeId("satellite");
+    m.setMapTypeId("terrain");
     ````
 
   * Get the map's current center location:
