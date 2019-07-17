@@ -52,12 +52,9 @@
 
       Show a route using the data points from the query. Directions can be shown for Driving, Walking, Bicycling or Public Transport. A pin will also be shown at each point.
 
-
 * **Zoom Level on Click**
 
-   When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23).
-
-   Set to blank to not zoom on click.
+   When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23). Set to blank to not zoom on click.
 
    See also: **Pan on click** below.
 
@@ -67,7 +64,7 @@
 
 * **Option: Draggable**
 
-    Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered. Refer to [[Plugin Events Reference|Plugin-Events-Reference]]
+    Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered (refer to [[Plugin Events Reference|Plugin-Events-Reference]]).
 
 * **Option: Pan Allowed**
 
@@ -135,12 +132,18 @@
 
    If set to Yes, on load the map will attempt to determine the user's location (it will probably ask the user for permission first) and pan to that location. If successful, the **geolocate** event will be triggered. For example, you could then put a marker at that location with some Dynamic Action javascript, e.g.: (assuming your region static id is `mymap`).
 
-        var mkr = new google.maps.Marker({
-          map: this.data.map,
-          position: {lat:this.data.lat,lng:this.data.lng},
-          title: "Your Location"});
+   ````
+   var mkr = new google.maps.Marker({
+     map: this.data.map,
+     position: {lat:this.data.lat, lng:this.data.lng},
+     title: "Your Location"});
+   ````
 
-   * **Geolocate Zoom** [REMOVED in v1.0] - If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
+* **Geolocate Zoom**
+
+   > REMOVED in v1.0
+
+   If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
 
 * **Travel Mode**
 
@@ -156,8 +159,7 @@
 
     > REMOVED IN v1.0 - use label column in SQL query instead
 
-    Normally, all flex fields are added as data items attached to each pin.
-    If Attribute1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
+    Normally, all flex fields are added as data items attached to each pin. If Attribute1 is set to "Label", however, the first flex field from the report query will instead be used to render a label on each pin. The string will be truncated to 1 character.
 
 * **Default Map Type**
 
@@ -214,9 +216,9 @@ This option allows you to make scrolling more intuitive and less frustrating map
    this.map.setOptions({"disableDefaultUI":true});
    ````
 
-   Note: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly.
+   > Note: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly. To have something run *after* the map data is loaded, use a dynamic action on the mapLoaded event - refer to [[Plugin Events Reference|Plugin-Events-Reference]].
 
-   To have something run *after* the map data is loaded, use a dynamic action on the mapLoaded event - refer to [[Plugin Events Reference|Plugin-Events-Reference]].
+-----
 
 ## Geocode Search
 
