@@ -67,7 +67,7 @@
 
 * **Option: Draggable**
 
-    Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered.
+    Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered. Refer to [[Plugin Events Reference|Plugin-Events-Reference]]
 
 * **Option: Pan Allowed**
 
@@ -79,7 +79,7 @@
 
 * **Set Item Name to ID on Click**
 
-   > REMOVED IN v1.0 - instead, use a dynamic action on the `click` event
+   > REMOVED IN v1.0 - instead, use a dynamic action on the markerClick event - refer to [[Plugin Events Reference|Plugin-Events-Reference]]
 
    When the user clicks on a map marker, the corresponding ID from your data will be copied to this page item.
 
@@ -110,8 +110,6 @@
    > MOVED in v1.0 to Options (see above)
 
    (default is Yes) If set on, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour.
-
-   NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
 * **Geocode Item** [REMOVED IN v1.0 - use dynamic action instead]
 
