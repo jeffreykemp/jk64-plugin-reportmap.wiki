@@ -1,6 +1,6 @@
-## Application-level Attributes
+# Application-level Attributes
 
-These attributes are applied to all instances of the plugin in the application.
+Set these in Shared Components / **Component Settings**. These attributes are applied to all instances of the plugin in the application.
 
 * **Google API Key**
 
@@ -36,11 +36,35 @@ These attributes are applied to all instances of the plugin in the application.
 
    Maximum Zoom Level - 0 to 23. Set to blank to allow zooming in to show maximum detail.
 
-## Component-level Attributes
+# Region Attributes
 
-These attributes are set separately on each region in your application.
+Set these on the plugin **Region**.
 
-* **SQL Query** - refer to [[SQL Query examples|SQL-query-examples]]
+* Source - **Location**
+
+  Set to Local Database (e.g. to use a SQL Query), Remote Database or Web Source.
+
+* Source - **Type**
+
+  If Local Database, set Type to **SQL Query** or **PL/SQL Function Body returning SQL Query**.
+
+  > You *can* in theory use **Table/View** but you need to ensure that the columns returned are in exactly the right order, otherwise the plugin won't interpret the results correctly.
+
+* Source - **SQL Query**
+
+  The column order and data types must be exactly as the plugin expects. Refer to **[[SQL Query examples|SQL-query-examples]]** for more details.
+
+* Source - **Page Items to Submit**
+
+  Set to any page items if the SQL Query is dependent on any.
+
+* Advanced - **Static ID**
+
+  If left blank, the internal region ID will be used to generate the plugin. It is recommended to set this to a predictable value if you wish to interact with the plugin using custom JavaScript.
+
+# Component-level Attributes
+
+Set these on the plugin region **Attributes**.
 
 * **Min. Map Height**
 
@@ -142,19 +166,19 @@ These attributes are set separately on each region in your application.
 
    Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
 
-* **Dissipating
+* **Dissipating** (Heatmap)
 
    > PLANNED for v1.0
 
    Only applicable if **Visualisation** is **Heatmap**. Specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0. Default is No.
 
-* **Opacity**
+* **Opacity** (Heatmap)
 
    > PLANNED for v1.0
 
    Only applicable if **Visualisation** is **Heatmap**. The opacity of the heatmap, expressed as a number between 0 and 1. Default is 0.6.
 
-* **Radius**
+* **Radius** (Heatmap)
 
    > PLANNED for v1.0
 
@@ -185,7 +209,7 @@ These attributes are set separately on each region in your application.
 
    If Geolocate is Yes, if the map is able to determine the user's location it will zoom to this level.
 
-* **Travel Mode**
+* **Travel Mode** (Directions)
 
    Only applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport).
 
@@ -194,7 +218,7 @@ These attributes are set separately on each region in your application.
 * **Show Calculated Distance** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
 * **Show Calculated Duration** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
 
-* **Optimize Waypoints**
+* **Optimize Waypoints** (Directions)
 
   Only applicable if **Visualisation** is **Directions**. If set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
@@ -245,11 +269,11 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
    For most cases, note that datasets that are very large (e.g. 1,000+) may perform poorly on the client's machine. However, if you use the Heatmap option this supports much larger datasets (because it sends minimal data to the client) of 10,000+ datapoints.
 
-* **No Data Found Message**
+* Messages - **No Data Found Message**
 
    Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
-* **Initialization JavaScript Code**
+* Advanced - **Initialization JavaScript Code**
 
    > PLANNED for v1.0
 
