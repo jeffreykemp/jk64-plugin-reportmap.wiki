@@ -2,11 +2,6 @@
 
 This region plugin for Oracle Application Express renders a Google Map, showing a number of pins based on a query you supply with Latitude, Longitude, Name (pin hovertext), id, and Info.
 
-## Release 1.0
-* Status: *IN DEVELOPMENT*
-* Plugin Name: **JK64 Report Google Map R1**
-* Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
-
 ## Plugin Reference
 
 * [[SQL Query examples|SQL-query-examples]]
@@ -14,6 +9,11 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * [[Plugin Events|plugin-events-reference]]
 * [[Plugin API|plugin-api-reference]] *[NEW for v1.0]*
 * [[Upgrading from an earlier version|Upgrading]]
+
+## Release 1.0
+* Status: *IN DEVELOPMENT*
+* Plugin Name: **JK64 Report Google Map R1**
+* Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
 ## Useful external links:
 
