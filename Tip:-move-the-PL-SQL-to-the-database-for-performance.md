@@ -2,7 +2,7 @@ By default when you install the plugin, the PL/SQL code for it is loaded into yo
 
 It is recommended to move the PL/SQL to the database. To do this, follow these steps:
 
-1. Get the file `src/jk64reportmap_r1_pkg.sql` from the repository and run it to compile the package (`jk64reportmap_r1`) on your database.
+1. Get the file `src/jk64reportmap_r1_pkg.sql` from the repository and run it to compile the package on your database. This needs to be in the schema linked to your workspace.
 
 2. Edit the plugin.
 
