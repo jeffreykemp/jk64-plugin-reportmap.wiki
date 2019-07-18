@@ -1,4 +1,9 @@
-Welcome to the jk64-plugin-reportmap wiki!
+### Welcome to the JK64 Report Google Map wiki
+
+This region plugin for Oracle Application Express renders a Google Map, showing a number of pins based on a query you supply with Latitude, Longitude, Name (pin hovertext), id, and Info.
+
+Plugin Name: **JK64 Report Google Map R1**
+Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
 ## Plugin Reference
 
@@ -8,10 +13,11 @@ Welcome to the jk64-plugin-reportmap wiki!
 * [[Plugin API|plugin-api-reference]] *[NEW for v1.0]*
 * [[Upgrading from an earlier version|Upgrading]]
 
-## Useful links:
+## Useful external links:
 
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
 * [Get your Google API Key](https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key)
 * [Make your own Map Styles](https://mapstyle.withgoogle.com/)
 * [Snazzy Map Styles](https://snazzymaps.com/)
 * [apex.world](https://apex.world)
+* [apex.oracle.com](https://apex.oracle.com)
