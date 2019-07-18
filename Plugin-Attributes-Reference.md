@@ -62,7 +62,7 @@ Set these on the plugin **Region**.
 
   If left blank, the internal region ID will be used to generate the plugin. It is recommended to set this to a predictable value if you wish to interact with the plugin using custom JavaScript.
 
-# Component-level Attributes
+# Region Plugin Attributes
 
 Set these on the plugin region **Attributes**.
 
