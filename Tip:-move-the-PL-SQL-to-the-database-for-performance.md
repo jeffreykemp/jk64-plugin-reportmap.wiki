@@ -8,7 +8,6 @@ It is recommended to move the PL/SQL to the database. To do this, follow these s
     ````
     /**********************************************************    <-- remove this line
     create or replace package jk64reportmap_r1_pkg as
-    -- jk64 ReportMap v1.0 Jul 2019
 
     ...
 
@@ -17,7 +16,6 @@ It is recommended to move the PL/SQL to the database. To do this, follow these s
 
     create or replace package body jk64reportmap_r1_pkg as
     **********************************************************/    <-- remove this line
-    -- jk64 ReportMap v1.0 Jul 2019
 
     ...
 
