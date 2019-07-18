@@ -1,3 +1,47 @@
+## INDEX
+
+_Application-level Attributes_
+
+* Google API Key
+* No Address Results message
+* Directions Not Found message
+* Directions Zero Results message
+* Min. Zoom
+* Max. Zoom
+
+_Region Attributes_
+
+* Source - Location
+* Source - Type
+* Source - SQL Query
+* Source - Page Items to Submit
+* Advanced - Static ID
+
+_Region Plugin Attributes_
+
+* Min. Map Height
+* Visualisation 
+* Zoom Level on Click
+* Option: Pan on click
+* Option: Draggable
+* Option: Pan Allowed
+* Option: Zoom Allowed
+* Initial Zoom Level
+* Initial Map Center
+* Restrict to Country code
+* Map Style
+* Dissipating (Heatmap)
+* Opacity (Heatmap)
+* Radius (Heatmap)
+* Travel Mode (Directions)
+* Optimize Waypoints (Directions)
+* Default Map Type
+* Gesture Handling
+* Messages - No Data Found Message
+* Advanced - Initialization JavaScript Code
+
+-----
+
 # Application-level Attributes
 
 Set these in Shared Components / **Component Settings**. These attributes are applied to all instances of the plugin in the application.
@@ -160,7 +204,9 @@ Set these on the plugin region **Attributes**.
 
    Set to a text item on the page (see example below). If the text item contains the name of a location or an address, a Google Maps Geocode search will be done and, if found, the map will be moved to that location and a pin shown.
 
-* **Restrict to Country code** - Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
+* **Restrict to Country code**
+
+  Used when performing an address search. Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
 
 * **Map Style**
 
@@ -264,6 +310,8 @@ This option allows you to make scrolling more intuitive and less frustrating map
   If the map is in an iFrame, "auto" sets the gesture handling to cooperative because the API can't determine whether the page is scrollable.
 
 * **Number of Rows**
+
+   > REMOVED in v1.0
 
    Set this to the maximum number of records you want the plugin to fetch from your query. Make sure to set it to a reasonable number for your expected dataset size.
 
