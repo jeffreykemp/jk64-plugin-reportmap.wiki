@@ -2,31 +2,9 @@ By default when you install the plugin, the PL/SQL code for it is loaded into yo
 
 It is recommended to move the PL/SQL to the database. To do this, follow these steps:
 
-1. Get the file `src/jk64reportmap_r1_pkg.sql` from the repository.
+1. Get the file `src/jk64reportmap_r1_pkg.sql` from the repository and run it to compile the package (`jk64reportmap_r1`) on your database.
 
-2. Edit it to remove the lines with "*****":
-    ````
-    /**********************************************************    <-- remove this line
-    create or replace package jk64reportmap_r1_pkg as
-
-    ...
-
-    end jk64reportmap_r1_pkg;
-    /
-
-    create or replace package body jk64reportmap_r1_pkg as
-    **********************************************************/    <-- remove this line
-
-    ...
-
-    /**********************************************************    <-- remove this line
-    end jk64reportmap_r1_pkg;
-    **********************************************************/    <-- remove this line
-    ````
-
-3. Compile this package (`jk64reportmap_r1`) on your database.
-
-4. Edit the plugin.
+2. Edit the plugin.
 
    - Remove the contents of **PL/SQL Code**
 
