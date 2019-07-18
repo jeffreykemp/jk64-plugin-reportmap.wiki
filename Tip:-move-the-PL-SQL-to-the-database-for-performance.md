@@ -4,7 +4,7 @@ It is recommended to move the PL/SQL to the database. To do this, follow these s
 
 1. Get the file `src/jk64reportmap_r1_pkg.sql` from the repository.
 
-2. Edit it to remove the comments with "*****":
+2. Edit it to remove the lines with "*****":
     ````
     /**********************************************************    <-- remove this line
     create or replace package jk64reportmap_r1_pkg as
@@ -26,7 +26,7 @@ It is recommended to move the PL/SQL to the database. To do this, follow these s
     **********************************************************/    <-- remove this line
     ````
 
-3. Compile this on your database.
+3. Compile this package (`jk64reportmap_r1`) on your database.
 
 4. Edit the plugin.
 
