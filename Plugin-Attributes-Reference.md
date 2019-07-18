@@ -8,6 +8,7 @@ _Application-level Attributes_
 * Directions Zero Results message
 * Min. Zoom
 * Max. Zoom
+* Maximum Records
 
 _Region Attributes_
 
@@ -79,6 +80,12 @@ Set these in Shared Components / **Component Settings**. These attributes are ap
    > PLANNED for v1.0
 
    Maximum Zoom Level - 0 to 23. Set to blank to allow zooming in to show maximum detail.
+
+* **Maximum Records**
+
+  > PLANNED for v1.0
+
+  Required. Maximum number of records to fetch from the SQL Query. Note that datasets that are very large (e.g. 10,000+) may perform poorly on the client's machine. The Heatmap option is leaner and can support larger datasets.
 
 # Region Attributes
 
