@@ -1,5 +1,7 @@
 ## Application-level Attributes
 
+These attributes are applied to all instances of the plugin in the application.
+
 * **Google API Key**
 
    Required. If you don't set this, you will get an error popup and a "NoApiKeys" error in the console log. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
@@ -22,7 +24,21 @@
 
    Optional. Set this to override the default message to display if directions is unable to find a route between any of the origin, destination or intervening waypoints.
 
+* **Min. Zoom**
+
+   > PLANNED for v1.0
+
+   Minimum Zoom Level - must be 0 to 23. Set to 0 to allow zooming out to entire world map.
+
+* **Max. Zoom**
+
+   > PLANNED for v1.0
+
+   Maximum Zoom Level - 0 to 23. Set to blank to allow zooming in to show maximum detail.
+
 ## Component-level Attributes
+
+These attributes are set separately on each region in your application.
 
 * **SQL Query** - refer to [[SQL Query examples|SQL-query-examples]]
 
@@ -92,9 +108,15 @@
 
    URL to the icon to show for the marker. Leave blank for the default red Google pin.
 
-* **Initial Map Position**
+* **Initial Zoom Level**
 
-   Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Note: number values must be expressed using dot (.) as the decimal separator.
+   > PLANNED for v1.0
+
+   Initial zoom level (0..23) if no data is loaded. Default is 2. If data is loaded, this attribute has no effect.
+
+* **Initial Map Center**
+
+   Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Default is 0,0. If data is loaded, this attribute has no effect. Note: number values must be expressed using dot (.) as the decimal separator.
 
 * **Circle Radius Item**
 
@@ -119,6 +141,24 @@
 * **Map Style**
 
    Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
+
+* **Dissipating
+
+   > PLANNED for v1.0
+
+   Only applicable if **Visualisation** is **Heatmap**. Specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0. Default is No.
+
+* **Opacity**
+
+   > PLANNED for v1.0
+
+   Only applicable if **Visualisation** is **Heatmap**. The opacity of the heatmap, expressed as a number between 0 and 1. Default is 0.6.
+
+* **Radius**
+
+   > PLANNED for v1.0
+
+   Only applicable if **Visualisation** is **Heatmap**. The radius of influence for each data point, in pixels. Default is 5 pixels.
 
 * **Address Item**
 
@@ -147,13 +187,16 @@
 
 * **Travel Mode**
 
-   Applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport). The following optional attributes may be set:
+   Only applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport).
 
-   * **Directions Origin Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Origin location.
-   * **Directions Destination Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Destination location.
-   * **Show Calculated Distance** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
-   * **Show Calculated Duration** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
-   * **Optimize Waypoints** - if set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
+* **Directions Origin Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Origin location.
+* **Directions Destination Item** - [REMOVED IN v1.0 - use showDirections API instead] page item that will hold the address or lat,lng of the Destination location.
+* **Show Calculated Distance** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated distance (in metres).
+* **Show Calculated Duration** [REMOVED IN v1.0 - use dynamic action instead] - (optional) page item that will be set to the calculated duration (in seconds).
+
+* **Optimize Waypoints**
+
+  Only applicable if **Visualisation** is **Directions**. If set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
 * **Attribute1**
 
