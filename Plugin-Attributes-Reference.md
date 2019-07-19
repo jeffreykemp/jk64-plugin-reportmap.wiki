@@ -38,6 +38,7 @@ _Region Plugin Attributes_
 * Optimize Waypoints (Directions)
 * Default Map Type
 * Gesture Handling
+* Escape special characters
 * Messages - No Data Found Message
 * Advanced - Initialization JavaScript Code
 
@@ -315,6 +316,12 @@ This option allows you to make scrolling more intuitive and less frustrating map
   If the page is scrollable, "auto" sets the gesture handling mode to cooperative.
   If the page is not scrollable, "auto" sets the gesture handling to greedy.
   If the map is in an iFrame, "auto" sets the gesture handling to cooperative because the API can't determine whether the page is scrollable.
+
+* **Escape special characters**
+
+   > PLANNED for v1.0
+
+   This is relevant only to the "flex fields", if supplied in the SQL Query. By default any special characters (such as < and >) will be escaped prior to sending to the client, in order to protect against XSS attacks and to allow the original data to be rendered exactly as entered. To disable this escaping, set this attribute to No.
 
 * **Number of Rows**
 
