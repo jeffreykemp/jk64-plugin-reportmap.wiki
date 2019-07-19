@@ -11,7 +11,7 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * [[Upgrading from an earlier version|Upgrading]]
 
 ## Release 1.0
-* Status: *IN DEVELOPMENT*
+* Status: Released July 2019
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
