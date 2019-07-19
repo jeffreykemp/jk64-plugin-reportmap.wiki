@@ -1,5 +1,7 @@
 The plugin uses the positional order of the columns in your query. Any additional columns after the ones it interprets will be ignored. The columns can be named however you like.
 
+> SECURITY WARNING: the `info` column (column #5) in the query, if supplied, is used to supply raw HTML to render within the info window shown when a marker is clicked. If this is supplied with data entered by an end user, this may represent a XSS attack vulnerability; therefore any such data must be sanitised before allowing it to be loaded into the map.
+
 * **Basic query**
 
   The query must have at least four columns - the first two must be `latitude` and `longitude` values, and the third and fourth columns are the `name` and `id` for the pin. The `id` may be any data type that can be converted to a string, and for best results should be unique within the dataset.
@@ -58,6 +60,8 @@ The plugin uses the positional order of the columns in your query. Any additiona
   ````
 
   > Note: The extra fields are available from Dynamic Actions via `this.data.attr01`, `this.data.attr02`, etc.
+
+  > By default, any special characters (such as < and >) will be escaped prior to loading into the map. If your application requires the original data to be preserved, set the plugin attribute **Escape special characters** to No.
 
 * **Heatmap** [v1.0 PLANNED]
 
