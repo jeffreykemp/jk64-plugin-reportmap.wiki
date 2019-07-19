@@ -4,11 +4,11 @@ The plugin uses the positional order of the columns in your query. Any additiona
 
   The query must have at least four columns - the first two must be `latitude` and `longitude` values, and the third and fourth columns are the `name` and `id` for the pin. The `id` may be any data type that can be converted to a string, and for best results should be unique within the dataset.
 
-> Applicable to all visualisations EXCEPT for Heatmap.
+  > Applicable to all visualisations EXCEPT for Heatmap.
 
-    ````
-    SELECT lat, lng, name, id FROM mydata;
-    ````
+  ````
+  SELECT lat, lng, name, id FROM mydata;
+  ````
 
 * **Add some popup info (HTML content allowed) when the user clicks a point**
 
