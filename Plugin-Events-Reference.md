@@ -73,6 +73,8 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lng` = the Longitude of the marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
 
+  >  Note: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
+
 * **markerDrag**
 
   > PLANNED for v1.0
