@@ -10,7 +10,7 @@ You can add Dynamic Actions to respond to various events from the map.
 * markerClick
 * markerDrag
 
-*NOTE:* make sure to leave **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
+*NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
 * **addressFound**
 
