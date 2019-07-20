@@ -24,7 +24,9 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    2. On the new region, change the region Type to **JK64 Report Google Map R1 [Plug-In]**.
 
-   3. If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
+      > NOTE: changing the region type clears out any attributes that are not the same in the new plugin, including its SQL Query.
+
+   3. If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
 
    4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
 
