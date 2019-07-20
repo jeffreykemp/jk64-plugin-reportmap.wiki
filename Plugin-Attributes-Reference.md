@@ -144,6 +144,8 @@ Set these on the plugin region **Attributes**.
 
       Show a route using the data points from the query. Directions can be shown for Driving, Walking, Bicycling or Public Transport. A pin will also be shown at each point.
 
+     > PRE-REQUISITE: to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
+
 * **Zoom Level on Click**
 
    When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23). Set to blank to not zoom on click.
@@ -157,6 +159,8 @@ Set these on the plugin region **Attributes**.
 * **Option: Draggable**
 
     Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered (refer to [[Plugin Events Reference|Plugin-Events-Reference]]).
+
+    > NOTE: The Draggable option does not work with the Directions visualisation.
 
 * **Option: Pan Allowed**
 
