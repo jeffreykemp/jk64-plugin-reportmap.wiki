@@ -8,4 +8,4 @@ In this example, we have a Country list (which is used to set the **Country** at
 
 If the user enters an address or location in the Search field, the map will pan to and zoom to the selected location. If Country was set, the search will be limited to that country (Note: the Country field refreshes the page on change). If the user clicks on the map, the (closest) address will be copied into the Address field.
 
-For more details, and sample code, check out the **[DEMO](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP:5&c=JK64)**.
+For more details, and sample code, check out the **[DEMO](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP:SEARCH&c=JK64)**.
