@@ -3,14 +3,14 @@
 You can add Dynamic Actions to respond to various events from the map.
 
 * addressFound
-* directions *[planned for v1.0]*
+* directions
 * geolocate
 * mapClick
 * mapLoaded
 * markerClick
-* markerDrag *[planned for v1.0]*
+* markerDrag
 
-*NOTE:* make sure to set **Fire on Initialization** to **No** on the Action for your dynamic actions; otherwise you'll get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
+*NOTE:* make sure to leave **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
 * **addressFound**
 
@@ -21,15 +21,11 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lng` = the Longitude of the address location
   * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
     * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`.
-    * `formatted_address` - the formatted address string (copied into Address Item)
-
-  Note: if you are using version 0.9.1 or earlier, you only get `this.data.formatted_address`. After upgrading, change any existing code to use `this.data.result.formatted_address` instead.
+    * `formatted_address` - the formatted address string
 
   Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
 
 * **directions**
-
-  > PLANNED for v1.0
 
   This fires if directions are shown. The event provides the following attributes accessible via Javascript:
 
@@ -60,7 +56,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   * `this.data.map` = the Google Map object
 
-  > If you need some code to run *before* the map data is loaded, use the Javascript Initialisation attribute on the region. Refer to [[Plugin Attributes Reference|Plugin-Attributes-Reference]]
+  > If you need some code to run *before* the map data is loaded, use the **JavaScript Initialisation** attribute on the region. Refer to [[Plugin Attributes Reference|Plugin-Attributes-Reference]]
 
 * **markerClick**
 
@@ -73,11 +69,9 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lng` = the Longitude of the marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
 
-  >  Note: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
+  >  NOTE: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
 
 * **markerDrag**
-
-  > PLANNED for v1.0
 
   Only applicable if the Draggable option is switched on. This fires after the user drags one of the report markers to another location on the amp. The event has the following attributes accessible via Javascript:
 
