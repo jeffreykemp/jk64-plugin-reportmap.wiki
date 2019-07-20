@@ -45,3 +45,5 @@ This overlays a Google Maps Layer on the map, e.g.
            lyr.setMap(this.data.map);
 
    Fire On Page Load = **No**
+
+For more details, and sample code, check out the **[DEMO](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP:LAYERS&c=JK64)**.
