@@ -1,5 +1,3 @@
-> *PLANNED for v1.0*
-
 To create custom interactions with a map on your page you can either write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below) or you can call any of the plugin API methods listed below.
 
 It is recommended that you set the **Static ID** attribute on your reportmap region. This makes it easy to refer to the correct instance of the reportmap object. If your Static ID is `mymap`, the jQuery plugin ID will be `map_mymap`. This ID is used in the examples below, you will need to replace this with your own.
@@ -22,6 +20,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
 
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+
   Example:
   ````
   $("#map_mymap").reportmap("geolocate");
@@ -30,6 +30,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 * **gotoAddress**
 
   Search the map for an address using `google.maps.Geocoder`; if found, put a pin at that location and raise addressfound trigger.
+
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
   Example:
   ````
@@ -58,6 +60,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+
   Example:
   ````
   $("#map_mymap").reportmap("getAddress", -24.8848, 113.6566);
@@ -71,6 +75,8 @@ Most methods are invoked via the jQuery plugin, e.g.
     * origin = start location
     * destination = end location
     * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'` (note: must be uppercase)
+
+  > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
 
   Example:
   ````
