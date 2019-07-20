@@ -1,4 +1,4 @@
-Explore many of the features of the plugin on **[apex.oracle.com](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP&c=JK64)**.
+Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP&c=JK64)**.
 
 You can install the demo application on your own APEX instance, e.g. to examine how the plugin has been used and to make experimental changes.
 
