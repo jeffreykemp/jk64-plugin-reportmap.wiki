@@ -8,8 +8,8 @@ This overlays a Google Maps Layer on the map, e.g.
 
 ## Pre-requisites:
 
-* You have installed plugin **region_type_plugin_com_jk64_report_google_map** to the application
-* You have set a valid Google API Key
+* You have installed plugin **region_type_plugin_com_jk64_report_google_map_r1** to the application
+* You have set a valid Google Maps API Key
 
 ## Instructions:
 
@@ -19,7 +19,7 @@ This overlays a Google Maps Layer on the map, e.g.
 
 3. Add a Dynamic Action to the region
 
-   Event = **mapLoaded [JK64 Report Google Map]**
+   Event = **mapLoaded [JK64 Report Google Map R1]**
 
    Selection Type = **Region**
 
