@@ -7,7 +7,7 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * [[SQL Query examples|SQL-query-examples]]
 * [[Plugin Attributes|plugin-attributes-reference]]
 * [[Plugin Events|plugin-events-reference]]
-* [[Plugin API|plugin-api-reference]] *[NEW for v1.0]*
+* [[Plugin API|plugin-api-reference]]
 * [[Upgrading from an earlier version|Upgrading]]
 
 ## Release 1.0
