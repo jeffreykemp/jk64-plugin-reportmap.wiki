@@ -16,7 +16,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    * Oracle APEX 18.2 or later: **`region_type_plugin_com_jk64_report_google_map_r1.sql`**
 
-   * Oracle APEX 5.0.3 to 18.1 (**backport**): **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`** *[IN DEVELOPMENT]*
+   * Oracle APEX 5.0.3 to 18.1 (**backport**): **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`**
 
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
 
