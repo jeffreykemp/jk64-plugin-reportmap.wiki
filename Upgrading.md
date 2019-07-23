@@ -28,13 +28,13 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    2. On the new region, change the region Type to **JK64 Report Google Map R1 [Plug-In]**.
 
-      > NOTE: changing the region type clears out any attributes that are not the same in the new plugin, including its SQL Query.
+   3. *If you are using the **backport** version (for APEX 5.03 to 18.1), you can skip this step.*
 
-   3. *If you are using the **backport** version (for APEX 5.03 to 18.1), you can skip this step.* If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
+      If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
 
-   4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
+   4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set their corresponding attributes on the new region, where supported.
 
-   5. Convert any **Dynamic Actions** to respond to the equivalent event for the new (R1) plugin. None of the event names have changed - refer to [[Plugin Events Reference|Plugin-Events-Reference]] for more information.
+   5. Convert any **Dynamic Actions** to respond to the equivalent event for the new (R1) plugin. The event names haven't changed, but you will need to explicitly change each of them to the new ("R1") actions - refer to [[Plugin Events Reference|Plugin-Events-Reference]] for more information.
 
    6. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed.
 
