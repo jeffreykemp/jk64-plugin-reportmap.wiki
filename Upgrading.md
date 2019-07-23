@@ -30,7 +30,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
       > NOTE: changing the region type clears out any attributes that are not the same in the new plugin, including its SQL Query.
 
-   3. If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
+   3. *[APEX 18.2 only]* If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
 
    4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
 
@@ -38,9 +38,11 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    6. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed.
 
-   7. Delete the old plugin region.
+   7. Delete the old map region.
 
    8. Test all features and behaviour related to the map region.
+
+6. Once you have deleted all references to the old version of the plugin, you can delete the old plugin itself from **Shared Components** / **Plugins**.
 
 -----
 
