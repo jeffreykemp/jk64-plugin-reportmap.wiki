@@ -2,7 +2,7 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
-## Release 1.0 (from any earlier version) ##
+## Release 1.0 (from any earlier version)
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
@@ -12,7 +12,11 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
 1. **Take a backup** of your application by exporting it, in case you get stuck and need to revert all the changes.
 
-2. Install the plugin (**region_type_plugin_com_jk64_report_google_map_r1.sql**). It will be created as a new plugin (i.e. it will leave any pre-1.0 version unchanged).
+2. Install the plugin (find your APEX version in the list below). It will be created as a new plugin (i.e. it will leave any pre-1.0 version unchanged).
+
+   * Oracle APEX 18.2 or later: **`region_type_plugin_com_jk64_report_google_map_r1.sql`**
+
+   * Oracle APEX 5.0.3 to 18.1: **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`** *[IN DEVELOPMENT]*
 
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
 
@@ -40,6 +44,8 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
 -----
 
-## From version 0.9.1 or earlier to version 0.10 ##
+## From version 0.9.1 or earlier to version 0.10
+
+Requires Oracle APEX 5.0.4 or later.
 
 Review the [Release Notes for v0.10](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/tag/v0.10)
