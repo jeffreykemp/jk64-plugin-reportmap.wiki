@@ -16,7 +16,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
    * Oracle APEX 18.2 or later: **`region_type_plugin_com_jk64_report_google_map_r1.sql`**
 
-   * Oracle APEX 5.0.3 to 18.1: **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`** *[IN DEVELOPMENT]*
+   * Oracle APEX 5.0.3 to 18.1 (**backport**): **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`** *[IN DEVELOPMENT]*
 
 3. Set the **Component Settings** for the plugin (at minimum, the **Google Maps API Key**).
 
@@ -30,7 +30,7 @@ After installing v1.0, the two versions of the plugin can safely co-exist to giv
 
       > NOTE: changing the region type clears out any attributes that are not the same in the new plugin, including its SQL Query.
 
-   3. *[APEX 18.2 only]* If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
+   3. *If you are using the **backport** version (for APEX 5.03 to 18.1), you can skip this step.* If your region was based on a SQL query, set the new region **Source Location** to **Local Database** and **Type** to **SQL Query**. Copy your SQL query from the old region to the new region. Note: some query features are no longer supported (circle radius, etc) - review the [[SQL Query Examples|SQL-Query-Examples]] for more information.
 
    4. Check for any plugin attributes that were unable to be duplicated from the old plugin to the new one, and set them on the new region where supported.
 
