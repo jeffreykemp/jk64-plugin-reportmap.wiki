@@ -225,6 +225,8 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
 * Advanced - **Initialization JavaScript Code**
 
+  > This is not supported in the backport version (for APEX 5.0.3 to 18.1).
+
   Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to hide most of the default UI elements that Google Maps renders on the map:
 
   ````
