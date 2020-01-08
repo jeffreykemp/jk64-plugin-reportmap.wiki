@@ -2,11 +2,11 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
-## Release 1.0 (from any earlier version)
+## Release 1.0 or later (from any earlier version)
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
-After installing v1.0, the two versions of the plugin can safely co-exist to give you time to update your application.
+After installing v1.0 or later, the two versions of the plugin can safely co-exist to give you time to update your application.
 
 > _**Don't be intimidated.** It'll probably be easier than the instructions below make it seem. Also, feel free to **[email me](mailto:jeff@jk64.com)** with any questions, and I will endeavour to respond within 24 hours with an answer._
 
