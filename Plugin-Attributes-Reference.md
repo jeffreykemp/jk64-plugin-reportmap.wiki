@@ -27,6 +27,8 @@ _Region Plugin Attributes_
 * Option: Draggable
 * Option: Pan Allowed
 * Option: Zoom Allowed
+* Option: Drag & Drop GeoJSON [v1.1]
+* Option: Disable Auto Fit Bounds [v1.1]
 * Initial Zoom Level
 * Initial Map Center
 * Restrict to Country code
@@ -36,6 +38,7 @@ _Region Plugin Attributes_
 * Radius (Heatmap)
 * Travel Mode (Directions)
 * Optimize Waypoints (Directions)
+* Drawing Mode [v1.1]
 * Default Map Type
 * Gesture Handling
 * Escape special characters
@@ -156,6 +159,24 @@ Set these on the plugin region **Attributes**.
 
   On by default. Set this to allow the user to zoom the map interactively. To fix the map to the initial zoom level, switch this attribute off.
 
+* **Option: Drag & Drop GeoJSON** [v1.1]
+
+  Allow user to drag and drop a GeoJSON file onto the map. The features in the GeoJSON will be rendered into a data layer on the map.
+
+  If you also enable Drawing Mode, the user will also be able to edit these features, and add and remove features.
+
+  You can get the resulting set of features as a new GeoJSON document using code like this:
+  ````
+  var map = $("#map_mymap").reportmap("instance").map;
+  map.data.toGeoJson(function(o){
+      $s("P1_GEOJSON", JSON.stringify(o));
+  });
+  ````
+
+* **Option: Disable Auto Fit Bounds** [v1.1]
+
+  By default, whenever the map data is refreshed, the map will be automatically panned/zoomed to fit the bounds of all the pins. Set this option to *stop* the map from automatically fitting the bounds.
+
 * **Initial Zoom Level**
 
   Initial zoom level (0..23) if no data is loaded. Default is 2. If data is loaded, this attribute has no effect.
@@ -191,6 +212,24 @@ Set these on the plugin region **Attributes**.
 * **Optimize Waypoints** (Directions)
 
   Only applicable if **Visualisation** is **Directions**. If set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
+
+* **Drawing Mode** [v1.1]
+
+  Setting any of these Drawing Modes enables the Google Maps **Drawing Library**. A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
+
+  The shapes the user has drawn can then be retrieved from the plugin as a geoJson document, which can later be re-loaded onto the map.
+
+  Note: the shapes drawn, loaded or retrieved are independent of the data that might be shown in the map derived from the report query.
+
+  Available options include:
+
+  * marker
+  * polygon
+  * polyline
+  * rectangle
+  * circle
+
+  Note: when drawn, a circle is currently rendered as just a point (at the circle's center) with a "radius" property (not shown).
 
 * **Default Map Type**
 
