@@ -219,8 +219,6 @@ Set these on the plugin region **Attributes**.
 
   The shapes the user has drawn can then be retrieved from the plugin as a [GeoJSON](https://geojson.org/) document, which can later be re-loaded onto the map.
 
-  Note: the shapes drawn, loaded or retrieved are independent of the data that might be shown in the map derived from the report query.
-
   Available options include:
 
   * marker
@@ -229,7 +227,9 @@ Set these on the plugin region **Attributes**.
   * rectangle
   * circle
 
-  Note: when drawn, a circle is merely rendered as a point (at the circle's center) with a hidden "radius" property. I realise this is not terribly user-friendly but is included for completeness.
+  > When drawn, a circle is merely rendered as a point (at the circle's center) with a hidden "radius" property. I realise this is not terribly user-friendly but is included for completeness. Note that circles are not supported by the GeoJSON data format anyway.
+
+  > Any shapes drawn, loaded or retrieved using the drawing library **are independent** of the pins that might also be shown in the map derived from the report query. In particular, retrieving the shapes as a GeoJSON document does not include points for the pins that may have been loaded by the region query, as these pins are not rendered using the drawing library.
 
 * **Default Map Type**
 
