@@ -229,7 +229,7 @@ Set these on the plugin region **Attributes**.
   * rectangle
   * circle
 
-  Note: when drawn, a circle is currently rendered as just a point (at the circle's center) with a "radius" property (not shown).
+  Note: when drawn, a circle is merely rendered as a point (at the circle's center) with a hidden "radius" property. I realise this is not terribly user-friendly but is included for completeness.
 
 * **Default Map Type**
 
