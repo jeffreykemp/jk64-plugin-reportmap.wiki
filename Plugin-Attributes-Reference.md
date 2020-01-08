@@ -217,7 +217,7 @@ Set these on the plugin region **Attributes**.
 
   Setting any of these Drawing Modes enables the [Google Maps Drawing Library](https://developers.google.com/maps/documentation/javascript/drawinglayer). A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
 
-  The shapes the user has drawn can then be retrieved from the plugin as a geoJson document, which can later be re-loaded onto the map.
+  The shapes the user has drawn can then be retrieved from the plugin as a [GeoJSON](https://geojson.org/) document, which can later be re-loaded onto the map.
 
   Note: the shapes drawn, loaded or retrieved are independent of the data that might be shown in the map derived from the report query.
 
@@ -300,7 +300,7 @@ These attributes were previously available in the beta releases of the plugin. T
 
   > MOVED in v1.0 to Options (see above)
 
-* **Geocode Item** [REMOVED IN v1.0 - use dynamic action instead]
+* **Geocode Item**
 
   > REMOVED in v1.0 - instead, use a dynamic action on change of the item which calls gotoAddress - refer to [[Plugin API Reference|Plugin-API-Reference]]
 
