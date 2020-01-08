@@ -215,7 +215,7 @@ Set these on the plugin region **Attributes**.
 
 * **Drawing Mode** [v1.1]
 
-  Setting any of these Drawing Modes enables the Google Maps **Drawing Library**. A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
+  Setting any of these Drawing Modes enables the [Google Maps Drawing Library](https://developers.google.com/maps/documentation/javascript/drawinglayer). A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
 
   The shapes the user has drawn can then be retrieved from the plugin as a geoJson document, which can later be re-loaded onto the map.
 
