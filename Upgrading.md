@@ -2,7 +2,7 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
-## Release 1.0 or later (from any earlier version)
+## Release 1.0 or later (from any beta version 0.*x*)
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 has a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
