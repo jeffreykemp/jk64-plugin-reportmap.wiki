@@ -27,8 +27,8 @@ _Region Plugin Attributes_
 * Option: Draggable
 * Option: Pan Allowed
 * Option: Zoom Allowed
-* Option: Drag & Drop GeoJSON [v1.1]
-* Option: Disable Auto Fit Bounds [v1.1]
+* Option: Drag & Drop GeoJSON [new in v1.1]
+* Option: Disable Auto Fit Bounds [new in v1.1]
 * Initial Zoom Level
 * Initial Map Center
 * Restrict to Country code
@@ -38,7 +38,7 @@ _Region Plugin Attributes_
 * Radius (Heatmap)
 * Travel Mode (Directions)
 * Optimize Waypoints (Directions)
-* Drawing Mode [v1.1]
+* Drawing Mode [new in v1.1]
 * Default Map Type
 * Gesture Handling
 * Escape special characters
@@ -159,7 +159,7 @@ Set these on the plugin region **Attributes**.
 
   On by default. Set this to allow the user to zoom the map interactively. To fix the map to the initial zoom level, switch this attribute off.
 
-* **Option: Drag & Drop GeoJSON** [v1.1]
+* **Option: Drag & Drop GeoJSON** [new in v1.1]
 
   Allow user to drag and drop a GeoJSON file onto the map. The features in the GeoJSON will be rendered into a data layer on the map.
 
@@ -173,7 +173,7 @@ Set these on the plugin region **Attributes**.
   });
   ````
 
-* **Option: Disable Auto Fit Bounds** [v1.1]
+* **Option: Disable Auto Fit Bounds** [new in v1.1]
 
   By default, whenever the map data is refreshed, the map will be automatically panned/zoomed to fit the bounds of all the pins. Set this option to *stop* the map from automatically fitting the bounds.
 
@@ -213,7 +213,7 @@ Set these on the plugin region **Attributes**.
 
   Only applicable if **Visualisation** is **Directions**. If set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
-* **Drawing Mode** [v1.1]
+* **Drawing Mode** [new in v1.1]
 
   Setting any of these Drawing Modes enables the [Google Maps Drawing Library](https://developers.google.com/maps/documentation/javascript/drawinglayer). A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
 
