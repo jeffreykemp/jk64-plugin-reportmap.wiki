@@ -264,7 +264,7 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
 * Advanced - **Initialization JavaScript Code** [DEPRECATED]
 
-  > DEPRECATED - use a Dynamic Action on the [mapLoaded](Plugin Events Reference) event instead.
+  > DEPRECATED - instead, use a Dynamic Action on the [mapLoaded](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference) event.
 
   > This is not supported in the backport version (for APEX 5.0.3 to 18.1).
 
