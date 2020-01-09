@@ -21,7 +21,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the address location
   * `this.data.lng` = the Longitude of the address location
   * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
@@ -34,14 +34,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user adds or removes a feature. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was added or removed ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
 * **directions**
 
   This fires if directions are shown. The event provides the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.distance` = total estimated distance, in metres
   * `this.data.duration` = total estimated travel time, in seconds
   * `this.data.legs` = number of legs (hops) in the journey
@@ -50,7 +50,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the approximate Latitude of the user's current location
   * `this.data.lng` = the approximate Longitude of the user's current location
 
@@ -58,30 +58,28 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Only applicable if the Option: Drag & Drop GeoJSON is set. This fires after a GeoJSON document (whether a file or a JSON fragment) is dropped onto the map and successfully loaded. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.geoJson` = the GeoJSON document as a parsed JSON object
 
 * **mapClick**
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the user clicked
   * `this.data.lng` = the Longitude of the point where the user clicked
 
 * **mapLoaded**
 
-  This fires after the map has been initialised and the data loaded. The event has just the one attribute accessible via Javascript:
+  This fires after the map has been initialised but before the data is loaded. The event has just the one attribute accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
-
-  > If you need some code to run *before* the map data is loaded, use the **JavaScript Initialisation** attribute on the region. Refer to [[Plugin Attributes Reference|Plugin-Attributes-Reference]]
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
 
 * **markerAdded** [new in v1.1]
 
   This fires after the map data is loaded or refreshed, for each new pin that has been added to the map. If the pin was previously already shown on the map (based on record ID), this event does not fire for that pin. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.id` = the value of the `id` column from the SQL Query
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the marker location
@@ -93,7 +91,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   This fires when the user clicks on one of the report markers that were shown on the map. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.id` = the value of the `id` column from the SQL Query
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the marker location
@@ -107,7 +105,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Only applicable if the Draggable option is switched on. This fires after the user drags one of the report markers to another location on the amp. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.id` = the value of the `id` column from the SQL Query
   * `this.data.name` = the value of the `name` column from the SQL Query
   * `this.data.lat` = the Latitude of the new marker location
@@ -119,14 +117,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user selects or unselects a feature. The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was selected or unselected ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
 * **setGeometry** [new in v1.1]
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user changes the geometry of a feature (i.e. drags it to a new location). The event has the following attributes accessible via Javascript:
 
-  * `this.data.map` = the Google Map object
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was added ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
   * `this.data.newGeometry` = the new geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
   * `this.data.oldGeometry` = the old geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
