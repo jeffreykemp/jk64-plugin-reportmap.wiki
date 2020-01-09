@@ -9,7 +9,8 @@ You can add Dynamic Actions to respond to various events from the map.
 * loadedGeoJson [new in v1.1]
 * mapClick
 * mapLoaded
-* markerAdded [new i v1.1]
+* mapRefreshed [new in v1.1]
+* markerAdded [new in v1.1]
 * markerClick
 * markerDrag
 * selectFeature / unselectFeature [new in v1.1]
@@ -73,7 +74,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > *Note: due to a bug this event does not fire correctly in v1.0; this is fixed in v1.1*
 
-  This fires after the map has been initialised and the data loaded. The event fires whenever the region is refreshed. The event has the following attributes accessible via Javascript:
+  This fires after the map has been initialised and the data first loaded. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
@@ -81,6 +82,15 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query [added in v1.1]
 
   > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference) attribute.
+
+* **mapRefreshed**
+
+  This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
+  * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query [added in v1.1]
+  * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query [added in v1.1]
 
 * **markerAdded** [new in v1.1]
 
