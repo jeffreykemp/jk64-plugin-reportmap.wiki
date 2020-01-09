@@ -71,11 +71,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapLoaded**
 
-  This fires after the map has been initialised. The event has just the one attribute accessible via Javascript:
+  This fires after the map has been initialised and the data loaded. The event fires whenever the region is refreshed. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.countPins` = number of pins retrieved by the query
+  * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query
+  * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query
 
-  > No assumption should be made about whether the data has been loaded or not, as the data is loaded asynchronously via an AJAX call to the database.
+  > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code] attribute.
 
 * **markerAdded** [new in v1.1]
 
