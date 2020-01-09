@@ -71,9 +71,11 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapLoaded**
 
-  This fires after the map has been initialised but before the data is loaded. The event has just the one attribute accessible via Javascript:
+  This fires after the map has been initialised. The event has just the one attribute accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+
+  > No assumption should be made about whether the data has been loaded or not, as the data is loaded asynchronously via an AJAX call to the database.
 
 * **markerAdded** [new in v1.1]
 
