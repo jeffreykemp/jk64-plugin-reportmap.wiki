@@ -78,7 +78,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query
   * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query
 
-  > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code] attribute.
+  > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference) attribute.
 
 * **markerAdded** [new in v1.1]
 
