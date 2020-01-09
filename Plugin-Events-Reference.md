@@ -3,16 +3,17 @@
 You can add Dynamic Actions to respond to various events from the map.
 
 * addressFound
+* addFeature / removeFeature [new in v1.1]
 * directions
 * geolocate
+* loadedGeoJson [new in v1.1]
 * mapClick
 * mapLoaded
+* markerAdded [new i v1.1]
 * markerClick
 * markerDrag
-* addFeature / removeFeature [v1.1]
-* selectFeature / unselectFeature [v1.1]
-* setGeometry [v1.1]
-* loadedGeoJson [v1.1]
+* selectFeature / unselectFeature [new in v1.1]
+* setGeometry [new in v1.1]
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
@@ -28,6 +29,13 @@ You can add Dynamic Actions to respond to various events from the map.
     * `formatted_address` - the formatted address string
 
   Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
+
+* **addFeature** / **removeFeature** [new in v1.1]
+
+  Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user adds or removes a feature. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.feature` = the feature that was added or removed ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
 * **directions**
 
@@ -46,6 +54,13 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the approximate Latitude of the user's current location
   * `this.data.lng` = the approximate Longitude of the user's current location
 
+* **loadedGeoJson** [new in v1.1]
+
+  Only applicable if the Option: Drag & Drop GeoJSON is set. This fires after a GeoJSON document (whether a file or a JSON fragment) is dropped onto the map and successfully loaded. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.geoJson` = the GeoJSON document as a parsed JSON object
+
 * **mapClick**
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
@@ -62,6 +77,18 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > If you need some code to run *before* the map data is loaded, use the **JavaScript Initialisation** attribute on the region. Refer to [[Plugin Attributes Reference|Plugin-Attributes-Reference]]
 
+* **markerAdded** [new in v1.1]
+
+  This fires after the map data is loaded or refreshed, for each new pin that has been added to the map. If the pin was previously already shown on the map (based on record ID), this event does not fire for that pin. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the Google Map object
+  * `this.data.id` = the value of the `id` column from the SQL Query
+  * `this.data.name` = the value of the `name` column from the SQL Query
+  * `this.data.lat` = the Latitude of the marker location
+  * `this.data.lng` = the Longitude of the marker location
+  * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
+  * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
+
 * **markerClick**
 
   This fires when the user clicks on one of the report markers that were shown on the map. The event has the following attributes accessible via Javascript:
@@ -72,6 +99,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the marker location
   * `this.data.lng` = the Longitude of the marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
+  * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
   >  NOTE: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
 
@@ -85,22 +113,16 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the new marker location
   * `this.data.lng` = the Longitude of the new marker location
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
+  * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
-* **addFeature** / **removeFeature** [v1.1]
-
-  Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user adds or removes a feature. The event has the following attributes accessible via Javascript:
-
-  * `this.data.map` = the Google Map object
-  * `this.data.feature` = the feature that was added or removed ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
-
-* **selectFeature** / **unselectFeature** [v1.1]
+* **selectFeature** / **unselectFeature** [new in v1.1]
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user selects or unselects a feature. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the Google Map object
   * `this.data.feature` = the feature that was selected or unselected ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
-* **setGeometry** [v1.1]
+* **setGeometry** [new in v1.1]
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user changes the geometry of a feature (i.e. drags it to a new location). The event has the following attributes accessible via Javascript:
 
@@ -108,13 +130,6 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.feature` = the feature that was added ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
   * `this.data.newGeometry` = the new geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
   * `this.data.oldGeometry` = the old geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
-
-* **loadedGeoJson** [v1.1]
-
-  Only applicable if the Option: Drag & Drop GeoJSON is set. This fires after a GeoJSON document (whether a file or a JSON fragment) is dropped onto the map and successfully loaded. The event has the following attributes accessible via Javascript:
-
-  * `this.data.map` = the Google Map object
-  * `this.data.geoJson` = the GeoJSON document as a parsed JSON object
 
 -----
 
