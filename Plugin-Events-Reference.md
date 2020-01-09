@@ -71,12 +71,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapLoaded**
 
+  > *Note: due to a bug this event does not fire correctly in v1.0; this is fixed in v1.1*
+
   This fires after the map has been initialised and the data loaded. The event fires whenever the region is refreshed. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
-  * `this.data.countPins` = number of pins retrieved by the query
-  * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query
-  * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query
+  * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
+  * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query [added in v1.1]
+  * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query [added in v1.1]
 
   > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference) attribute.
 
