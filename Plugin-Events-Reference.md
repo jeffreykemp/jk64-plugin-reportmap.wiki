@@ -83,7 +83,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference) attribute.
 
-* **mapRefreshed**
+* **mapRefreshed** [new in v1.1]
 
   This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. The event has the following attributes accessible via Javascript:
 
