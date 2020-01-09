@@ -43,7 +43,7 @@ _Region Plugin Attributes_
 * Gesture Handling
 * Escape special characters
 * Messages - No Data Found Message
-* Advanced - Initialization JavaScript Code [DEPRECATED]
+* Advanced - Initialization JavaScript Code
 
 -----
 
@@ -262,9 +262,7 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
   Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
-* Advanced - **Initialization JavaScript Code** [DEPRECATED]
-
-  > DEPRECATED - instead, use a Dynamic Action on the [mapLoaded](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference) event.
+* Advanced - **Initialization JavaScript Code**
 
   > This is not supported in the backport version (for APEX 5.0.3 to 18.1).
 
@@ -275,6 +273,8 @@ This option allows you to make scrolling more intuitive and less frustrating map
   ````
 
   > NOTE: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly.
+
+  > To have some code run *after* the data is loaded, create a Dynamic Action on the [mapLoaded](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference) event.
 
 -----
 
