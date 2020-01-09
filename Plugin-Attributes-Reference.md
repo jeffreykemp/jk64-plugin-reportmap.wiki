@@ -43,7 +43,7 @@ _Region Plugin Attributes_
 * Gesture Handling
 * Escape special characters
 * Messages - No Data Found Message
-* Advanced - Initialization JavaScript Code
+* Advanced - Initialization JavaScript Code [DEPRECATED]
 
 -----
 
@@ -262,17 +262,19 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
   Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
-* Advanced - **Initialization JavaScript Code**
+* Advanced - **Initialization JavaScript Code** [DEPRECATED]
+
+  > DEPRECATED - use a Dynamic Action on the [mapLoaded](Plugin Events Reference) event instead.
 
   > This is not supported in the backport version (for APEX 5.0.3 to 18.1).
 
-  Set this to run additional javascript code when the Google Map object has been instantiated but before the data is loaded. Use `this.map` to refer to the Google Map object. For example, to hide most of the default UI elements that Google Maps renders on the map:
+  Set this to run additional javascript code when the Google Map object has been instantiated. Use `this.map` to refer to the Google Map object. For example, to hide most of the default UI elements that Google Maps renders on the map:
 
   ````
   this.map.setOptions({"disableDefaultUI":true});
   ````
 
-  > NOTE: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly. To have something run *after* the map data is loaded, use a dynamic action on the mapLoaded event - refer to [[Plugin Events Reference|Plugin-Events-Reference]].
+  > NOTE: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly.
 
 -----
 
