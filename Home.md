@@ -10,8 +10,8 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * [[Plugin API|plugin-api-reference]]
 * [[Upgrading from an earlier version|Upgrading]]
 
-## Release 1.0
-* Status: [Released July 2019](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+## Release 1.1
+* Status: [Released Feb 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
