@@ -188,3 +188,11 @@ Most methods are invoked via the jQuery plugin, e.g.
     console.log(b.getNorthEast().toString());
     console.log(b.getSouthWest().toString());
     ````
+
+  * Export all the features on the map as a GeoJSON file:
+    ````
+    var m = $("#map_mymap").reportmap("instance").map;
+    m.data.toGeoJson(function(o){
+        $s("P1_GEOJSON", JSON.stringify(o));
+    });
+    ````
