@@ -16,6 +16,24 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("click", "12345");
   ````
 
+* **deleteAllFeatures** [new in 1.1]
+
+  Remove all GeoJSON features from the map.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("deleteAllFeatures");
+  ````
+
+* **deleteSelectedFeatures** [new in 1.1]
+
+  Remove any selected GeoJSON features from the map. The user can select one or more features by first clicking on them.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("deleteSelectedFeatures");
+  ````
+
 * **geolocate**
 
   Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
@@ -25,6 +43,17 @@ Most methods are invoked via the jQuery plugin, e.g.
   Example:
   ````
   $("#map_mymap").reportmap("geolocate");
+  ````
+
+* **getAddressByPos**
+
+  Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
+
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("getAddressByPos", -24.8848, 113.6566);
   ````
 
 * **gotoAddress**
@@ -56,15 +85,20 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoPosByString", "-24.8848,113.6566");
   ````
 
-* **getAddress**
+* **loadGeoJsonString** [new in 1.1]
 
-  Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
-
-  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+  Load a set of features specified in a GeoJSON object.
 
   Example:
   ````
-  $("#map_mymap").reportmap("getAddress", -24.8848, 113.6566);
+  $("#map_mymap").reportmap("loadGeoJsonString",
+    '{
+        "type": "Feature",
+        "geometry": {
+            "type": "Point",
+            "coordinates": [125.6, 10.1]
+        }
+     }');
   ````
 
 * **showDirections**
