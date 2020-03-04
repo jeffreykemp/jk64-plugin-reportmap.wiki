@@ -179,20 +179,20 @@ Most methods are invoked via the jQuery plugin, e.g.
   * Get the map's current center location:
     ````
     var pos = $("#map_mymap").reportmap("instance").map.getCenter();
-    console.log(pos.lat(), pos.lng());
+    console.log( pos.lat(), pos.lng() );
     ````
 
   * Get the map's current bounds:
     ````
     var b = $("#map_mymap").reportmap("instance").map.getBounds();
-    console.log(b.getNorthEast().toString());
-    console.log(b.getSouthWest().toString());
+    console.log( b.getNorthEast().toString() );
+    console.log( b.getSouthWest().toString() );
     ````
 
   * Export all the features on the map as a GeoJSON file:
     ````
     var m = $("#map_mymap").reportmap("instance").map;
     m.data.toGeoJson(function(o){
-        $s("P1_GEOJSON", JSON.stringify(o));
+        console.log( JSON.stringify(o) );
     });
     ````
