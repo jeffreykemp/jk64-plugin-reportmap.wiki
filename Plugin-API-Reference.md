@@ -120,7 +120,7 @@ Most methods are invoked via the jQuery plugin, e.g.
       "DRIVING");
   ````
 
-* **google.maps.Map**
+* **google.maps.Map** instance
 
   The Google Map object created by the plugin can be used directly; this supports the full range of capabilities as <strong>[documented here](https://developers.google.com/maps/documentation/javascript/reference/)</strong>.
 
@@ -129,6 +129,11 @@ Most methods are invoked via the jQuery plugin, e.g.
   * Get the map object:
     ````
     var m = $("#map_mymap").reportmap("instance").map;
+    ````
+
+    If you are on APEX 5.1 or earlier, the above syntax may not work as it requires jQuery-UI version 1.11 or later. If you are on an older version, use this syntax instead:
+    ````
+    $("#map_mymap").data("jk64Reportmap").map;
     ````
 
   * Zoom the map to a particular level (0..23):
