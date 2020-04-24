@@ -133,7 +133,7 @@ Most methods are invoked via the jQuery plugin, e.g.
 
     If you are on APEX 5.1 or earlier, the above syntax may not work as it requires jQuery-UI version 1.11 or later. If you are on an older version, use this syntax instead:
     ````
-    $("#map_mymap").data("jk64Reportmap").map;
+    var m = $("#map_mymap").data("jk64Reportmap").map;
     ````
 
   * Zoom the map to a particular level (0..23):
