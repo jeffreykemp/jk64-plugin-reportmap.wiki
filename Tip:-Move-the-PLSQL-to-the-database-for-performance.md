@@ -1,3 +1,5 @@
+# Move the PL/SQL to the database for performance
+
 By default when you install the plugin, the PL/SQL code for it is loaded into your APEX application. This is convenient but it means it is compiled at runtime whenever the page is refreshed, which may cause a small reduction in performance.
 
 It is recommended to move the PL/SQL to the database. To do this, follow these steps:
