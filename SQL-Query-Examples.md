@@ -24,14 +24,6 @@ The plugin uses the positional order of the columns in your query. Any additiona
   SELECT lat, lng, name, id, info, icon FROM mydata;
   ````
 
-* **Population map (show circles instead of pins)** [REMOVED in v1.0]
-
-  ````
-  SELECT lat, lng, name, id, '' AS info, '' AS icon,
-         radius_km, '#cc0000' AS color, '0.05' as transparency
-  FROM mydata;
-  ````
-
 * **Labels**
 
   A 1-character label on each pin.
@@ -53,7 +45,7 @@ The plugin uses the positional order of the columns in your query. Any additiona
 
   > By default, any special characters (such as < and >) will be escaped prior to loading into the map. If your application requires the original data to be preserved, set the plugin attribute **Escape special characters** to No.
 
-* **Heatmap** [v1.0 PLANNED]
+* **Heatmap**
 
   > This query structure is required if you use Visualisation **Heatmap**.
 
