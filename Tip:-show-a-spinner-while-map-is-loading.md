@@ -19,3 +19,5 @@ To alleviate this issue it is helpful to show a "spinner" which indicates to the
    * Code:
 
          mymap_spinner.remove();
+
+   (ensure **Fire on Initialization** is **No**)
