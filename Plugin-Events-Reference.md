@@ -74,7 +74,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > *Note: due to a bug this event does not fire correctly in v1.0; this is fixed in v1.1*
 
-  This fires after the map has been initialised and the data first loaded. The event has the following attributes accessible via Javascript:
+  This fires after the map has been initialised and the data first loaded. It does not fire, however, if the plugin does not have a data source (i.e. a query). The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
@@ -85,7 +85,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * **mapRefreshed** [new in v1.1]
 
-  This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. The event has the following attributes accessible via Javascript:
+  This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. It does not fire if the plugin does not have a data source (i.e. a query). The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
