@@ -15,6 +15,17 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
+## Known Issues
+
+* Multiple maps on same page with different options
+
+  In most cases, it is perfectly fine to have multiple instances of the plugin on the same page. The Google Maps API, however, will only be loaded once. The following options will be set according to the first instance of the plugin on the page, so if subsequent instances have a different value set, they will probably not work as expected.
+  
+  * Visualisation
+  * Drawing Mode (on or off)
+  * Language
+  * Region
+
 ## Useful external links:
 
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
