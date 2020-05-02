@@ -1,10 +1,10 @@
 # Known Issues
 
-* Multiple maps on same page with different options
+## Multiple maps on same page with different options
 
   In most cases, it is perfectly fine to have multiple instances of the plugin on the same page. The Google Maps API, however, will only be loaded once for the page.
 
-  The following options will be set according to the first instance of the plugin on the page, so if subsequent instances have a different value set, they will probably not work as expected:
+  The following options will be set according to the first instance of the plugin on the page, so if other instances of the plugin on the same page have a different value for any of these options, they will probably not work as expected:
   
   * Visualisation
   * Drawing Mode (on or off)
