@@ -11,4 +11,6 @@
   * Language
   * Region
 
-  In general, other options may be set differently on each instance of the plugin and they should work as expected.
+  Workaround: build your maps that require different options on separate pages in your application.
+
+  Other options not listed above may safely be set differently on each instance of the plugin and they should work as expected. Each map instance will work independently.
