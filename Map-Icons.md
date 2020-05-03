@@ -46,6 +46,7 @@ The following are some icons useful for maps. Their availability is not guarante
 ![purple-pushpin.png](https://maps.google.com/mapfiles/ms/icons/purple-pushpin.png)
 ![red-pushpin.png](https://maps.google.com/mapfiles/ms/icons/red-pushpin.png)
 ![ylw-pushpin.png](https://maps.google.com/mapfiles/ms/icons/ylw-pushpin.png)
+
 ![blue.png](https://maps.google.com/mapfiles/ms/icons/blue.png)
 ![green.png](https://maps.google.com/mapfiles/ms/icons/green.png)
 ![lightblue.png](https://maps.google.com/mapfiles/ms/icons/lightblue.png)
