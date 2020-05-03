@@ -8,7 +8,7 @@ There is a Google API that generates icons with a number of options that can be 
 
 ![](https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&text=Z&psize=11&font=fonts/Roboto-Regular.ttf&color=ff333333&ax=44&ay=48&scale=1)
 
-    https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png
+    https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png
         &text=Z
         &psize=11
         &font=fonts/Roboto-Regular.ttf
@@ -17,10 +17,13 @@ There is a Google API that generates icons with a number of options that can be 
         &ay=48
         &scale=1
 
-![](https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png)
-![](https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.2)
-![](https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.5)
-![](https://mts.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=1.5)
+Examine the source of this page to see the URLs used for these examples.
+
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png)
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png)
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.2)
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.5)
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=1.5)
 
 Note that the plugin gives an easier way of supplying a single letter or number to show in the pin, via the `label` column in your query.
 
