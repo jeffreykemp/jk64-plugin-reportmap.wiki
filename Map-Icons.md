@@ -1,6 +1,7 @@
 The default marker is drawn with the default red pin with a dot, i.e.:
 
 ![Google default red pin](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-poi.png)
+`https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-poi.png`
 
 This can be changed for each pin by supplying an absolute URL to an icon. The URL may be to an image uploaded in your Static Application Files, on your web server, or from elsewhere.
 
@@ -19,11 +20,13 @@ There is a Google API that generates icons with a number of options that can be 
 
 Examine the source of this page to see the URLs used for these examples.
 
-![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png)
-![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png)
-![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.2)
-![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.5)
-![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=1.5)
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png`
+
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png`
+
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.5) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=0.5`
+
+![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=1.5) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-a.png&ax=44&ay=48&scale=1.5`
 
 Note that the plugin gives an easier way of supplying a single letter or number to show in the pin, via the `label` column in your query.
 
