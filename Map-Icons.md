@@ -140,7 +140,7 @@ The following are some icons useful for maps. Their availability is not guarante
 
 * Another collection may be found here: **[Google Earth/Maps Icons](http://kml4earth.appspot.com/icons.html#kml-icons)**
 
-* These are served from the Google Charts icon library `https://chart.googleapis.com/chart?chst=d_simple_text_icon_left`:
+* From **[Google Charts Dynamic Icons](https://developers.google.com/chart/image/docs/gallery/dynamic_icons#pins)**:
 
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=academy|14|000|academy|24|000|FFF)
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=activities|14|000|activities|24|000|FFF)
