@@ -1,6 +1,6 @@
 The default marker is drawn with the default red paddle with a circle, i.e.:
 
-![red-dot.png](https://maps.google.com/mapfiles/ms/icons/red-dot.png)
+![Google default red pin](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-poi.png)
 
 This can be changed for each pin by supplying an absolute URL to an icon. The URL may be to an image uploaded in your Static Application Files, on your web server, or from elsewhere.
 
