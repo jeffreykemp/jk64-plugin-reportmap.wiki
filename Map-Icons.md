@@ -169,7 +169,6 @@ The following are some icons useful for maps. Their availability is not guarante
 ![](https://maps.google.com/mapfiles/kml/shapes/target.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/triangle.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/shaded_dot.png)
-
 ![](https://maps.google.com/mapfiles/kml/shapes/church.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/earthquake.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/hospitals.png)
