@@ -218,3 +218,11 @@ The following are some icons useful for maps. Their availability is not guarante
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=wc-male|14|000|wc-male|24|000|FFF)
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=wc|14|000|wc|24|000|FFF)
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=wheelchair|14|000|wheelchair|24|000|FFF)
+
+* More may be found at the **[Icons Archive](https://icons.iconarchive.com)**:
+
+![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Ball-Azure-icon.png)
+![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Push-Pin-1-Right-Chartreuse-icon.png)
+![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Bubble-Pink-icon.png)
+![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Flag-3-Left-Azure-icon.png)
+![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Marker-Outside-Chartreuse-icon.png)
