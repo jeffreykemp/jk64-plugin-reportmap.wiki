@@ -1,4 +1,4 @@
-# Show a spinner while map is loading
+# Show a spinner while map is loading (Version 1.1 or earlier)
 
 If your map has a lot of data to load, the map will show for a while but will not show any pins until all the data has been loaded - which might lead the user to think that it has crashed.
 
@@ -29,3 +29,5 @@ To alleviate this issue it is helpful to show a "spinner" which indicates to the
          mymap_spinner.remove();
 
    (ensure **Fire on Initialization** is **No**)
+
+> This is a built-in option in Version 1.2.
