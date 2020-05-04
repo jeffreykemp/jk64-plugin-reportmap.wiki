@@ -18,8 +18,6 @@ There is a Google API that generates icons with a number of options that can be 
         &ay=48
         &scale=1
 
-Examine the source of this page to see the URLs used for these examples.
-
 ![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-b.png`
 
 ![](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png) `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-waypoint-blue.png`
@@ -32,7 +30,9 @@ Note that the plugin gives an easier way of supplying a single letter or number 
 
 The following are some icons useful for maps. Their availability is not guaranteed so if you are relying on a particular icon you should upload it to your instance instead of referring to these sources directly.
 
-* The following are accessible from `https://maps.google.com/mapfiles/ms/icons/`:
+> Examine the source of this page to see the URLs used for these examples. **Make sure to use the URL listed in the `data-canonical-src` attribute**, *not* the img src (because that's just a cache built by github).
+
+## `https://maps.google.com/mapfiles/ms/icons/`
 
 ![blue-dot.png](https://maps.google.com/mapfiles/ms/icons/blue-dot.png)
 ![green-dot.png](https://maps.google.com/mapfiles/ms/icons/green-dot.png)
@@ -124,7 +124,7 @@ The following are some icons useful for maps. Their availability is not guarante
 ![webcam.png](https://maps.google.com/mapfiles/ms/icons/webcam.png)
 ![wheel_chair_accessible.png](https://maps.google.com/mapfiles/ms/icons/wheel_chair_accessible.png)
 
-* The following are accessible from `https://maps.google.com/mapfiles/ms/micons/`:
+## `https://maps.google.com/mapfiles/ms/micons/`
 
 ![camera.png](https://maps.google.com/mapfiles/ms/micons/camera.png)
 ![euro.png](https://maps.google.com/mapfiles/ms/micons/euro.png)
@@ -141,7 +141,7 @@ The following are some icons useful for maps. Their availability is not guarante
 ![woman.png](https://maps.google.com/mapfiles/ms/micons/woman.png)
 ![yen.png](https://maps.google.com/mapfiles/ms/micons/yen.png)
 
-* Another collection may be found here: **[Google Earth/Maps Icons](http://kml4earth.appspot.com/icons.html#kml-icons)**
+## [Google Earth/Maps Icons](http://kml4earth.appspot.com/icons.html#kml-icons) `https://maps.google.com/mapfiles/kml/shapes/`
 
 ![](https://maps.google.com/mapfiles/kml/shapes/placemark_circle.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png)
@@ -179,7 +179,7 @@ The following are some icons useful for maps. Their availability is not guarante
 ![](https://maps.google.com/mapfiles/kml/shapes/schools.png)
 ![](https://maps.google.com/mapfiles/kml/shapes/thunderstorm.png)
 
-* From **[Google Charts Dynamic Icons](https://developers.google.com/chart/image/docs/gallery/dynamic_icons#pins)**:
+## [Google Charts Dynamic Icons](https://developers.google.com/chart/image/docs/gallery/dynamic_icons#pins) `https://chart.googleapis.com/chart`
 
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=academy|14|000|academy|24|000|FFF)
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=activities|14|000|activities|24|000|FFF)
@@ -258,10 +258,10 @@ The following are some icons useful for maps. Their availability is not guarante
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=wc|14|000|wc|24|000|FFF)
 ![](https://chart.googleapis.com/chart?chst=d_simple_text_icon_left&amp;chld=wheelchair|14|000|wheelchair|24|000|FFF)
 
-* More may be found at the **[Icons Archive](https://icons.iconarchive.com)**:
+## [Icons Archive](https://icons.iconarchive.com) `https://icons.iconarchive.com/icons/icons-land/vista-map-markers/`
 
 ![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Ball-Azure-icon.png)
-![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Push-Pin-1-Right-Chartreuse-icon.png)
-![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Bubble-Pink-icon.png)
-![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Flag-3-Left-Azure-icon.png)
-![](http://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Marker-Outside-Chartreuse-icon.png)
+![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Push-Pin-1-Right-Chartreuse-icon.png)
+![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Bubble-Pink-icon.png)
+![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Flag-3-Left-Azure-icon.png)
+![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Marker-Outside-Chartreuse-icon.png)
