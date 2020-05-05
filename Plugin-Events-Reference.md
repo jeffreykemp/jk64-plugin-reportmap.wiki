@@ -57,7 +57,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.distance` = total estimated distance, in metres
   * `this.data.duration` = total estimated travel time, in seconds
   * `this.data.legs` = number of legs (hops) in the journey
-  * `this.data.directions` = the [google.maps.DirectionsResult](https://developers.google.com/maps/documentation/javascript/reference/directions#DirectionsResult) with all the details of the route
+  * `this.data.directions` = the [google.maps.DirectionsResult](https://developers.google.com/maps/documentation/javascript/reference/directions#DirectionsResult) with all the details of the route [added in v1.2]
 
 * **geolocate**
 
