@@ -385,6 +385,10 @@ These attributes are not (currently) able to be set declaratively on the plugin.
       }
   }
   ````
+  If your logic needs to access the data from your query's "flex" fields, add a second parameter:
+  ````
+  this.options.markerFormatFn = function(marker) {
+
 
 * **spiderfier options** [new in v1.2]
 
