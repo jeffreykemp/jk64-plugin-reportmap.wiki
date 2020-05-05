@@ -364,10 +364,14 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   this.options.markerFormatFn = function(marker) {
 
       // if id is even, change the icon to a circle; odd are squares
-      marker.icon = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
+      var iconUrl = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
           + (marker.reportmapId % 2 == 0)
           ? 'spotlight-waypoint-blue.png&scale=1.5'
-          : 'spotlight-waypoint-a.png&scale=1.5';
+          : 'spotlight-waypoint-a.png&scale=1.5'
+      marker.icon = {
+          url: iconUrl,
+          anchor: new google.maps.Point(14,16)
+      };
 
       // you can change other attributes of the marker as well
       marker.title = marker.title.toUpperCase();
