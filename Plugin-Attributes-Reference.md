@@ -385,10 +385,15 @@ These attributes are not (currently) able to be set declaratively on the plugin.
       }
   }
   ````
-  If your logic needs to access the data from your query's "flex" fields, add a second parameter:
+  If your logic needs to access the data from your query's "flex" fields, add a second parameter, e.g.:
   ````
-  this.options.markerFormatFn = function(marker) {
-
+  this.options.markerFormatFn = function(marker, flex) {
+      if (flex.a1 == 'hospital') {
+          marker.icon = 'https://maps.google.com/mapfiles/ms/icons/hospitals.png';
+      }
+  }
+  ````
+  You can refer to the flex fields using `flex.a1`, `flex.a2`, ... `flex.a10`. They will all be strings so if you need to do math on them you would convert them to numbers first (e.g. using `parseInt` or `parseFloat`).
 
 * **spiderfier options** [new in v1.2]
 
