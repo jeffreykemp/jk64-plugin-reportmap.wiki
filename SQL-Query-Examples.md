@@ -1,5 +1,7 @@
 The plugin uses the positional order of the columns in your query. Any additional columns after the ones it interprets will be ignored. The columns can be named however you like.
 
+> Optional. You can set the Source to "none" if you just need to render a map without any data.
+
 * **Basic query**
 
   The query must have at least four columns - the first two must be `latitude` and `longitude` values, and the third and fourth columns are the `name` and `id` for the pin. The `id` may be any data type that can be converted to a string, and for best results should be unique within the dataset.
