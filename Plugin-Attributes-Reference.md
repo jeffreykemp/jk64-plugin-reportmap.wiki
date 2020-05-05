@@ -49,6 +49,14 @@ _Region Plugin Attributes_
 * Messages - No Data Found Message
 * Advanced - Initialization JavaScript Code
 
+_Other Attributes_
+
+* directionsPanel [new in v1.2]
+* iconBasePath [new in v1.2]
+* markerFormatFn [new in v1.2]
+* spiderfier options [new in v1.2]
+* spiderfyFormatFn [new in v1.2]
+
 -----
 
 # Application-level Attributes
@@ -314,9 +322,88 @@ This option allows you to make scrolling more intuitive and less frustrating map
   this.map.setOptions({"disableDefaultUI":true});
   ````
 
+  You can overwrite some plugin attributes (including a lot of the options that may have been set declaratively) here as well, such as `this.options.maximumRows`, `this.options.rowsPerBatch`, `this.clickZoomLevel`, etc. - but not all options can be changed this way, if their effect on the plugin has already been set. Feel free to experiment and see.
+
+  Refer also to **Other Attributes** below for options that can be set using JavaScript.
+
   > NOTE: since this code is run *before* the map data is loaded, some things you might do here will have no effect, e.g. if you set the map position or zoom level, when the map data is loaded the map will most likely be moved and zoomed accordingly.
 
   > To have some code run *after* the data is loaded, create a Dynamic Action on the [mapLoaded](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference) event.
+
+# Other Attributes
+
+These attributes are not (currently) able to be set declaratively on the plugin. They can be set by adding code to the **JavaScript Initialization Code**.
+
+* **directionsPanel** [new in v1.2]
+
+  Set this to nominate a `<div>` on your page in which to display human-readable turn-by-turn directions when a Route Map is shown in the map. For example:
+  ````
+  this.options.directionsPanel = "directionspanel";
+  ````
+
+  For the above example to work, you would add a region to your page, with the following contents:
+  ````
+  <div id="directionspanel"></div>
+  ````
+
+* **iconBasePath** [new in v1.2]
+
+  Set this to a string which will be prepended to the `icon` column from your query. This is useful if all your icons are at the same location; setting this can significantly reduce the volume of data downloaded to the client, since you don't need to include the full path with each row of data.
+  ````
+  this.options.iconBasePath = 'https://maps.google.com/mapfiles/kml/shapes/';
+  ````
+  If all your icons are loaded in your Application Static Files, you can set it like this:
+  ````
+  this.options.iconBasePath = '#APP_IMAGES#';
+  ````
+
+* **markerFormatFn** [new in v1.2]
+
+  Set this to a JavaScript function that will be called for each marker. It may be used to customise the format of the marker using whatever logic you may require. For example:
+  ````
+  this.options.markerFormatFn = function(marker) {
+
+      // if id is even, change the icon to a circle; odd are squares
+      marker.icon = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
+          + (marker.reportmapId % 2 == 0)
+          ? 'spotlight-waypoint-blue.png&scale=1.5'
+          : 'spotlight-waypoint-a.png&scale=1.5';
+
+      // you can change other attributes of the marker as well
+      marker.title = marker.title.toUpperCase();
+    
+      // we can call google.maps.Marker object methods as well
+      marker.setOpacity(0.5);
+
+      if (marker.title == 'HOME') {
+          // we can shift the marker position
+          marker.setPosition( {lat: -31.82531, lng: 115.84366} );
+      }
+  }
+  ````
+
+* **spiderfier options** [new in v1.2]
+
+  You can override the default options for the Spiderfier visualisation by setting `this.options.spiderfier`. For example:
+  ````
+  this.options.spiderfier.keepSpiderfied = false;
+  this.options.spiderfier.basicFormatEvents = false;
+  ````
+  Documentation of the Spiderfier options may be found [here](https://github.com/jawj/OverlappingMarkerSpiderfier).
+
+* **spiderfyFormatFn** [new in v1.2]
+
+  Set this to a JavaScript function to be used to change the format of markers when they are spiderfied or unspiderfied by the Spiderfier visualisation. For example:
+  ````
+  this.options.spiderfyFormatFn =
+      function(marker, status) {
+          var iconURL = (status == OverlappingMarkerSpiderfier.markerStatus.SPIDERFIED) ?
+              'spotlight-waypoint-blue.png' :
+              'spotlight-poi.png';
+          marker.setIcon({url: 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/' + iconURL});
+      };
+  ````
+  > Note: if options.spiderfier.basicFormatEvents = true, status will be `SPIDERFIED` or `UNSPIDERFIED`; if options.spiderfier.basicFormatEvents = false, status will be `SPIDERFIED`, `SPIDERFIABLE`, or `UNSPIDERFIABLE`.
 
 -----
 
