@@ -4,6 +4,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 * addressFound
 * addFeature / removeFeature [new in v1.1]
+* batchLoaded [new in v1.2]
 * directions
 * geolocate
 * loadedGeoJson [new in v1.1]
@@ -15,6 +16,7 @@ You can add Dynamic Actions to respond to various events from the map.
 * markerDrag
 * selectFeature / unselectFeature [new in v1.1]
 * setGeometry [new in v1.1]
+* spiderfy / unspiderfy [new in v1.2]
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
@@ -38,6 +40,15 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was added or removed ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
+* **batchLoaded**
+
+  This fires after each intermediate batch of results has been loaded. Only occurs if the **Rows Per Batch** attribute is set. The event provides the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.countPins` = number of pins retrieved by the query so far
+  * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query so far
+  * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query so far
+
 * **directions**
 
   This fires if directions are shown. The event provides the following attributes accessible via Javascript:
@@ -46,6 +57,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.distance` = total estimated distance, in metres
   * `this.data.duration` = total estimated travel time, in seconds
   * `this.data.legs` = number of legs (hops) in the journey
+  * `this.data.directions` = the [google.maps.DirectionsResult](https://developers.google.com/maps/documentation/javascript/reference/directions#DirectionsResult) with all the details of the route
 
 * **geolocate**
 
@@ -145,6 +157,13 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.feature` = the feature that was added ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
   * `this.data.newGeometry` = the new geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
   * `this.data.oldGeometry` = the old geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
+
+* **spiderfy** / **unspiderfy** [new in v1.2]
+
+  Applicable if the Visualisation is set to **Spiderfier**. These fire when the spiderfier "spiderfies" or "unspiderfies" one or more pins. For example, if a cluster of pins are very close together, and the user clicks on one of them, the spiderfier spreads the pins out in a circle or spiral, and then the "spiderfy" event fires. If the user then clicks on some other unrelated pin, or zooms in or out of the map, the spiderifier restores the original position of the pins, and the "unspiderfy" event fires. These events have the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.markers` = an array of [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) objects that were spiderfied or unspiderfied
 
 -----
 
