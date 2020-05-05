@@ -1,4 +1,4 @@
-Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP&c=JK64)**.
+Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](https://apex.oracle.com/pls/apex/jk64/r/jk64_report_map)**.
 
 You can install the demo application in your own APEX workspace, e.g. to examine how the plugin has been used and to make experimental changes.
 
@@ -15,3 +15,5 @@ You can install the demo application in your own APEX workspace, e.g. to examine
    b. Select **JK64 Report Google Map R1 [Plug-in]**.
 
    c. Set your **Google API Key**.
+
+> Note: some of the demo pages require certain tables; at this stage the app does not create these tables so you'll have to work these out for yourself. I'm planning to add Supporting Object scripts in a future release.
