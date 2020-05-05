@@ -267,3 +267,7 @@ The following are some icons useful for maps. Their availability is not guarante
 ![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Bubble-Pink-icon.png)
 ![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Flag-3-Left-Azure-icon.png)
 ![](https://icons.iconarchive.com/icons/icons-land/vista-map-markers/48/Map-Marker-Marker-Outside-Chartreuse-icon.png)
+
+## Resources
+
+* [Google Map Marker Icon Sprite Generator](http://mapsprites.zineer.com/)
