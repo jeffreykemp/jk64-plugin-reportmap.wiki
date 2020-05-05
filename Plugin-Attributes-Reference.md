@@ -215,7 +215,7 @@ Set these on the plugin region **Attributes**.
 
   By default, the map uses the user's preferred language setting as specified in the browser, when displaying textual information such as the names for controls, copyright notices, driving directions and labels on maps. In most cases, it's preferable to respect the browser setting and leave this attribute blank.
 
-  To override the user's preferred language, set the language code; e.g. `ja` for Japanese. The list of supported languages may be found here: [https://developers.google.com/maps/faq#languagesupport]
+  To override the user's preferred language, set the language code; e.g. `ja` for Japanese. The list of supported languages may be found [here](https://developers.google.com/maps/faq#languagesupport).
 
   Substitution syntax allowed, e.g. `&P1_LANGUAGE.` Note that the page must be reloaded if the language is changed.
 
@@ -223,7 +223,7 @@ Set these on the plugin region **Attributes**.
 
   When you load the map it applies a default bias for application behavior towards the United States. If you want to serve different map tiles or bias the application (such as biasing geocoding results towards the region), you can override this default behavior by setting the Region attribute.
 
-  The region parameter accepts Unicode region subtag identifiers [http://www.unicode.org/reports/tr35/#Unicode_Language_and_Locale_Identifiers] which (generally) have a one-to-one mapping to country code Top-Level Domains (ccTLDs). Most Unicode region identifiers are identical to ISO 3166-1 codes, with some notable exceptions. For example, Great Britain's ccTLD is "uk" (corresponding to the domain .co.uk) while its region identifier is `GB`. Try this demo [https://developers.google.com/maps/documentation/javascript/demos/localization] to experiment with the changes on the map when you update the region parameter.
+  The region parameter accepts [Unicode region subtag identifiers](http://www.unicode.org/reports/tr35/#Unicode_Language_and_Locale_Identifiers) which (generally) have a one-to-one mapping to country code Top-Level Domains (ccTLDs). Most Unicode region identifiers are identical to ISO 3166-1 codes, with some notable exceptions. For example, Great Britain's ccTLD is "uk" (corresponding to the domain .co.uk) while its region identifier is `GB`. Try this [demo](https://developers.google.com/maps/documentation/javascript/demos/localization) to experiment with the changes on the map when you update the region parameter.
 
   > As the developer of an application using Google Maps it is your responsibility to ensure that your application complies with local laws by ensuring that the correct region localization is applied for the country in which the application is hosted.
 
