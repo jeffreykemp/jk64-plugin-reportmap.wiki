@@ -29,8 +29,12 @@ _Region Plugin Attributes_
 * Option: Zoom Allowed
 * Option: Drag & Drop GeoJSON [new in v1.1]
 * Option: Disable Auto Fit Bounds [new in v1.1]
+* Option: Show Spinner [new in v1.2]
 * Initial Zoom Level
 * Initial Map Center
+* Rows Per Batch [new in v1.2]
+* Language [new in v1.2]
+* Region [new in v1.2]
 * Restrict to Country code
 * Map Style
 * Dissipating (Heatmap)
@@ -83,6 +87,10 @@ Set these in Shared Components / **Component Settings**. These attributes are ap
 
 Set these on the plugin **Region**.
 
+* Source - (none)
+
+  If you just want a map without any data.
+
 * Source - **Location**
 
   Set to Local Database (e.g. to use a SQL Query), Remote Database or Web Source.
@@ -124,6 +132,10 @@ Set these on the plugin region **Attributes**.
   * **Marker Clustering**
 
     Show a pin for every data point. Cluster pins where many pins are very close together.
+
+  * **Spiderfier** [new in v1.2]
+
+    Show a pin for every data point. If the user clicks on a group of pins that are close to each other or overlapping, the spiderfier shifts the pins out in a spiral with lines pointing to where they were.
 
   * **Heatmap**
 
@@ -177,6 +189,10 @@ Set these on the plugin region **Attributes**.
 
   By default, whenever the map data is refreshed, the map will be automatically panned/zoomed to fit the bounds of all the pins. Set this option to *stop* the map from automatically fitting the bounds.
 
+* **Option: Show Spinner** [new in v1.2]
+
+  Show APEX "waiting" spinner while data is loading or refreshing.
+
 * **Initial Zoom Level**
 
   Initial zoom level (0..23) if no data is loaded. Default is 2. If data is loaded, this attribute has no effect.
@@ -184,6 +200,32 @@ Set these on the plugin region **Attributes**.
 * **Initial Map Center**
 
   Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Default is 0,0. If data is loaded, this attribute has no effect. Note: number values must be expressed using dot (.) as the decimal separator.
+
+* **Rows Per Batch** [new in v1.2]
+
+  Load the pins in multiple ajax calls, with this number of rows per batch. Setting this attribute increases the overall time required to load all the data, but allows the map to start showing some pins earlier, making it more user-friendly.
+
+  As each batch is received, the map will expand the bounds (pan & zoom) to show the new pins.
+
+  Leave blank to cause all the pin data to be loaded in a single ajax call. The map will wait until the entire data set is downloaded before rendering the pins. This is the fastest way, although for large data sets the user might get impatient.
+
+  This attribute is not applicable for the Heatmap visualisation, which needs to load all the data before it can be rendered visually.
+
+* **Language** [new in v1.2]
+
+  By default, the map uses the user's preferred language setting as specified in the browser, when displaying textual information such as the names for controls, copyright notices, driving directions and labels on maps. In most cases, it's preferable to respect the browser setting and leave this attribute blank.
+
+  To override the user's preferred language, set the language code; e.g. `ja` for Japanese. The list of supported languages may be found here: [https://developers.google.com/maps/faq#languagesupport]
+
+  Substitution syntax allowed, e.g. `&P1_LANGUAGE.` Note that the page must be reloaded if the language is changed.
+
+* **Region** [new in v1.2]
+
+  When you load the map it applies a default bias for application behavior towards the United States. If you want to serve different map tiles or bias the application (such as biasing geocoding results towards the region), you can override this default behavior by setting the Region attribute.
+
+  The region parameter accepts Unicode region subtag identifiers [http://www.unicode.org/reports/tr35/#Unicode_Language_and_Locale_Identifiers] which (generally) have a one-to-one mapping to country code Top-Level Domains (ccTLDs). Most Unicode region identifiers are identical to ISO 3166-1 codes, with some notable exceptions. For example, Great Britain's ccTLD is "uk" (corresponding to the domain .co.uk) while its region identifier is `GB`. Try this demo [https://developers.google.com/maps/documentation/javascript/demos/localization] to experiment with the changes on the map when you update the region parameter.
+
+  > As the developer of an application using Google Maps it is your responsibility to ensure that your application complies with local laws by ensuring that the correct region localization is applied for the country in which the application is hosted.
 
 * **Restrict to Country code**
 
