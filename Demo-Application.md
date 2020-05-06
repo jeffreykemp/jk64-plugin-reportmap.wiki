@@ -1,5 +1,7 @@
 Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](https://apex.oracle.com/pls/apex/jk64/r/jk64_report_map)**.
 
+![](https://raw.githubusercontent.com/jeffreykemp/jk64-plugin-reportmap/master/images/demo_app.png)
+
 You can install the demo application in your own APEX workspace, e.g. to examine how the plugin has been used and to make experimental changes.
 
 > PRE-REQUISITE to install demo application: **Oracle APEX 18.2** or later
