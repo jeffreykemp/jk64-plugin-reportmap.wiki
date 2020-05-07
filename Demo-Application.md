@@ -8,15 +8,19 @@ You can install the demo application in your own APEX workspace, e.g. to examine
 
 * **Oracle APEX 18.2** or later
 * **Oracle Database 12.1.0.2** or later
-* 1000KB available space (approx) (to install supporting objects)
+> (this not yet applicable) * 1000KB available space (approx) (to install supporting objects)
 
 ## INSTALLATION
 
 1. Download the [latest release](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest) and unzip it.
 
-2. Import **demo_app.sql** into your workspace.
+2. Import the demo application into your workspace.
 
-   a. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
+   a. If you are on Oracle APEX 20.1 or later, install **`demo_app_201.sql`**.
+
+   b. Otherwise, install **`demo_app.sql`**.
+
+> (this step not yet available)   c. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
 
 3. Edit the application (**Demo Report Map Plugin**).
 
