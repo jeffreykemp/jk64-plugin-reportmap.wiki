@@ -4,11 +4,13 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
 You can install the demo application in your own APEX workspace, e.g. to examine how the plugin has been used and to make experimental changes.
 
+> The following is under development - not all instructions apply to the current release.
+
 ## PRE-REQUISITES
 
 * **Oracle APEX 18.2** or later
 * **Oracle Database 12.1.0.2** or later
-> (this not yet applicable) * 1000KB available space (approx) (to install supporting objects)
+* 1000KB available space (approx) (to install supporting objects)
 
 ## INSTALLATION
 
@@ -20,7 +22,7 @@ You can install the demo application in your own APEX workspace, e.g. to examine
 
    b. Otherwise, install **`demo_app.sql`**.
 
-> (this step not yet available)   c. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
+   c. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
 
 3. Edit the application (**Demo Report Map Plugin**).
 
@@ -29,5 +31,3 @@ You can install the demo application in your own APEX workspace, e.g. to examine
    b. Select **JK64 Report Google Map R1 [Plug-in]**.
 
    c. Set your **Google API Key**.
-
-> Note: some of the demo pages require certain tables; at this stage the app does not create these tables so you'll have to work these out for yourself. I'm planning to add Supporting Object scripts in a future release.
