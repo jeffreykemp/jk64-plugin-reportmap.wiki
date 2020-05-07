@@ -6,13 +6,13 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
 > The following is under development - not all instructions apply to the current release.
 
-## PRE-REQUISITES
+## PRE-REQUISITES for Demo Application
 
 * **Oracle APEX 18.2** or later
 * **Oracle Database 12.1.0.2** or later
 * 1000KB available space (approx) (to install supporting objects)
 
-## INSTALLATION
+## INSTALLATION of Demo Application
 
 1. Download the [latest release](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest) and unzip it.
 
@@ -36,3 +36,5 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
    b. Select **JK64 Report Google Map R1 [Plug-in]**.
 
    c. Set your **Google API Key**.
+
+Enjoy, Explore, and Experiment!
