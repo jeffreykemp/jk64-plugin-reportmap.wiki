@@ -18,9 +18,9 @@ You can install the demo application in your own APEX workspace, e.g. to examine
 
 2. Import the demo application into your workspace.
 
-   a. If you are on Oracle APEX 20.1 or later, install **`demo_app_201.sql`**.
+   a. If you are on Oracle APEX 18.2 to 19.2: **`demo_app_181.sql`**.
 
-   b. Otherwise, install **`demo_app.sql`**.
+   b. If you are on Oracle APEX 20.1 or later: **`demo_app_201.sql`**.
 
    c. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
 
