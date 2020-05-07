@@ -29,6 +29,10 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
       * (OPTIONAL) when prompted, install the supporting objects (required for some pages to work)
 
+   d. If you installed the supporting objects, they would have been seeded with data EXCEPT for the country border geometry data. If you wish to load the country borders, run this script:
+
+      * **`src/jk64demo_countries_geometry.sql`**
+
 3. Edit the application (**Demo Report Map Plugin**).
 
    a. Open **Shared Components** / **Component Settings**.
