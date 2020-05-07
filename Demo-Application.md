@@ -2,7 +2,7 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
 ![](https://raw.githubusercontent.com/jeffreykemp/jk64-plugin-reportmap/master/images/demo_app.png)
 
-You can install the demo application in your own APEX workspace, e.g. to examine how the plugin has been used and to make experimental changes.
+**You can install the demo application in your own APEX workspace**, e.g. to examine how the plugin has been used and to make experimental changes.
 
 > The following is under development - not all instructions apply to the current release.
 
@@ -18,11 +18,16 @@ You can install the demo application in your own APEX workspace, e.g. to examine
 
 2. Import the demo application into your workspace.
 
-   a. If you are on Oracle APEX 18.2 to 19.2: **`demo_app_181.sql`**.
+   a. Open the **Application Builder** / **Import**.
 
-   b. If you are on Oracle APEX 20.1 or later: **`demo_app_201.sql`**.
+   b. Choose the file to import.
 
-   c. When prompted, install the supporting objects (optional - although some pages require the supporting objects)
+      * If you are on Oracle APEX **18.2** to **19.2**: **`demo_app_181.sql`**.
+      * If you are on Oracle APEX **20.1** or later: **`demo_app_201.sql`**.
+
+   c. Follow the steps to complete the installation.
+
+      * (OPTIONAL) when prompted, install the supporting objects (required for some pages to work)
 
 3. Edit the application (**Demo Report Map Plugin**).
 
