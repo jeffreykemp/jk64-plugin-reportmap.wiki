@@ -10,7 +10,7 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
 * **Oracle APEX 18.2** or later
 * **Oracle Database 12.1.0.2** or later
-* 400KB available space (approx) (to install supporting objects)
+* 400KB available space (approx) *(to install supporting objects)*
 
 ## INSTALLATION of Demo Application
 
