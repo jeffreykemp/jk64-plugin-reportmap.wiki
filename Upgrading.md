@@ -2,6 +2,20 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
+## UPGRADE FROM Release 1.0 or 1.1 TO Release 1.2
+
+1. **Take a backup** of your application by exporting it.
+
+2. Install the plugin (find your APEX version in the list below). It will replace the existing plugin in your application.
+
+   * Oracle APEX 18.2 or later: **`region_type_plugin_com_jk64_report_google_map_r1.sql`**
+
+   * Oracle APEX 5.0.3 to 18.1 (**backport**): **`backport/region_type_plugin_com_jk64_report_google_map_r1_503.sql`**
+
+3. Test all features and behaviour related to the map region.
+
+-----
+
 ## UPGRADE FROM any Beta version 0.*x* TO any Release 1.*x*
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 and later versions have a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
