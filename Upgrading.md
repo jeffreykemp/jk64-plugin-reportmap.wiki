@@ -2,13 +2,11 @@ If you are using an older version of the plugin and wish to upgrade to the lates
 
 -----
 
-## Release 1.0 or later (from any beta version 0.*x*)
+## UPGRADE FROM any Beta version 0.*x* TO any Release 1.*x*
 
 Version 1.0 represents a major rework of the beta versions of the plugin. This includes many changes to its attributes and behaviour. For this reason v1.0 and later versions have a different internal ID (COM.JK64.REPORT_GOOGLE_MAP_R1) to the v0.x releases.
 
 After installing v1.0 or later, the two versions of the plugin can safely co-exist to give you time to update your application.
-
-> _**Don't be intimidated.** It'll probably be easier than the instructions below make it seem. Also, feel free to **[email me](mailto:jeff@jk64.com)** with any questions, and I will endeavour to respond within 24 hours with an answer._
 
 1. **Take a backup** of your application by exporting it, in case you get stuck and need to revert all the changes.
 
@@ -43,11 +41,3 @@ After installing v1.0 or later, the two versions of the plugin can safely co-exi
    8. Test all features and behaviour related to the map region.
 
 6. Once you have deleted all references to the old version of the plugin, you can delete the old plugin itself from **Shared Components** / **Plugins**.
-
------
-
-## From version 0.9.1 or earlier to version 0.10
-
-Requires Oracle APEX 5.0.4 or later.
-
-Review the [Release Notes for v0.10](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/tag/v0.10)
