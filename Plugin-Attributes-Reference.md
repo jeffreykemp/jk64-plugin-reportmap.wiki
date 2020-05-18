@@ -1,135 +1,136 @@
-## INDEX
+## Plugin Attributes
 
 _Application-level Attributes_
 
-* Google API Key
-* No Address Results message
-* Directions Not Found message
-* Directions Zero Results message
-* Min. Zoom
-* Max. Zoom
-* Maximum Records
+* [Google API Key](#google-api-key) [v1.0]
+* [No Address Results message](#no-address-results-message) [v1.0]
+* [Directions Not Found message](#directions-not-found-message) [v1.0]
+* [Directions Zero Results message](#directions-zero-results-message) [v1.0]
+* [Min. Zoom](#min-zoom) [v1.0]
+* [Max. Zoom](#max-zoom) [v1.0]
+* [Maximum Records](#maximum-records) [v1.0]
 
 _Region Attributes_
 
-* Source - Location
-* Source - Type
-* Source - SQL Query
-* Source - Page Items to Submit
-* Advanced - Static ID
+* [Source](#source)
+* [SQL Query](#sql-query)
+* [Page Items to Submit](#page-items-to-submit)
+* [Static ID](#static-id)
 
 _Region Plugin Attributes_
 
-* Min. Map Height
-* Visualisation 
-* Zoom Level on Click
-* Option: Pan on click
-* Option: Draggable
-* Option: Pan Allowed
-* Option: Zoom Allowed
-* Option: Drag & Drop GeoJSON [new in v1.1]
-* Option: Disable Auto Fit Bounds [new in v1.1]
-* Option: Show Spinner [new in v1.2]
-* Initial Zoom Level
-* Initial Map Center
-* Rows Per Batch [new in v1.2]
-* Language [new in v1.2]
-* Region [new in v1.2]
-* Restrict to Country code
-* Map Style
-* Dissipating (Heatmap)
-* Opacity (Heatmap)
-* Radius (Heatmap)
-* Travel Mode (Directions)
-* Optimize Waypoints (Directions)
-* Drawing Mode [new in v1.1]
-* Default Map Type
-* Gesture Handling
-* Escape special characters
-* Messages - No Data Found Message
-* Advanced - Initialization JavaScript Code
+* [Min. Map Height](#min-map-height) [v1.0]
+* [Visualisation ](#visualisation) [v1.0]
+* [Zoom Level on Click](#zoom-level-on-click) [v1.0]
+* [Option: Pan on click](#option-pan-on-click) [v1.0]
+* [Option: Draggable](#option-draggable) [v1.0]
+* [Option: Pan Allowed](#option-pan-allowed) [v1.0]
+* [Option: Zoom Allowed](#option-zoom-allowed) [v1.0]
+* [Option: Drag & Drop GeoJSON](#option-drag--drop-geojson) [v1.1]
+* [Option: Disable Auto Fit Bounds](#option-disable-auto-fit-bounds) [v1.1]
+* [Option: Show Spinner](#option-show-spinner) [v1.2]
+* [Initial Zoom Level](#initial-zoom-level) [v1.0]
+* [Initial Map Center](#initial-map-center) [v1.0]
+* [Rows Per Batch](#rows-per-batch) [v1.2]
+* [Language](#language) [v1.2]
+* [Region](#region) [v1.2]
+* [Restrict to Country code](#restrict-to-country-code) [v1.0]
+* [Map Style](#map-style) [v1.0]
+* [Dissipating (Heatmap)](#dissipating-heatmap) [v1.0]
+* [Opacity (Heatmap)](#opacity-heatmap) [v1.0]
+* [Radius (Heatmap)](#radius-heatmap) [v1.0]
+* [Travel Mode (Directions)](#travel-mode-directions) [v1.0]
+* [Optimize Waypoints (Directions)](#optimize-waypoints-directions) [v1.0]
+* [Drawing Mode](#drawing-mode) [v1.1]
+* [Default Map Type](#default-map-type) [v1.0]
+* [Gesture Handling](#gesture-handling) [v1.0]
+* [Escape special characters](#escape-special-characters) [v1.0]
+* [Messages - No Data Found Message](#messages---no-data-found-message) [v1.0]
+* [Advanced - Initialization JavaScript Code](#advanced---initialization-javascript-code) [v1.0]
 
 _Other Attributes_
 
-* directionsPanel [new in v1.2]
-* iconBasePath [new in v1.2]
-* markerFormatFn [new in v1.2]
-* spiderfier options [new in v1.2]
-* spiderfyFormatFn [new in v1.2]
+* [directionsPanel](#directionspanel) [v1.2]
+* [iconBasePath](#iconbasepath) [v1.2]
+* [markerFormatFn](#markerformatfn) [v1.2]
+* [spiderfier options](#spiderfier-options) [v1.2]
+* [spiderfyFormatFn](#spiderfyformatfn) [v1.2]
 
 -----
 
-# Application-level Attributes
+## Application-level Attributes
 
 Set these in Shared Components / **Component Settings**. These attributes are applied to all instances of the plugin in the application.
 
-* **Google API Key**
+### Google API Key
 
   Required. If you don't set this, you will get an error popup and a "NoApiKeys" error in the console log. Refer: https://developers.google.com/maps/documentation/javascript/get-api-key#get-an-api-key
 
-* **No Address Results message**
+### No Address Results message
 
   Optional. Set this to override the default message to display if an address search returns no results.
 
-* **Directions Not Found message**
+### Directions Not Found message
 
   Optional. Set this to override the default message to display if directions are requested for locations not found.
 
-* **Directions Zero Results message**
+### Directions Zero Results message
 
   Optional. Set this to override the default message to display if directions is unable to find a route between any of the origin, destination or intervening waypoints.
 
-* **Min. Zoom**
+### Min. Zoom
 
   Minimum Zoom Level - must be 0 to 23. Set to 0 to allow zooming out to entire world map.
 
-* **Max. Zoom**
+### Max. Zoom
 
   Maximum Zoom Level - 0 to 23. Set to blank to allow zooming in to show maximum detail.
 
-* **Maximum Records**
+### Maximum Records
 
   Required. Maximum number of records to fetch from the SQL Query. Note that datasets that are very large (e.g. 10,000+) may perform poorly on the client's machine. The Heatmap option is leaner and can support larger datasets.
 
-# Region Attributes
+## Region Attributes
 
 Set these on the plugin **Region**.
+
+### Source
 
 * Source - (none)
 
   If you just want a map without any data.
 
-* Source - **Location**
+* Source - Location
 
   Set to Local Database (e.g. to use a SQL Query), Remote Database or Web Source.
 
-* Source - **Type**
+* Source - Type
 
   If Local Database, set Type to **SQL Query** or **PL/SQL Function Body returning SQL Query**.
 
   > You *can* in theory use **Table/View** but you need to ensure that the columns returned are in exactly the right order, otherwise the plugin won't interpret the results correctly.
 
-* Source - **SQL Query**
+### SQL Query
 
   The column order and data types must be exactly as the plugin expects. Refer to **[[SQL Query examples|SQL-query-examples]]** for more details.
 
-* Source - **Page Items to Submit**
+### Page Items to Submit
 
   Set to any page items if the SQL Query is dependent on any.
 
-* Advanced - **Static ID**
+### Static ID
 
   If left blank, the internal region ID will be used to generate the plugin. It is recommended to set this to a predictable value if you wish to interact with the plugin using custom JavaScript.
 
-# Region Plugin Attributes
+## Region Plugin Attributes
 
 Set these on the plugin region **Attributes**.
 
-* **Min. Map Height**
+### Min. Map Height
 
   Desired height (in pixels) of the map region. Note: the width will adjust according to the available area of the containing window.
 
-* **Visualisation** 
+### Visualisation
 
   Required. This controls how the data is presented on the map. Set to one of the following options:
 
@@ -141,7 +142,7 @@ Set these on the plugin region **Attributes**.
 
     Show a pin for every data point. Cluster pins where many pins are very close together.
 
-  * **Spiderfier** [new in v1.2]
+  * **Spiderfier** [v1.2]
 
     Show a pin for every data point. If the user clicks on a group of pins that are close to each other or overlapping, the spiderfier shifts the pins out in a spiral with lines pointing to where they were.
 
@@ -155,31 +156,31 @@ Set these on the plugin region **Attributes**.
 
     > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
 
-* **Zoom Level on Click**
+### Zoom Level on Click
 
   When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23). Set to blank to not zoom on click.
 
   See also: **Pan on click** below.
 
-* **Option: Pan on click**
+### Option: Pan on click
 
   On by default. If set, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour. NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
-* **Option: Draggable**
+### Option: Draggable
 
   Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered (refer to [[Plugin Events Reference|Plugin-Events-Reference]]).
 
   > **NOTE:** The Draggable option does not work with the Directions visualisation.
 
-* **Option: Pan Allowed**
+### Option: Pan Allowed
 
   On by default. Set this to allow the user to pan (move) the map view to different points interactively. To fix the map to the starting location, switch this attribute off.
 
-* **Option: Zoom Allowed**
+### Option: Zoom Allowed
 
   On by default. Set this to allow the user to zoom the map interactively. To fix the map to the initial zoom level, switch this attribute off.
 
-* **Option: Drag & Drop GeoJSON** [new in v1.1]
+### Option: Drag & Drop GeoJSON
 
   Allow user to drag and drop a GeoJSON file onto the map. The features in the GeoJSON will be rendered into a data layer on the map.
 
@@ -193,23 +194,23 @@ Set these on the plugin region **Attributes**.
   });
   ````
 
-* **Option: Disable Auto Fit Bounds** [new in v1.1]
+### Option: Disable Auto Fit Bounds
 
   By default, whenever the map data is refreshed, the map will be automatically panned/zoomed to fit the bounds of all the pins. Set this option to *stop* the map from automatically fitting the bounds.
 
-* **Option: Show Spinner** [new in v1.2]
+### Option: Show Spinner
 
   Show APEX "waiting" spinner while data is loading or refreshing.
 
-* **Initial Zoom Level**
+### Initial Zoom Level
 
   Initial zoom level (0..23) if no data is loaded. Default is 2. If data is loaded, this attribute has no effect.
 
-* **Initial Map Center**
+### Initial Map Center
 
   Set the latitude and longitude as a pair of numbers, delimited by commas, to be used to position the map on page load, if no pin coordinates have been provided by the page item. Default is 0,0. If data is loaded, this attribute has no effect. Note: number values must be expressed using dot (.) as the decimal separator.
 
-* **Rows Per Batch** [new in v1.2]
+### Rows Per Batch
 
   Load the pins in multiple ajax calls, with this number of rows per batch. Setting this attribute increases the overall time required to load all the data, but allows the map to start showing some pins earlier, making it more user-friendly.
 
@@ -219,7 +220,7 @@ Set these on the plugin region **Attributes**.
 
   This attribute is not applicable for the Heatmap visualisation, which needs to load all the data before it can be rendered visually.
 
-* **Language** [new in v1.2]
+### Language
 
   By default, the map uses the user's preferred language setting as specified in the browser, when displaying textual information such as the names for controls, copyright notices, driving directions and labels on maps. In most cases, it's preferable to respect the browser setting and leave this attribute blank.
 
@@ -227,7 +228,7 @@ Set these on the plugin region **Attributes**.
 
   Substitution syntax allowed, e.g. `&P1_LANGUAGE.` Note that the page must be reloaded if the language is changed.
 
-* **Region** [new in v1.2]
+### Region
 
   When you load the map it applies a default bias for application behavior towards the United States. If you want to serve different map tiles or bias the application (such as biasing geocoding results towards the region), you can override this default behavior by setting the Region attribute.
 
@@ -235,35 +236,35 @@ Set these on the plugin region **Attributes**.
 
   > As the developer of an application using Google Maps it is your responsibility to ensure that your application complies with local laws by ensuring that the correct region localization is applied for the country in which the application is hosted.
 
-* **Restrict to Country code**
+### Restrict to Country code
 
   Used when performing an address search. Leave blank to allow geocoding to find any place on earth (see example below). Set to country code (see https://developers.google.com/public-data/docs/canonical/countries_csv for valid values) to restrict geocoder to that country. You can load a table of country codes in your application by running the [countries_data.sql](https://github.com/jeffreykemp/jk64-plugin-reportmap/blob/master/countries_data.sql) script.
 
-* **Map Style**
+### Map Style
 
   Change the default map style. You can generate your own map styles with [this tool](http://gmaps-samples-v3.googlecode.com/svn/trunk/styledmaps/wizard/index.html) or copy one from a site like <https://snazzymaps.com/>.
 
-* **Dissipating** (Heatmap)
+### Dissipating (Heatmap)
 
   Only applicable if **Visualisation** is **Heatmap**. Specifies whether heatmaps dissipate on zoom. Yes means the radius of influence of a data point is specified by the radius option only. When dissipating is disabled, the radius option is interpreted as a radius at zoom level 0. Default is No.
 
-* **Opacity** (Heatmap)
+### Opacity (Heatmap)
 
   Only applicable if **Visualisation** is **Heatmap**. The opacity of the heatmap, expressed as a number between 0 and 1. Default is 0.6.
 
-* **Radius** (Heatmap)
+### Radius (Heatmap)
 
   Only applicable if **Visualisation** is **Heatmap**. The radius of influence for each data point, in pixels. Default is 5 pixels.
 
-* **Travel Mode** (Directions)
+### Travel Mode (Directions)
 
   Only applicable if **Visualisation** is set to "Directions". Select the mode of transport when showing directions. Possible values include Driving (default), Walking, Bicycling, and Transit (public transport).
 
-* **Optimize Waypoints** (Directions)
+### Optimize Waypoints (Directions)
 
   Only applicable if **Visualisation** is **Directions**. If set to Yes, the intermediate waypoints may be reordered to reduce cost. Default is No (waypoint order is retained).
 
-* **Drawing Mode** [new in v1.1]
+### Drawing Mode
 
   Setting any of these Drawing Modes enables the [Google Maps Drawing Library](https://developers.google.com/maps/documentation/javascript/drawinglayer). A button will be added to the top of the map for each shape, allowing the user to select a shape to draw.
 
@@ -281,7 +282,7 @@ Set these on the plugin region **Attributes**.
 
   > Any shapes drawn, loaded or retrieved using the drawing library **are independent** of the pins that might also be shown in the map derived from the report query. In particular, retrieving the shapes as a GeoJSON document does not include points for the pins that may have been loaded by the region query, as these pins are not rendered using the drawing library.
 
-* **Default Map Type**
+### Default Map Type
 
   Initial map type shown on page load. The user may change the map type.
 
@@ -290,7 +291,7 @@ Set these on the plugin region **Attributes**.
   * **Hybrid**
   * **Terrain**
 
-* **Gesture Handling**
+### Gesture Handling
 
   This attribute allows you to select how the map responds to touch gestures on a mobile device. Mobile web users often get frustrated when trying to scroll the page, but an embedded map captures their swipe and pans the map instead. This can even lead to users getting stuck on the map and having to reload the page in order to get back to the rest of the page.
 This option allows you to make scrolling more intuitive and less frustrating map interaction experience on mobile browsers. This may be set to one of the following values:
@@ -304,15 +305,15 @@ This option allows you to make scrolling more intuitive and less frustrating map
   If the page is not scrollable, "auto" sets the gesture handling to greedy.
   If the map is in an iFrame, "auto" sets the gesture handling to cooperative because the API can't determine whether the page is scrollable.
 
-* **Escape special characters**
+### Escape special characters
 
   This is relevant only to the "flex fields", if supplied in the SQL Query. By default any special characters (such as < and >) will be escaped prior to sending to the client, in order to protect against XSS attacks and to allow the original data to be rendered exactly as entered. To disable this escaping, set this attribute to No.
 
-* Messages - **No Data Found Message**
+### Messages - **No Data Found Message**
 
   Set this to customise the message shown in a popup InfoWindow if the SQL Query returns no rows.
 
-* Advanced - **Initialization JavaScript Code**
+### Advanced - **Initialization JavaScript Code**
 
   > This is not supported in the backport version (for APEX 5.0.3 to 18.1).
 
@@ -330,11 +331,11 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
   > To have some code run *after* the data is loaded, create a Dynamic Action on the [mapLoaded](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference) event.
 
-# Other Attributes
+## Other Attributes
 
 These attributes are not (currently) able to be set declaratively on the plugin. They can be set by adding code to the **JavaScript Initialization Code**.
 
-* **directionsPanel** [new in v1.2]
+### directionsPanel
 
   Set this to nominate a `<div>` on your page in which to display human-readable turn-by-turn directions when a Route Map is shown in the map. For example:
   ````
@@ -346,7 +347,7 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   <div id="directionspanel"></div>
   ````
 
-* **iconBasePath** [new in v1.2]
+### iconBasePath
 
   Set this to a string which will be prepended to the `icon` column from your query. This is useful if all your icons are at the same location; setting this can significantly reduce the volume of data downloaded to the client, since you don't need to include the full path with each row of data.
   ````
@@ -357,7 +358,7 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   this.options.iconBasePath = '#APP_IMAGES#';
   ````
 
-* **markerFormatFn** [new in v1.2]
+### markerFormatFn
 
   Set this to a JavaScript function that will be called for each marker. It may be used to customise the format of the marker using whatever logic you may require. For example:
   ````
@@ -395,7 +396,7 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   ````
   You can refer to the flex fields using `flex.a1`, `flex.a2`, ... `flex.a10`. They will all be strings so if you need to do math on them you would convert them to numbers first (e.g. using `parseInt` or `parseFloat`).
 
-* **spiderfier options** [new in v1.2]
+### spiderfier options
 
   You can override the default options for the Spiderfier visualisation by setting `this.options.spiderfier`. For example:
   ````
@@ -404,7 +405,7 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   ````
   Documentation of the Spiderfier options may be found [here](https://github.com/jawj/OverlappingMarkerSpiderfier).
 
-* **spiderfyFormatFn** [new in v1.2]
+### spiderfyFormatFn
 
   Set this to a JavaScript function to be used to change the format of markers when they are spiderfied or unspiderfied by the Spiderfier visualisation. For example:
   ````
