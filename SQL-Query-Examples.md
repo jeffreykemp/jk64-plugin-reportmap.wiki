@@ -90,7 +90,9 @@ The plugin uses the positional order of the columns in your query. Any additiona
 
 * **geoJson**
 
-> *Planned for v1.3*
+  > *Planned for v1.3*
+  
+  > This query structure is required if you use Visualisation **geoJson**.
 
   Features may be loaded via a SQL query that returns them in **[geoJson](https://geojson.org/)** format.
 
