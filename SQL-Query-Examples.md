@@ -90,6 +90,8 @@ The plugin uses the positional order of the columns in your query. Any additiona
 
 * **geoJson**
 
+> *Planned for v1.3*
+
   Features may be loaded via a SQL query that returns them in **[geoJson](https://geojson.org/)** format.
 
   The query may simply return a VARCHAR2 or CLOB column containing one or more geoJson documents:
