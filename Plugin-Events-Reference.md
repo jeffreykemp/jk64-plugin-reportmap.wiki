@@ -2,22 +2,22 @@
 
 You can add Dynamic Actions to respond to various events from the map.
 
-* addressFound [v1.0]
-* addFeature / removeFeature [v1.1]
-* batchLoaded [v1.2]
-* directions [v1.0]
-* geolocate [v1.0]
-* loadedGeoJson [v1.1]
-* mapClick [v1.0]
-* mapLoaded [v1.0]
-* mapRefreshed [v1.1]
-* markerAdded [v1.1]
-* markerClick [v1.0]
-* markerDrag [v1.0]
-* *mouseoverFeature / mouseoutFeature [v1.3]*
-* selectFeature / unselectFeature [v1.1]
-* setGeometry [v1.1]
-* spiderfy / unspiderfy [v1.2]
+* [addressFound](#addressfound) [v1.0]
+* [addFeature / removeFeature](#addfeature--removefeature) [v1.1]
+* [batchLoaded](#batchloaded) [v1.2]
+* [directions](#directions) [v1.0]
+* [geolocate](#geolocate) [v1.0]
+* [loadedGeoJson](#loadedgeojson) [v1.1]
+* [mapClick](#mapclick) [v1.0]
+* [mapLoaded](#maploaded) [v1.0]
+* [mapRefreshed](#maprefreshed) [v1.1]
+* [markerAdded](#markeradded) [v1.1]
+* [markerClick](#markerclick) [v1.0]
+* [markerDrag](#markerdrag) [v1.0]
+* *[mouseoverFeature / mouseoutFeature](#mouseoverfeature--mouseoutfeature) [v1.3]*
+* [selectFeature / unselectFeature](#selectfeature--unselectfeature) [v1.1]
+* [setGeometry](#setgeometry) [v1.1]
+* [spiderfy / unspiderfy](#spiderfy--unspiderfy) [v1.2]
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
