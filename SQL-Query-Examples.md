@@ -126,7 +126,7 @@ The plugin uses the positional order of the columns in your query. Any additiona
   where  geometry is not null
   ````
 
-  This example embeds properties in the geoJson document:
+  This example embeds properties in the geoJson document; this is preferred because any arbitrary properties may be added without using "flex" fields:
 
   ````
   select json_object(
