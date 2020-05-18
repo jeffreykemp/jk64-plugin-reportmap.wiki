@@ -87,3 +87,52 @@ The plugin uses the positional order of the columns in your query. Any additiona
                ,tol   => 0.0001 /*metres*/
                ,unit  => 'unit=KM') < :p1_radius)
   ````
+
+* **geoJson**
+
+  Features may be loaded via a SQL query that returns them in **[geoJson](https://geojson.org/)** format.
+
+  The query may simply return a VARCHAR2 or CLOB column containing one or more geoJson documents:
+
+  ````
+  select geojson
+  from   mytable
+  ````
+
+  Additional fields may optionally be used to add the `name`, `id` properties, and up to 10 flex fields:
+
+  ````
+  select geojson
+        ,name
+        ,id
+        ,col1, col2, ... col10
+  from   mytable
+  ````
+
+  This example uses a data source that only provides the geometry for the features; the query wraps the geometry data with a geoJson document:
+
+  ````
+  select '{"type":"Feature","geometry":'
+         || geometry
+         || '}' as geojson
+        ,country as name
+  from   country_borders
+  where  geometry is not null
+  ````
+
+  This example embeds properties in the geoJson document:
+
+  ````
+  select json_object(
+           'type' is 'Feature',
+           'geometry' is c.geometry,
+           'properties' is json_object(
+               'id' is c.id,
+               'name' is c.country,
+               'population' is c.pop
+           )
+           returning clob
+       ) as geojson
+  from   country_borders c
+  where  c.geometry is not null
+  ````
