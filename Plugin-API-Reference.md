@@ -1,3 +1,17 @@
+## API Reference
+
+* [click](#click) [v1.0]
+* [deleteAllFeatures](#deleteallfeatures) [v1.1]
+* [deleteSelectedFeatures](#deleteselectedfeatures) [v1.1]
+* [geolocate](#geolocate) [v1.0]
+* [getAddressByPos](#getaddressbypos) [v1.0]
+* [gotoAddress](#gotoaddress) [v1.0]
+* [gotoPos](#gotopos) [v1.0]
+* [gotoPosByString](#gotoposbystring) [v1.0]
+* [loadGeoJsonString](#loadgeojsonstring) [v1.1]
+* [showDirections](#showdirections) [v1.0]
+* [google.maps.Map instance](#googlemapsmap-instance) [v1.0]
+
 To create custom interactions with a map on your page you can either write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below) or you can call any of the plugin API methods listed below.
 
 It is recommended that you set the **Static ID** attribute on your reportmap region. This makes it easy to refer to the correct instance of the reportmap object. If your Static ID is `mymap`, the jQuery plugin ID will be `map_mymap`. This ID is used in the examples below, you will need to replace this with your own.
@@ -7,7 +21,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("...method to call here...");
   ````
 
-* **click**
+### click
 
   Search the report for a pin by its `id` value (as returned by the SQL query), and "click" it.
 
@@ -16,7 +30,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("click", "12345");
   ````
 
-* **deleteAllFeatures** [new in 1.1]
+### deleteAllFeatures
 
   Remove all GeoJSON features from the map.
 
@@ -25,7 +39,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("deleteAllFeatures");
   ````
 
-* **deleteSelectedFeatures** [new in 1.1]
+### deleteSelectedFeatures
 
   Remove any selected GeoJSON features from the map. The user can select one or more features by first clicking on them.
 
@@ -34,7 +48,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("deleteSelectedFeatures");
   ````
 
-* **geolocate**
+### geolocate
 
   Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
 
@@ -45,7 +59,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("geolocate");
   ````
 
-* **getAddressByPos**
+### getAddressByPos
 
   Search for the closest address to the given lat / long position using `google.maps.Geocoder` and raise <strong>addressfound</strong> trigger if successful.
 
@@ -56,7 +70,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("getAddressByPos", -24.8848, 113.6566);
   ````
 
-* **gotoAddress**
+### gotoAddress
 
   Search the map for an address using `google.maps.Geocoder`; if found, put a pin at that location and raise addressfound trigger.
 
@@ -67,7 +81,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoAddress", "5 The Esplanade, Perth");
   ````
 
-* **gotoPos**
+### gotoPos
 
   Place or move the user's pin to the given location.
 
@@ -76,7 +90,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoPos", -24.8848, 113.6566);
   ````
 
-* **gotoPosByString**
+### gotoPosByString
 
   Parse a string as a lat,long pair and put a pin at that location.
 
@@ -85,7 +99,7 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoPosByString", "-24.8848,113.6566");
   ````
 
-* **loadGeoJsonString** [new in 1.1]
+### loadGeoJsonString
 
   Load a set of features specified in a GeoJSON object.
 
@@ -101,7 +115,7 @@ Most methods are invoked via the jQuery plugin, e.g.
      }');
   ````
 
-* **showDirections**
+### showDirections
 
   Show a route from one point to another. Each point may be designated by a lat,long pair, or by a street address or other location description. The default travel mode is "Driving".
 
@@ -120,7 +134,7 @@ Most methods are invoked via the jQuery plugin, e.g.
       "DRIVING");
   ````
 
-* **google.maps.Map** instance
+### google.maps.Map instance
 
   The Google Map object created by the plugin can be used directly; this supports the full range of capabilities as <strong>[documented here](https://developers.google.com/maps/documentation/javascript/reference/)</strong>.
 
