@@ -56,6 +56,8 @@ _Other Attributes_
 * [spiderfier options](#spiderfier-options) [v1.2]
 * [spiderfyFormatFn](#spiderfyformatfn) [v1.2]
 
+_Appendix_
+
 * [v0.x Attributes Removed in v1.0](#v0x-attributes-removed-in-v10)
 
 -----
