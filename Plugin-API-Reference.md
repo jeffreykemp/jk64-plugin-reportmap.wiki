@@ -1,5 +1,7 @@
 ## API Reference
 
+To create custom interactions with a map on your page you can either write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below) or you can call any of the plugin API methods listed below.
+
 * [click](#click) [v1.0]
 * [deleteAllFeatures](#deleteallfeatures) [v1.1]
 * [deleteSelectedFeatures](#deleteselectedfeatures) [v1.1]
@@ -12,7 +14,7 @@
 * [showDirections](#showdirections) [v1.0]
 * [google.maps.Map instance](#googlemapsmap-instance) [v1.0]
 
-To create custom interactions with a map on your page you can either write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below) or you can call any of the plugin API methods listed below.
+### Using the API
 
 It is recommended that you set the **Static ID** attribute on your reportmap region. This makes it easy to refer to the correct instance of the reportmap object. If your Static ID is `mymap`, the jQuery plugin ID will be `map_mymap`. This ID is used in the examples below, you will need to replace this with your own.
 
