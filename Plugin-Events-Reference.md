@@ -1,26 +1,27 @@
-### Plugin Events
+## Plugin Events
 
 You can add Dynamic Actions to respond to various events from the map.
 
-* addressFound
-* addFeature / removeFeature [new in v1.1]
-* batchLoaded [new in v1.2]
-* directions
-* geolocate
-* loadedGeoJson [new in v1.1]
-* mapClick
-* mapLoaded
-* mapRefreshed [new in v1.1]
-* markerAdded [new in v1.1]
-* markerClick
-* markerDrag
-* selectFeature / unselectFeature [new in v1.1]
-* setGeometry [new in v1.1]
-* spiderfy / unspiderfy [new in v1.2]
+* addressFound [v1.0]
+* addFeature / removeFeature [v1.1]
+* batchLoaded [v1.2]
+* directions [v1.0]
+* geolocate [v1.0]
+* loadedGeoJson [v1.1]
+* mapClick [v1.0]
+* mapLoaded [v1.0]
+* mapRefreshed [v1.1]
+* markerAdded [v1.1]
+* markerClick [v1.0]
+* markerDrag [v1.0]
+* *mouseoverFeature / mouseoutFeature [v1.3]*
+* selectFeature / unselectFeature [v1.1]
+* setGeometry [v1.1]
+* spiderfy / unspiderfy [v1.2]
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
-* **addressFound**
+### addressFound
 
   This fires if the user enters an address, or clicks the map, and a geocode result is found. The event provides the following attributes accessible via Javascript:
 
@@ -33,14 +34,14 @@ You can add Dynamic Actions to respond to various events from the map.
 
   Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
 
-* **addFeature** / **removeFeature** [new in v1.1]
+### addFeature / removeFeature
 
   Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user adds or removes a feature. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was added or removed ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
-* **batchLoaded**
+### batchLoaded
 
   This fires after each intermediate batch of results has been loaded. Only occurs if the **Rows Per Batch** attribute is set. The event provides the following attributes accessible via Javascript:
 
@@ -49,7 +50,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query so far
   * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query so far
 
-* **directions**
+### directions
 
   This fires if directions are shown. The event provides the following attributes accessible via Javascript:
 
@@ -59,7 +60,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.legs` = number of legs (hops) in the journey
   * `this.data.directions` = the [google.maps.DirectionsResult](https://developers.google.com/maps/documentation/javascript/reference/directions#DirectionsResult) with all the details of the route [added in v1.2]
 
-* **geolocate**
+### geolocate
 
   This fires if the geolocate option is on and the user's current location was able to be determined. The event provides the following attributes accessible via Javascript:
 
@@ -67,14 +68,14 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the approximate Latitude of the user's current location
   * `this.data.lng` = the approximate Longitude of the user's current location
 
-* **loadedGeoJson** [new in v1.1]
+### loadedGeoJson
 
   Only applicable if the Option: Drag & Drop GeoJSON is set. This fires after a GeoJSON document (whether a file or a JSON fragment) is dropped onto the map and successfully loaded. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.geoJson` = the GeoJSON document as a parsed JSON object
 
-* **mapClick**
+### mapClick
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
 
@@ -82,9 +83,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the point where the user clicked
   * `this.data.lng` = the Longitude of the point where the user clicked
 
-* **mapLoaded**
-
-  > *Note: due to a bug this event does not fire correctly in v1.0; this is fixed in v1.1*
+### mapLoaded
 
   This fires after the map has been initialised and the data first loaded. It does not fire, however, if the plugin does not have a data source (i.e. a query). The event has the following attributes accessible via Javascript:
 
@@ -95,7 +94,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference) attribute.
 
-* **mapRefreshed** [new in v1.1]
+### mapRefreshed
 
   This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. It does not fire if the plugin does not have a data source (i.e. a query). The event has the following attributes accessible via Javascript:
 
@@ -104,7 +103,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query [added in v1.1]
   * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query [added in v1.1]
 
-* **markerAdded** [new in v1.1]
+### markerAdded
 
   This fires after the map data is loaded or refreshed, for each new pin that has been added to the map. If the pin was previously already shown on the map (based on record ID), this event does not fire for that pin. The event has the following attributes accessible via Javascript:
 
@@ -116,7 +115,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
   * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
-* **markerClick**
+### markerClick
 
   This fires when the user clicks on one of the report markers that were shown on the map. The event has the following attributes accessible via Javascript:
 
@@ -130,7 +129,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
   >  NOTE: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
 
-* **markerDrag**
+### markerDrag
 
   Only applicable if the Draggable option is switched on. This fires after the user drags one of the report markers to another location on the amp. The event has the following attributes accessible via Javascript:
 
@@ -142,23 +141,34 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
   * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
-* **selectFeature** / **unselectFeature** [new in v1.1]
+### *mouseoverFeature / mouseoutFeature [planned for v1.3]*
 
-  Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user selects or unselects a feature. The event has the following attributes accessible via Javascript:
+  This fires when the user moves the mouse over or out from a feature (i.e. one loaded via geoJson). The event has the following attributes accessible via JavaScript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was selected or unselected ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
 
-* **setGeometry** [new in v1.1]
+  You can access any properties associated with the feature via the `getProperty` function, e.g. `this.data.feature.getProperty('name')`. Properties can also be set using `setProperty`.
 
-  Only applicable if the Drawing Library is enabled (by setting Drawing Mode). This fires when the user changes the geometry of a feature (i.e. drags it to a new location). The event has the following attributes accessible via Javascript:
+### selectFeature / unselectFeature
+
+  This fires when the user selects or unselects a feature (i.e. one loaded via geoJson). (v1.2: only fires if the Drawing Library is enabled (by setting Drawing Mode)). The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.feature` = the feature that was selected or unselected ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
+
+  You can access any properties associated with the feature via the `getProperty` function, e.g. `this.data.feature.getProperty('name')`. Properties can also be set using `setProperty`.
+
+### setGeometry
+
+  This fires when the user changes the geometry of a feature (i.e. drags it to a new location). Only applicable if the Drawing Library is enabled (by setting Drawing Mode). The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.feature` = the feature that was added ([google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature) object)
   * `this.data.newGeometry` = the new geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
   * `this.data.oldGeometry` = the old geometry ([google.maps.Data.Geometry](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Geometry)) for the feature
 
-* **spiderfy** / **unspiderfy** [new in v1.2]
+### spiderfy / unspiderfy
 
   Applicable if the Visualisation is set to **Spiderfier**. These fire when the spiderfier "spiderfies" or "unspiderfies" one or more pins. For example, if a cluster of pins are very close together, and the user clicks on one of them, the spiderfier spreads the pins out in a circle or spiral, and then the "spiderfy" event fires. If the user then clicks on some other unrelated pin, or zooms in or out of the map, the spiderifier restores the original position of the pins, and the "unspiderfy" event fires. These events have the following attributes accessible via Javascript:
 
@@ -166,6 +176,8 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.markers` = an array of [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) objects that were spiderfied or unspiderfied
 
 -----
+
+### Appendix
 
 **this.data.result.address_components**
 
