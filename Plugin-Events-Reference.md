@@ -18,6 +18,7 @@ You can add Dynamic Actions to respond to various events from the map.
 * [selectFeature / unselectFeature](#selectfeature--unselectfeature) [v1.1]
 * [setGeometry](#setgeometry) [v1.1]
 * [spiderfy / unspiderfy](#spiderfy--unspiderfy) [v1.2]
+* [Appendix](#appendix)
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
@@ -141,7 +142,9 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
   * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
-### *mouseoverFeature / mouseoutFeature [planned for v1.3]*
+### *mouseoverFeature / mouseoutFeature*
+
+> *Planned for v1.3*
 
   This fires when the user moves the mouse over or out from a feature (i.e. one loaded via geoJson). The event has the following attributes accessible via JavaScript:
 
