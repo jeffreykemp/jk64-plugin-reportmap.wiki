@@ -112,9 +112,11 @@ The plugin uses the positional order of the columns in your query. Any additiona
   This example uses a data source that only provides the geometry for the features; the query wraps the geometry data with a geoJson document:
 
   ````
-  select '{"type":"Feature","geometry":'
-         || geometry
-         || '}' as geojson
+  select json_object(
+           'type' is 'Feature',
+           'geometry' is c.geometry
+           returning clob
+         ) as geojson
         ,country as name
   from   country_borders
   where  geometry is not null
