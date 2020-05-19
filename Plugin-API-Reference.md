@@ -10,8 +10,10 @@ To create custom interactions with a map on your page you can either write your 
 * [gotoAddress](#gotoaddress) [v1.0]
 * [gotoPos](#gotopos) [v1.0]
 * [gotoPosByString](#gotoposbystring) [v1.0]
+* [hideMessage](#hidemessage) [v1.3]
 * [loadGeoJsonString](#loadgeojsonstring) [v1.1]
 * [showDirections](#showdirections) [v1.0]
+* [showMessage](#showmessage) [v1.3]
 * [google.maps.Map instance](#googlemapsmap-instance) [v1.0]
 
 ### Using the API
@@ -101,6 +103,17 @@ Most methods are invoked via the jQuery plugin, e.g.
   $("#map_mymap").reportmap("gotoPosByString", "-24.8848,113.6566");
   ````
 
+### hideMessage
+
+  > Planned for v1.3
+
+  Hide the Warning/Error message.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("hideMessage");
+  ````
+
 ### loadGeoJsonString
 
   Load a set of features specified in a GeoJSON object.
@@ -134,6 +147,17 @@ Most methods are invoked via the jQuery plugin, e.g.
       "-24.8848,113.6566",
       "Exmouth, Western Australia",
       "DRIVING");
+  ````
+
+### showMessage
+
+  > Planned for v1.3
+
+  Show a Warning/Error message. The message is shown in a light yellow box centered left in the viewing window.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("showMessage", "Carmen Sandiego not found.");
   ````
 
 ### google.maps.Map instance
