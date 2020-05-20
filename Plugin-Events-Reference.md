@@ -14,7 +14,7 @@ You can add Dynamic Actions to respond to various events from the map.
 * [markerAdded](#markeradded) [v1.1]
 * [markerClick](#markerclick) [v1.0]
 * [markerDrag](#markerdrag) [v1.0]
-* *[mouseoverFeature / mouseoutFeature](#mouseoverfeature--mouseoutfeature) [v1.3]*
+* [mouseoverFeature / mouseoutFeature](#mouseoverfeature--mouseoutfeature) [v1.3]
 * [selectFeature / unselectFeature](#selectfeature--unselectfeature) [v1.1]
 * [setGeometry](#setgeometry) [v1.1]
 * [spiderfy / unspiderfy](#spiderfy--unspiderfy) [v1.2]
@@ -142,9 +142,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.attr01`..`this.data.attr10` = additional flex fields from the SQL query, if provided
   * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
-### *mouseoverFeature / mouseoutFeature*
-
-> *Planned for v1.3*
+### mouseoverFeature / mouseoutFeature
 
   This fires when the user moves the mouse over or out from a feature (i.e. one loaded via geoJson). The event has the following attributes accessible via JavaScript:
 
