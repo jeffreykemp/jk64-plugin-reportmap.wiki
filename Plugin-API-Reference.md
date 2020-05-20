@@ -105,8 +105,6 @@ Most methods are invoked via the jQuery plugin, e.g.
 
 ### hideMessage
 
-  > Planned for v1.3
-
   Hide the Warning/Error message.
 
   Example:
@@ -150,8 +148,6 @@ Most methods are invoked via the jQuery plugin, e.g.
   ````
 
 ### showMessage
-
-  > Planned for v1.3
 
   Show a Warning/Error message. The message is shown in a light yellow box centered left in the viewing window.
 
