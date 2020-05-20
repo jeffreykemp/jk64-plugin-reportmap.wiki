@@ -88,9 +88,7 @@ The plugin uses the positional order of the columns in your query. Any additiona
                ,unit  => 'unit=KM') < :p1_radius)
   ````
 
-* **geoJson**
-
-  > *Planned for v1.3*
+* **geoJson** [v1.3]
   
   > This query structure is required if you use Visualisation **geoJson**.
 
