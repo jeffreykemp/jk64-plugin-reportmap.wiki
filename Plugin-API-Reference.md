@@ -133,9 +133,10 @@ Most methods are invoked via the jQuery plugin, e.g.
   Show a route from one point to another. Each point may be designated by a lat,long pair, or by a street address or other location description. The default travel mode is "Driving".
 
   Parameters:
-    * origin = start location
-    * destination = end location
-    * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'` (note: must be uppercase)
+
+  * origin = start location
+  * destination = end location
+  * travelMode = (optional) - may be `'DRIVING'`, `'WALKING'`, `'BICYCLING'`, or `'TRANSIT'` (note: must be uppercase)
 
   > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
 
