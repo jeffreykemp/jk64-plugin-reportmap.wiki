@@ -115,3 +115,7 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 ### Static Value
 
   Provide a single static value. Substitution syntax is allowed, e.g. `&P1_ITEM.` - note that this is determined when the page is rendered on the server.
+
+## Affected Elements
+
+  Must be set to the map Region.
