@@ -1,8 +1,8 @@
-### Welcome to the JK64 Report Google Map wiki
+# JK64 Report Google Map wiki
 
 This region plugin for Oracle Application Express renders a Google Map, showing a number of pins based on a query you supply with Latitude, Longitude, Name (pin hovertext), and unique id.
 
-## Plugin Reference
+## Region Plugin: JK64 Report Google Map R1
 
 * [[SQL Query examples|SQL-query-examples]]
 * [[Plugin Attributes|plugin-attributes-reference]]
@@ -11,10 +11,19 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * [[Upgrading from an earlier version|Upgrading]]
 * [[Known Issues]]
 
-## Release 1.3.1
-* Status: [Released Jun 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+### Release 1.4
+* Status: [Released Aug 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
+
+## Dynamic Action Plugin: JK64 Report Google Map R1 Action
+
+* [[Plugin Attributes|da-plugin-attributes-reference]]
+
+### Release 1.0
+* Status: [Released Aug 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+* Plugin Name: **JK64 Report Google Map R1 Action**
+* Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_DA_R1**
 
 ## Useful external links:
 
