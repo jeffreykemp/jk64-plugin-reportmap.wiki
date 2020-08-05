@@ -36,19 +36,19 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 ### Search map by Address
 
-  This runs the [gotoAddress] API for the address indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [gotoAddress](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#gotoaddress) API for the address indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Get Address at Location
 
-  This runs the [getAddressByPos] API for the lat/long indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [getAddressByPos](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#getaddressbypos) API for the lat/long indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Place Marker
 
-  This runs the [gotoPosByString] API for the lat/long or address indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [gotoPosByString](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#gotoposbystring) API to put a pin on the map. The lat/long or address is derived from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Go to Device Location
 
-  This runs the [geolocate] API.
+  This runs the [geolocate](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#geolocate) API to search for the user device's location using navigator.geolocation.getCurrentPosition, if possible (and allowed by the user).
 
 ### Fit Bounds
 
@@ -58,39 +58,43 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 ### Pan To
 
-  This runs the [panTo] API for the lat/long indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [panTo] API to pan the map to the lat/long given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Restrict to bounds
 
-  This runs the [restrictTo] API for the lat/long bounds indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [restrictTo] API to restrict the map to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
   The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
+
+  The user will be able to pan around the map as long as at least part of the bounds are shown somewhere in the region.
 
 ### Restrict to bounds (strict mode)
 
-  This runs the [restrictToStrict] API for the lat/long bounds indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [restrictToStrict] API to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
   The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
 
+  The user will not be able to pan the map to see anywhere outside the bounds set.
+
 ### Load GeoJSON
 
-  This runs the [loadGeoJsonString] API for the geoJson document given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [loadGeoJsonString](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#loadgeojsonstring) API to load a set of features specified in a GeoJSON object. The geoJson document is derived from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Delete All Features
 
-  This runs the [deleteAllFeatures] API.
+  This runs the [deleteAllFeatures](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#deleteallfeatures) API to remove all GeoJSON features from the map.
 
 ### Delete Selected Features
 
-  This runs the [deleteSelectedFeatures] API.
+  This runs the [deleteSelectedFeatures](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#deleteselectedfeatures) API to remove any selected GeoJSON features from the map. The user can select one or more features by first clicking on them.
 
 ### Show Message
 
-  This runs the [showMessage] API for the message given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [showMessage](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#showmessage) API to show a Warning/Error message. The message is shown in a light yellow box centered left in the viewing window. The message is derived from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Hide Message
 
-  This runs the [hideMessage] API.
+  This runs the [hideMessage](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#hidemessage) API to hide the Warning/Error message.
 
 ## Source Type
 
