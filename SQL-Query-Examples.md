@@ -6,11 +6,11 @@ If set to **Local Database**, the **Source Type** may be set to **Table / View**
 
 ### **Table / View**
 
-Set the source table or view to get the data from. The plugin will get the data from the source according to column name(s) expected by the selected Visualisation; if the table or view does not have columns with the correct names, the plugin will fail to load the data.
+Set the source table or view to get the data from. The plugin will get the data from the source according to column name(s) expected by the selected Visualisation; if the table or view does not have columns with the correct names, the plugin will fail to load the data. Any other columns will simply be ignored.
 
-* Pin visualisations (including Route Map, Marker Clustering, Spiderfier): `lat, lng, name, id`
+* Pin visualisations (including Route Map, Marker Clustering, Spiderfier): `lat`, `lng`, `name`, `id`
 
-* Heatmap visualisation: `lat, lng, weight`
+* Heatmap visualisation: `lat`, `lng`, `weight`
 
 * GeoJson visualisation: `geojson`
 
