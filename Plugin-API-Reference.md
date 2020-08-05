@@ -5,6 +5,7 @@ To create custom interactions with a map on your page you can either write your 
 * [click](#click) [v1.0]
 * [deleteAllFeatures](#deleteallfeatures) [v1.1]
 * [deleteSelectedFeatures](#deleteselectedfeatures) [v1.1]
+* [fitBounds](#fitbounds) [v1.4]
 * [geolocate](#geolocate) [v1.0]
 * [getAddressByPos](#getaddressbypos) [v1.0]
 * [gotoAddress](#gotoaddress) [v1.0]
@@ -51,6 +52,15 @@ Most methods are invoked via the jQuery plugin, e.g.
   Example:
   ````
   $("#map_mymap").reportmap("deleteSelectedFeatures");
+  ````
+
+### fitBounds
+
+  Pan/Zoom the map to show the given bounds.
+
+  Example:
+  ````
+  $("#map_mymap").fitBounds( {north:-10, south:-44, west:110, east:155} );
   ````
 
 ### geolocate
