@@ -12,6 +12,7 @@ To create custom interactions with a map on your page you can either write your 
 * [gotoPosByString](#gotoposbystring) [v1.0]
 * [hideMessage](#hidemessage) [v1.3]
 * [loadGeoJsonString](#loadgeojsonstring) [v1.1]
+* [panToByString](#pantobystring) [v1.4]
 * [showDirections](#showdirections) [v1.0]
 * [showMessage](#showmessage) [v1.3]
 * [google.maps.Map instance](#googlemapsmap-instance) [v1.0]
@@ -126,6 +127,15 @@ Most methods are invoked via the jQuery plugin, e.g.
             "coordinates": [125.6, 10.1]
         }
      }');
+  ````
+
+### panToByString
+
+  Pan to the given location determined by a lat,long pair or by a street address or other location description.
+
+  Example:
+  ````
+  $("#map_mymap").reportmap("panToByString", "Barcelona, Spain");
   ````
 
 ### showDirections
