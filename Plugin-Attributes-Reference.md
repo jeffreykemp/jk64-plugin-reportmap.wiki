@@ -431,7 +431,7 @@ These attributes are not set declaratively on the plugin. They can be set by add
   ````
   > Note: if options.spiderfier.basicFormatEvents = true, status will be `SPIDERFIED` or `UNSPIDERFIED`; if options.spiderfier.basicFormatEvents = false, status will be `SPIDERFIED`, `SPIDERFIABLE`, or `UNSPIDERFIABLE`.
 
-### geoJson Feature options
+## geoJson Feature options
 
 ### featureColor
 
