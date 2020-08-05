@@ -55,6 +55,11 @@ _Other Attributes_
 * [markerFormatFn](#markerformatfn) [v1.2]
 * [spiderfier options](#spiderfier-options) [v1.2]
 * [spiderfyFormatFn](#spiderfyformatfn) [v1.2]
+* [featureColor](#featuresolor) [v1.4]
+* [featureColorSelected](#featurecolorselected) [v1.4]
+* [featureSelectable](#featureselectable) [v1.4]
+* [featureHoverable](#featurehoverable) [v1.4]
+* [featureStyleFn](#featurestylefn) [v1.4]
 
 _Appendix_
 
@@ -337,7 +342,7 @@ This option allows you to make scrolling more intuitive and less frustrating map
 
 ## Other Attributes
 
-These attributes are not (currently) able to be set declaratively on the plugin. They can be set by adding code to the **JavaScript Initialization Code**.
+These attributes are not set declaratively on the plugin. They can be set by adding code to the **JavaScript Initialization Code**.
 
 ### directionsPanel
 
@@ -426,6 +431,62 @@ These attributes are not (currently) able to be set declaratively on the plugin.
   ````
   > Note: if options.spiderfier.basicFormatEvents = true, status will be `SPIDERFIED` or `UNSPIDERFIED`; if options.spiderfier.basicFormatEvents = false, status will be `SPIDERFIED`, `SPIDERFIABLE`, or `UNSPIDERFIABLE`.
 
+### geoJson Feature options
+
+### featureColor
+
+  Color to use for features that are not selected.
+
+  ````
+  this.options.featureColor = '#cc66ff';
+  ````
+
+### featureColorSelected
+
+  Color to use for features that are selected.
+
+  ````
+  this.options.featureColorSelected = '#ff6600';
+  ````
+
+### featureSelectable
+
+  Set this to false to stop geoJson features responding to the click event by the user. Default is true (when the user clicks a feature, it will be marked and styled as "selected" and the selectFeature / unselectFeature events will fire).
+
+  ````
+  this.options.spiderfier.featureSelectable = false;
+  ````
+
+### featureHoverable
+
+  Set this to false to stop geoJson features responding to the hover event by the user. Default is true (when the mouse hovers over a feature, it will be styled differently and the mouseoverFeature / mouseoutFeature events will fire).
+
+  ````
+  this.options.spiderfier.featureHoverable = false;
+  ````
+
+### featureStyleFn
+
+  By default, features will be styled using the featureColor / featureColorSelected options. You can override the styling of the features by providing a JavaScript function that, given a feature object, returns a [google.maps.Data.StyleOptions](https://developers.google.com/maps/documentation/javascript/reference/data#Data.StyleOptions) object.
+
+  ````
+  this.options.featureStyleFn = function(feature) {
+      var color;
+      if (feature.getProperty('isSelected')) {
+          color = "#de90c5";
+      } else if (feature.getProperty('attr01')=="xyzzy") {
+          color = "#eb4909";
+      } else {
+          color = "#d12a9c";
+      }
+      return /** @type {!google.maps.Data.StyleOptions} */({
+          fillColor    : color,
+          strokeColor  : color,
+          strokeWeight : 2
+      });
+  });
+  ````
+
 -----
 
 ## v0.x Attributes Removed in v1.0
@@ -446,7 +507,7 @@ These attributes were previously available in the beta releases of the plugin. T
 
 * **Circle Radius Item**
 
-  > REMOVED in v1.0 - no replacement feature is available yet, but is planned
+  > REMOVED in v1.0 - instead, set options.markerFormatFn to a javascript function that styles the marker
 
 * **Pan on click**
 
