@@ -1,4 +1,4 @@
-## Plugin Attributes
+## Map Region Plugin Attributes
 
 _Application-level Attributes_
 
