@@ -1,6 +1,28 @@
-The plugin uses the positional order of the columns in your query. Any additional columns after the ones it interprets will be ignored. The columns can be named however you like.
+## Source Location
 
-> Optional. You can set the Source to "none" if you just need to render a map without any data.
+May be left blank ("- Select -") or set to **Local Database**.
+
+If set to **Local Database**, the **Source Type** may be set to **Table / View**, **SQL Query**, or **PL/SQL Function Body returning SQL Query**.
+
+### **Table / View**
+
+Set the source table or view to get the data from. The plugin will get the data from the source according to column name(s) expected by the selected Visualisation; if the table or view does not have columns with the correct names, the plugin will fail to load the data.
+
+* Pin visualisations (including Route Map, Marker Clustering, Spiderfier): `lat, lng, name, id`
+
+* Heatmap visualisation: `lat, lng, weight`
+
+* GeoJson visualisation: `geojson`
+
+### **SQL Query**
+
+The plugin uses the positional order of the columns in your query. See below for examples. Any additional columns after the ones it interprets will be ignored. The columns can be named however you like.
+
+### **PL/SQL Function Body returning SQL Query**
+
+The PL/SQL function must return a SQL Query that conforms to the same rules as per SQL Query. See below for examples.
+
+## SQL Query Examples
 
 * **Basic query**
 
