@@ -14,6 +14,8 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   The option you can set is one of:
 
+> TODO: add documentation for each of the options
+
   * Clickable Icons
   * Control size
   * Disable default UI
