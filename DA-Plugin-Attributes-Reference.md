@@ -60,21 +60,17 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This runs the [panToByString](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#pantobystring) API to pan the map to the lat/long given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
-### Restrict to bounds
+### Restrict to Bounds
 
-  This runs the [restrictTo] API to restrict the map to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This restricts the map to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
   The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
 
   The user will be able to pan around the map as long as at least part of the bounds are shown somewhere in the region.
 
-### Restrict to bounds (strict mode)
+### Restrict to Bounds (strict mode)
 
-  This runs the [restrictToStrict] API to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
-
-  The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
-
-  The user will not be able to pan the map to see anywhere outside the bounds set.
+  Same as Restrict to Bounds, but the user will not be able to pan the map to see anywhere outside the bounds set.
 
 ### Load GeoJSON
 
