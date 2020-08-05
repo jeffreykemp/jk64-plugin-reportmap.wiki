@@ -55,7 +55,7 @@ _Other Attributes_
 * [markerFormatFn](#markerformatfn) [v1.2]
 * [spiderfier options](#spiderfier-options) [v1.2]
 * [spiderfyFormatFn](#spiderfyformatfn) [v1.2]
-* [featureColor](#featuresolor) [v1.4]
+* [featureColor](#featurecolor) [v1.4]
 * [featureColorSelected](#featurecolorselected) [v1.4]
 * [featureSelectable](#featureselectable) [v1.4]
 * [featureHoverable](#featurehoverable) [v1.4]
