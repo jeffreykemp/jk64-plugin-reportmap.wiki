@@ -111,13 +111,15 @@ Set these on the plugin **Region**.
 
 * Source - Location
 
-  Set to Local Database (e.g. to use a SQL Query), Remote Database or Web Source.
+  Set to Local Database (e.g. to use a SQL Query).
 
 * Source - Type
 
-  If Local Database, set Type to **SQL Query** or **PL/SQL Function Body returning SQL Query**.
+  If Local Database, set Type to **Table / View**, **SQL Query** or **PL/SQL Function Body returning SQL Query**.
 
-  > You *can* in theory use **Table/View** but you need to ensure that the columns returned are in exactly the right order, otherwise the plugin won't interpret the results correctly.
+### Table / View
+
+  The columns expected by the selected Visualisation must be named correctly. Refer to **[[SQL Query examples|SQL-query-examples]]** for more details.
 
 ### SQL Query
 
