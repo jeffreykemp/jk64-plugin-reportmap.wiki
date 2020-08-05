@@ -52,13 +52,13 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 ### Fit Bounds
 
-  This runs the [fitBounds] API for the lat/long bounds indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [fitBounds](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#fitbounds) API for the lat/long bounds indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
   The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
 
 ### Pan To
 
-  This runs the [panTo] API to pan the map to the lat/long given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+  This runs the [panToByString](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#pantobystring) API to pan the map to the lat/long given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
 ### Restrict to bounds
 
