@@ -1,12 +1,18 @@
 ## Dynamic Action Plugin Attributes
 
+If you have installed the optional **JK64 Report Google Map R1 Action** plugin, you can use it to add dynamic actions that manipulate map regions in a number of ways.
+
+> These actions can alternatively be implemented using your own JavaScript code but it's easier (and more future-proof) to use the Dynamic Action plugin.
+
 ## Action
 
   This determines what action the dynamic action will perform on or with the map. Choose one of the following actions:
 
 ### Set Option
 
-  This modifies an attribute on the map. The value for the option may be taken from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector. The option to set is one of:
+  This modifies an attribute on the map. The *value* to set the option to may be derived from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+
+  The option you can set is one of:
 
   * Clickable Icons
   * Control size
