@@ -54,7 +54,7 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This runs the [fitBounds](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#fitbounds) API for the lat/long bounds indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
-  The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
+  The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object. If provided via JavaScript expression, the object should be composed as a JavaScript object literal, e.g. `{north:-10, south:-44, west:110, east:155}`. Otherwise, the value should be provided as a valid JSON string, e.g. `{"north":-10, "south":-44, "west":110, "east":155}`.
 
 ### Pan To
 
@@ -64,7 +64,7 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This restricts the map to the lat/long bounds given by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
-  The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object, e.g. `{north:-10, south:-44, west:110, east:155}`.
+  The value of a lat/long bounds must conform to the [LatLngBoundsLiteral](https://developers.google.com/maps/documentation/javascript/reference/coordinates#LatLngBoundsLiteral) object. If provided via JavaScript expression, the object should be composed as a JavaScript object literal, e.g. `{north:-10, south:-44, west:110, east:155}`. Otherwise, the value should be provided as a valid JSON string, e.g. `{"north":-10, "south":-44, "west":110, "east":155}`.
 
   The user will be able to pan around the map as long as at least part of the bounds are shown somewhere in the region.
 
