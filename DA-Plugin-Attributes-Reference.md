@@ -8,20 +8,20 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This determines what action the dynamic action will perform on or with the map. Choose one of the following actions:
 
-  * Set Option
-  * Search map by Address
-  * Get Address at Location
-  * Place Marker
-  * Go to Device Location
-  * Fit Bounds
-  * Pan To
-  * Restrict to Bounds
-  * Restrict to Bounds (strict mode)
-  * Load GeoJSON
-  * Delete All Features
-  * Delete Selected Features
-  * Show Message
-  * Hide Message
+  * [Set Option](#set-option)
+  * [Search map by Address](#search-map-by-address)
+  * [Get Address at Location](#get-address-at-location)
+  * [Place Marker](#place-marker)
+  * [Go to Device Location](#go-to-device-location)
+  * [Fit Bounds](#fit-bounds)
+  * [Pan To](#pan-to)
+  * [Restrict to Bounds](#restrict-to-bounds)
+  * [Restrict to Bounds (strict mode)](#restrict-to-bounds-strict-mode)
+  * [Load GeoJSON](#load-geojson)
+  * [Delete All Features](#delete-all-features)
+  * [Delete Selected Features](#delete-selected-features)
+  * [Show Message](#show-message)
+  * [Hide Message](#hide-message)
 
 ### Set Option
 
@@ -54,7 +54,7 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   * **Minimum Zoom level** - the minimum zoom level which will be displayed on the map. Valid values: Integers between zero, and up to the supported [maximum zoom level](https://developers.google.com/maps/documentation/javascript/maxzoom).
 
-  * **Restrict search to Country** - set a country code to restrict subsequent calls to [gotoAddress](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#gotoaddress). May be a country name or a two letter ISO 3166-1 country code.
+  * **Restrict search to Country** - set a country code to restrict subsequent calls to the [Search map by Address](#search-map-by-address) action /  [gotoAddress](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#gotoaddress) API. May be a country name or a two letter ISO 3166-1 country code.
 
   * **Rotate control** - enable/disable the Rotate control.
 
