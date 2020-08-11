@@ -1,5 +1,3 @@
-## API Reference
-
 To create custom interactions with a map on your page you have three options:
 
 1. Create dynamic actions using the [JK64 Report Google Map R1 Action plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference). This is usually the easiest method.
@@ -7,6 +5,10 @@ To create custom interactions with a map on your page you have three options:
 2. Call any of the plugin API methods listed below. This may be more convenient if you are writing a lot of custom javascript.
 
 3. Write your own Google Maps API calls against the map object (refer to **google.maps.Map**, below). This gives maximum customisability as it gives access to the full range of features provided by the Google Maps Javascript API.
+
+----
+
+## API Reference
 
 * [click](#click) [v1.0]
 * [deleteAllFeatures](#deleteallfeatures) [v1.1]
