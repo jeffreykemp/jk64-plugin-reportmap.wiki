@@ -3,9 +3,9 @@ The default marker is drawn with the default red pin with a dot, i.e.:
 ![Google default red pin](https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-poi.png)
 `https://mt.googleapis.com/vt/icon/name=icons/spotlight/spotlight-poi.png`
 
-This can be changed for each pin by supplying an absolute URL to an icon. The URL may be to an image uploaded in your Static Application Files, on your web server, or from elsewhere.
+This can be changed for each pin by supplying an absolute URL to an icon. The URL may be to an image uploaded in your Static Application Files, on your web server, or from elsewhere. To reduce the volume of data loaded via the query, you may set a single "base path" to be used for all the icons, so that the query only needs to specify the filename.
 
-> In **Release 1.2** (under development) of the plugin you can also supply a single "base path" to be used for all the icons. For more customisation, you can also supply a JavaScript function that modifies each marker in almost any way you like, using whatever logic you require. For example, you might change the colour, icon image, or opacity of each marker depending on what data it represents. For more details on the structure of the marker icon object, refer to the [Google Maps API - Marker Icon](https://developers.google.com/maps/documentation/javascript/reference/marker#Icon).
+For more customisation, you may instead supply a JavaScript function that modifies each marker in almost any way you like, using whatever logic you require. For example, you might change the colour, icon image, or opacity of each marker depending on what data it represents. For more details on the structure of the marker icon object, refer to the [Google Maps API - Marker Icon](https://developers.google.com/maps/documentation/javascript/reference/marker#Icon).
 
 There is a Google API that generates icons with a number of options that can be adjusted. The url looks like this and you can adjust the parameters to adjust the look and content of the icon:
 
