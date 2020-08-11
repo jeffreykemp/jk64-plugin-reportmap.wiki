@@ -1,4 +1,4 @@
-## Dynamic Action Plugin Attributes
+# Dynamic Action Plugin Attributes
 
 If you have installed the optional **JK64 Report Google Map R1 Action** plugin, you can use it to add dynamic actions that manipulate map regions in a number of ways.
 
@@ -8,6 +8,21 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This determines what action the dynamic action will perform on or with the map. Choose one of the following actions:
 
+  * Set Option
+  * Search map by Address
+  * Get Address at Location
+  * Place Marker
+  * Go to Device Location
+  * Fit Bounds
+  * Pan To
+  * Restrict to Bounds
+  * Restrict to Bounds (strict mode)
+  * Load GeoJSON
+  * Delete All Features
+  * Delete Selected Features
+  * Show Message
+  * Hide Message
+
 ### Set Option
 
   This modifies an attribute on the map. The *value* to set the option to may be derived from the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
@@ -16,25 +31,29 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 > TODO: add documentation for each of the options
 
-  * Clickable Icons
-  * Control size
-  * Disable default UI
-  * Full Screen control
-  * Gesture Handling
-  * Heading
-  * Keyboard shortcuts
-  * Map Type control
-  * Map Type
-  * Maximum Zoom level
-  * Minimum Zoom level
-  * Restrict search to Country
-  * Rotate control
-  * Scale control
-  * Street View Pegman control
-  * Styles
-  * Tilt
-  * Zoom level
-  * Zoom control
+  * Clickable Icons - if false, map icons are not clickable. A map icon represents a point of interest, also known as a POI. By default map icons are clickable.
+  * Disable default UI - enables/disables all default UI controls. Each control can be overridden individually.
+  * Full Screen control - enabled/disable the Fullscreen control.
+  * Gesture Handling - controls how the API handles gestures on the map. Allowed values:
+    `cooperative`: Scroll events and one-finger touch gestures scroll the page, and do not zoom or pan the map. Two-finger touch gestures pan and zoom the map. Scroll events with a ctrl key or ⌘ key pressed zoom the map.
+    In this mode the map cooperates with the page.
+    `greedy`: All touch gestures and scroll events pan or zoom the map.
+    `none`: The map cannot be panned or zoomed by user gestures.
+    `auto`: (default) Gesture handling is either cooperative or greedy, depending on whether the page is scrollable or in an iframe.
+  * Heading - set the Google Map `heading` property - the heading for aerial imagery in degrees measured clockwise from cardinal direction North. Headings are snapped to the nearest available angle for which imagery is available.
+  * Keyboard shortcuts - if false, prevents the map from being controlled by the keyboard. Keyboard shortcuts are enabled by default.
+  * Map Type control - enable/disable the Map type control.
+  * Map Type - change the current map [Type](https://developers.google.com/maps/documentation/javascript/reference/map#MapTypeId) shown to `hybrid`, `roadmap`, `satellite`, or `terrain`
+  * Maximum Zoom level - the maximum zoom level which will be displayed on the map. Valid values: Integers between zero, and up to the supported [maximum zoom level](https://developers.google.com/maps/documentation/javascript/maxzoom).
+  * Minimum Zoom level - the minimum zoom level which will be displayed on the map. Valid values: Integers between zero, and up to the supported [maximum zoom level](https://developers.google.com/maps/documentation/javascript/maxzoom).
+  * Restrict search to Country - set a country code to restrict subsequent calls to [gotoAddress]. May be a country name or a two letter ISO 3166-1 country code.
+  * Rotate control - enable/disable the Rotate control.
+  * Scale control - enable/disable the Scale control.
+  * Street View Pegman control - enable/disable the Street View Pegman control.
+  * Styles - styles (json) to apply to each of the default map types. Note that for satellite/hybrid and terrain modes, these styles will only apply to labels and geometry.
+  * Tilt - Controls the automatic switching behavior for the angle of incidence of the map. The only allowed values are 0 and 45. The value 0 causes the map to always use a 0° overhead view regardless of the zoom level and viewport. The value 45 causes the tilt angle to automatically switch to 45 whenever 45° imagery is available for the current zoom level and viewport, and switch back to 0 whenever 45° imagery is not available (this is the default behavior). 45° imagery is only available for satellite and hybrid map types, within some locations, and at some zoom levels.
+  * Zoom level - change the map zoom level. Valid values: Integers between zero, and up to the supported [maximum zoom level](https://developers.google.com/maps/documentation/javascript/maxzoom).
+  * Zoom control - enable/disable the Zoom control.
 
 ### Search map by Address
 
