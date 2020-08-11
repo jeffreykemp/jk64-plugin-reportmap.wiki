@@ -1,4 +1,4 @@
-If you are using an older version of the plugin and wish to upgrade to the latest version, review the notes below for the version you are upgrading to.
+If you are using an older version of the plugin it is recommended to upgrade to the latest version. Review the notes below for the version you are upgrading to.
 
 -----
 
