@@ -137,6 +137,8 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This runs the [hideMessage](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#hidemessage) API to hide the Warning/Error message.
 
+----
+
 # Source Type
 
   Determine how the value needed by the action is to be derived.
