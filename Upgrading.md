@@ -2,7 +2,7 @@ If you are using an older version of the plugin it is recommended to upgrade to 
 
 -----
 
-## UPGRADE FROM Release 1.0 or 1.1 TO Release 1.2
+## UPGRADE FROM Release 1.0 or 1.1 TO Release 1.2 or later
 
 1. **Take a backup** of your application by exporting it.
 
