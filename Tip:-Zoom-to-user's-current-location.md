@@ -2,10 +2,28 @@
 
 You can set the **Geolocate** attribute to Yes to have the map automatically show the user's current location, but this may not always be desired.
 
-Instead, you can have this occur at a later time (e.g. when the user clicks a "My Location" button) using the following javascript (this example assumes the region static ID is `mymap`):
+Instead, you can have this occur at a later time (e.g. when the user clicks a "My Location" button) using either of the following methods:
 
-    $("#map_mymap").reportmap("geolocate");
-    $("#map_mymap").reportmap("instance").map.setZoom(15);
+**Method #1: use the action plugin**
+
+   This is the simplest method. You need to have installed the **JK64 Google Map R1 Action** plugin.
+
+   Add a dynamic action to execute two actions, both using the **JK64 Google Map R1 Action** plugin.
+
+   On the first action, set the Action to **Go to Device Location** (geolocate).
+
+   On the second action, set:   
+   * Action = **Set Option**
+   * Option = **Zoom level**
+   * Source Type = **Static Value**
+   * Value = `15`
+
+*Method #2: use custom javascript**
+
+   Add a dynamic action to execute the following javascript (this example assumes the region static ID is `mymap`):
+
+       $("#map_mymap").reportmap("geolocate");
+       $("#map_mymap").reportmap("instance").map.setZoom(15);
 
 This will smoothly pan the map to the user's current location (if known) and zoom to the specified zoom level.
 
