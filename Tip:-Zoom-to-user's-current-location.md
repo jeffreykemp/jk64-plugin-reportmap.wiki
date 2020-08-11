@@ -4,7 +4,7 @@ You can set the **Geolocate** attribute to Yes to have the map automatically sho
 
 Instead, you can have this occur at a later time (e.g. when the user clicks a "My Location" button) using either of the following methods:
 
-**Method #1: use the action plugin**
+1. **Method #1: use the action plugin**
 
    This is the simplest method. You need to have installed the **JK64 Google Map R1 Action** plugin.
 
@@ -18,7 +18,7 @@ Instead, you can have this occur at a later time (e.g. when the user clicks a "M
    * Source Type = **Static Value**
    * Value = `15`
 
-*Method #2: use custom javascript**
+2. **Method #2: use custom javascript**
 
    Add a dynamic action to execute the following javascript (this example assumes the region static ID is `mymap`):
 
