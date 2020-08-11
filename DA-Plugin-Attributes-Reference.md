@@ -4,6 +4,12 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 > These actions can alternatively be implemented using your own JavaScript code but it's easier (and more future-proof) to use the Dynamic Action plugin.
 
+  * [Action](#action)
+  * [Source Type](#source-type)
+  * [Affected Elements](#affected-elements)
+
+----
+
 ## Action
 
   This determines what action the dynamic action will perform on or with the map. Choose one of the following actions:
