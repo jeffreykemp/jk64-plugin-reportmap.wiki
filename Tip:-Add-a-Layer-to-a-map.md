@@ -46,4 +46,4 @@ This overlays a Google Maps Layer on the map, e.g.
 
    Fire On Page Load = **No**
 
-For more details, and sample code, check out the **[DEMO](https://apex.oracle.com/pls/apex/f?p=JK64_REPORT_MAP:LAYERS&c=JK64)**.
+For more details, and sample code, check out the **[DEMO](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Demo-Application)**.
