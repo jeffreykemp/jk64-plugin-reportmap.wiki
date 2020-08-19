@@ -93,7 +93,7 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
 ## Go to Device Location
 
-  This runs the [geolocate](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#geolocate) API to search for the user device's location using navigator.geolocation.getCurrentPosition, if possible (and allowed by the user). This does not actually change the map on its own; you need to add an event handler to the map to respond to the geolocate event, e.g. to zoom or pan the map to the device's location.
+  This runs the [geolocate](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#geolocate) API to search for the user device's location using navigator.geolocation.getCurrentPosition, if possible (and allowed by the user). This does not actually change the map on its own; you need to add an event handler to the map to respond to the [geolocate event](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference#geolocate), e.g. to zoom or pan the map to the device's location.
 
   > TODO: this action was misnamed, it should be "Get Device Location".
 
