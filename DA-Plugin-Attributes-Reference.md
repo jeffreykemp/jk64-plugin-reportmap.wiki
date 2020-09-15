@@ -42,9 +42,10 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   * **Disable default UI** - enables/disables all default UI controls. Each control can be overridden individually.
 
-  * **Full Screen control** - enabled/disable the Fullscreen control.
+  * **Full Screen control** - enable/disable the Fullscreen control.
 
   * **Gesture Handling** - controls how the API handles gestures on the map. Allowed values:
+
     `cooperative`: Scroll events and one-finger touch gestures scroll the page, and do not zoom or pan the map. Two-finger touch gestures pan and zoom the map. Scroll events with a ctrl key or ⌘ key pressed zoom the map.
     In this mode the map cooperates with the page.
     `greedy`: All touch gestures and scroll events pan or zoom the map.
