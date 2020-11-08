@@ -4,8 +4,6 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
 **You can install the demo application in your own APEX workspace**, e.g. to examine how the plugin has been used and to make experimental changes.
 
-> The following is under development - not all instructions apply to the current release.
-
 ## PRE-REQUISITES for Demo Application
 
 * **Oracle APEX 18.2** or later
