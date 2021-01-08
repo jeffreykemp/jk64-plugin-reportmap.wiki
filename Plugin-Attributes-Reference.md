@@ -9,6 +9,7 @@ _Application-level Attributes_
 * [Min. Zoom](#min-zoom) [v1.0]
 * [Max. Zoom](#max-zoom) [v1.0]
 * [Maximum Records](#maximum-records) [v1.0]
+* [Unit System](#unit-system) [v1.5]
 
 _Region Attributes_
 
@@ -98,6 +99,10 @@ Set these in Shared Components / **Component Settings**. These attributes are ap
 ### Maximum Records
 
   Required. Maximum number of records to fetch from the SQL Query. Note that datasets that are very large (e.g. 10,000+) may perform poorly on the client's machine. The Heatmap option is leaner and can support larger datasets.
+
+### Unit System
+
+  Required. "Metric" (default) or "Imperial". Unit system to use for the Directions service. This affects how Directions are shown (e.g. kilometres vs. miles) and how the Directions event reports the total Distance (meters vs. miles).
 
 ## Region Attributes
 
