@@ -17,6 +17,7 @@ _Region Attributes_
 * [SQL Query](#sql-query)
 * [Page Items to Submit](#page-items-to-submit)
 * [Static ID](#static-id)
+* [Messages: When No Data Found](#messages-when-no-data-found)
 
 _Region Plugin Attributes_
 
@@ -30,6 +31,7 @@ _Region Plugin Attributes_
 * [Option: Drag & Drop GeoJSON](#option-drag--drop-geojson) [v1.1]
 * [Option: Disable Auto Fit Bounds](#option-disable-auto-fit-bounds) [v1.1]
 * [Option: Show Spinner](#option-show-spinner) [v1.2]
+* [Option: Suppress No Data Found message](#option-suppress-no-data-found-message) [v1.5]
 * [Initial Zoom Level](#initial-zoom-level) [v1.0]
 * [Initial Map Center](#initial-map-center) [v1.0]
 * [Rows Per Batch](#rows-per-batch) [v1.2]
@@ -138,6 +140,10 @@ Set these on the plugin **Region**.
 
   If left blank, the internal region ID will be used to generate the plugin. It is recommended to set this to a predictable value if you wish to interact with the plugin using custom JavaScript.
 
+### Messages: When No Data Found
+
+  Message to show if the query returns no rows. If blank, APEX supplies a default message. To suppress the message, set the plugin option "Suppress No Data Found message".
+
 ## Region Plugin Attributes
 
 Set these on the plugin region **Attributes**.
@@ -217,6 +223,10 @@ Set these on the plugin region **Attributes**.
 ### Option: Show Spinner
 
   Show APEX "waiting" spinner while data is loading or refreshing.
+
+### Option: Suppress No Data Found message
+
+  (added in v1.5) If set, when the query returns no rows, no message will be shown. The default behaviour is to show a "No Data Found" popup message.
 
 ### Initial Zoom Level
 
