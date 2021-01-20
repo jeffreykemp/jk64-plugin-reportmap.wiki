@@ -10,6 +10,7 @@ _Application-level Attributes_
 * [Max. Zoom](#max-zoom) [v1.0]
 * [Maximum Records](#maximum-records) [v1.0]
 * [Unit System](#unit-system) [v1.5]
+* [Plugin URL Path](#plugin-url-path) [v1.5]
 
 _Region Attributes_
 
@@ -25,13 +26,14 @@ _Region Plugin Attributes_
 * [Visualisation ](#visualisation) [v1.0]
 * [Zoom Level on Click](#zoom-level-on-click) [v1.0]
 * [Option: Pan on click](#option-pan-on-click) [v1.0]
-* [Option: Draggable](#option-draggable) [v1.0]
+* [Option: Draggable pins](#option-draggable-pins) [v1.0]
 * [Option: Pan Allowed](#option-pan-allowed) [v1.0]
 * [Option: Zoom Allowed](#option-zoom-allowed) [v1.0]
 * [Option: Drag & Drop GeoJSON](#option-drag--drop-geojson) [v1.1]
 * [Option: Disable Auto Fit Bounds](#option-disable-auto-fit-bounds) [v1.1]
 * [Option: Show Spinner](#option-show-spinner) [v1.2]
 * [Option: Suppress No Data Found message](#option-suppress-no-data-found-message) [v1.5]
+* [Option: Detailed Mouse Events](#option-detailed-mouse-events) [v1.5]
 * [Initial Zoom Level](#initial-zoom-level) [v1.0]
 * [Initial Map Center](#initial-map-center) [v1.0]
 * [Rows Per Batch](#rows-per-batch) [v1.2]
@@ -55,8 +57,12 @@ _Other Attributes_
 
 * [directionsPanel](#directionspanel) [v1.2]
 * [iconBasePath](#iconbasepath) [v1.2]
+* [infoLayerFormatFn](#infolayerformatfn) [v1.5]
 * [markerFormatFn](#markerformatfn) [v1.2]
 * [spiderfier options](#spiderfier-options) [v1.2]
+* [showInfoLayer](#showinfolayer) [v1.5]
+* [showInfoPopups](#showinfopopups) [v1.5]
+* [showPins](#showpins) [v1.5]
 * [spiderfyFormatFn](#spiderfyformatfn) [v1.2]
 * [featureColor](#featurecolor) [v1.4]
 * [featureColorSelected](#featurecolorselected) [v1.4]
@@ -105,6 +111,10 @@ Set these in Shared Components / **Component Settings**. These attributes are ap
 ### Unit System
 
   Added in Release 1.5. Required. "Metric" (default) or "Imperial". Unit system to use for the Directions service. This affects how Directions are shown (e.g. kilometres vs. miles) and how the Directions event reports the total Distance (meters vs. miles).
+
+### Plugin URL Path
+
+  Added in Release 1.5. Optional. Normally, this may be left blank (i.e. auto-detect). Set this to override the automatic detection of the window origin+path for downloading plugin image icons. Don't include a trailing slash (/). The plugin will append the plugin path prefix and the file name at run time.
 
 ## Region Attributes
 
@@ -160,6 +170,10 @@ Set these on the plugin region **Attributes**.
 
     Show a pin for every data point. The pin may optionally use an alternative icon, or show a single-character label. Each pin can also have an information window showing text (most HTML allowed) when the user selects the pin.
 
+  * **Info Layer**
+
+    Added in Release 1.5. Show the Info (as HTML rendered within a div) directly on the map instead of pins. The size of the div will depend on the content you provide. The content may include text, HTML formatting, icons, and images.
+
   * **Marker Clustering**
 
     Show a pin for every data point. Cluster pins where many pins are very close together.
@@ -188,11 +202,11 @@ Set these on the plugin region **Attributes**.
 
   On by default. If set, when the user clicks on a pin the map will pan so the pin will be visible. Set off to stop this behaviour. NOTE: if you switch this off, you will almost certainly want to clear out Zoom Level on Click - otherwise when the user clicks a pin the map will zoom but not pan.
 
-### Option: Draggable
+### Option: Draggable pins
 
   Allow user to move the pins around on the map. When a pin is moved, the markerDrag event is triggered (refer to [[Plugin Events Reference|Plugin-Events-Reference]]).
 
-  > **NOTE:** The Draggable option does not work with the Directions visualisation.
+  > **NOTE:** The Draggable pins option does not work with the Directions visualisation.
 
 ### Option: Pan Allowed
 
@@ -226,7 +240,11 @@ Set these on the plugin region **Attributes**.
 
 ### Option: Suppress No Data Found message
 
-  (added in v1.5) If set, when the query returns no rows, no message will be shown. The default behaviour is to show a "No Data Found" popup message.
+  Added in Release 1.5. If set, when the query returns no rows, no message will be shown. The default behaviour is to show a "No Data Found" popup message.
+
+### Option: Detailed Mouse Events
+
+  Added in Release 1.5. Add a listener for detailed mouse events (contextmenu, drag, dragend, dragstart, mouse over, mouse move, mouse out, double click). Required if you need a dynamic action to respond to any of these events. Note: a listener for the click event is always added.
 
 ### Initial Zoom Level
 
@@ -384,6 +402,10 @@ These attributes are not set declaratively on the plugin. They can be set by add
   this.options.iconBasePath = '#APP_IMAGES#';
   ````
 
+### infoLayerFormatFn
+
+  TODO
+
 ### markerFormatFn
 
   Set this to a JavaScript function that will be called for each marker. It may be used to customise the format of the marker using whatever logic you may require. For example:
@@ -424,6 +446,18 @@ These attributes are not set declaratively on the plugin. They can be set by add
   }
   ````
   You can refer to the flex fields using `marker.data.attr01`, `marker.data.attr02`, ... `marker.data.attr10`. They will all be strings so if you need to do math on them you would convert them to numbers first (e.g. using `parseInt` or `parseFloat`).
+
+### showInfoLayer
+
+  TODO
+
+### showInfoPopups
+
+  TODO
+
+### showPins
+
+  TODO
 
 ### spiderfier options
 
