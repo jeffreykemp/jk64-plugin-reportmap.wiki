@@ -40,3 +40,5 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
    c. Set your **Google API Key**.
 
 5. Enjoy, Explore, and Experiment!
+
+> NOTE: on versions of APEX later than 19.1 some minor cosmetic or layout issues may be visible in some areas. These do not affect the operation of the map.
