@@ -1,6 +1,6 @@
 To create custom interactions with a map on your page you have three options:
 
-1. Create dynamic actions using the [JK64 Report Google Map R1 Action plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference). This is usually the easiest method.
+1. Create dynamic actions using the [JK64 Report Google Map R1 Action plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) or the [JK64 Report Google Map R1 Directions plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Directions-Plugin-Attributes-Reference). This is usually the easiest method.
 
 2. Call any of the plugin API methods listed below. This may be more convenient if you are writing a lot of custom javascript.
 
@@ -38,33 +38,34 @@ Most methods are invoked via the jQuery plugin, e.g.
 
 ### addOverlay
 
-  Add an overlay (e.g. a map image or an info box containing HTML) on top the map. The overlay may be a staticly sized info region positioned at a particular lat,lng coordinate, or it may be scaled over a set of lat,lng bounds (e.g. to show an alternative ground map for a particular area).
+  Added in Release 1.5. Add an overlay (e.g. a map image or an info box containing HTML) on top the map. The overlay may be a staticly sized info region positioned at a particular lat,lng coordinate, or it may be scaled over a set of lat,lng bounds (e.g. to show an alternative ground map for a particular area).
 
   Takes two parameters:
 
   1. Content to render (HTML)
   2. Overlay options - a Javascript object for either a static region or a bounds region:
      a. Static region - not scaled with map zoom:
-        `pos`              : position the object at this point
-        `horizontalAlign`  : alignment relative to pos - left, center (default), or right
-        `verticalAlign`    : alignment relative to pos - top, middle (default), or bottom
-        `horizontalOffset` : pixel offset (x) (default: no offset)
-        `verticalOffset`   : pixel offset (y) (default: no offset)
+        - `pos`              : position the object at this point
+        - `horizontalAlign`  : alignment relative to pos - left, center (default), or right
+        - `verticalAlign`    : alignment relative to pos - top, middle (default), or bottom
+        - `horizontalOffset` : pixel offset (x) (default: no offset)
+        - `verticalOffset`   : pixel offset (y) (default: no offset)
+
      b. Bounds region - scaled according to map zoom:
-        `bounds`           : null,     // scale the object to match this range of lat,long coordinates (e.g. to show a map image on top of the map)
+        - `bounds`           : null,     // scale the object to match this range of lat,long coordinates (e.g. to show a map image on top of the map)
+
      Both types:
-        `minZoom`          : hide if zoomed out past this level (default: none)
-        `maxZoom`          : hide if zoomed in past this level (default: none)
-        `onClickHandler`   : function to call if overlay clicked (null to make not clickable)
+        - `minZoom`          : hide if zoomed out past this level (default: none)
+        - `maxZoom`          : hide if zoomed in past this level (default: none)
+        - `onClickHandler`   : function to call if overlay clicked (null to make not clickable)
 
   Example 1:
   ````
-  $("#map_mymap").reportmap("addOverlay",
-      "<div style="background:white">You are Here</div>",
-      {
-          pos           : { lat: -31.957, lng: 115.857 },
-          verticalAlign : "top"
-      });
+  const content = '<div style="background:white">You are Here</div>';
+  $("#map_mymap").reportmap("addOverlay", content, {
+      pos           : { lat: -31.957, lng: 115.857 },
+      verticalAlign : "top"
+  });
   ````
 
   Example 2:
