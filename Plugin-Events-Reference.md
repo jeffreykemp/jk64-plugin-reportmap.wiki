@@ -108,6 +108,17 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapCenterChanged
 
+  Added in Release 1.5. Fires if the center (lat,lng) of the visible map is changed (e.g. in response to the user panning the map). The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
 ### mapClick
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
@@ -118,15 +129,61 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapContextMenu
 
+  Added in Release 1.5. Fires when the user invokes the context menu (e.g. using the right mouse button) in the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the user clicked
+  * `this.data.lng` = the Longitude of the point where the user clicked
+
 ### mapDoubleClick
+
+  Added in Release 1.5. Fires when the user double-clicks in the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the user clicked
+  * `this.data.lng` = the Longitude of the point where the user clicked
 
 ### mapDrag
 
+  Added in Release 1.5. Fires repeatedly while the user drags the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
+  * `this.data.lng` = the Longitude of the point where the mouse cursor was positioned
+
 ### mapDragStart / mapDragEnd
+
+  Added in Release 1.5. Fires when the user starts or stops dragging the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
+  * `this.data.lng` = the Longitude of the point where the mouse cursor was positioned
 
 ### mapHeadingChanged
 
+  Added in Release 1.5. Fires if the map heading is changed. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
 ### mapIdle
+
+  Added in Release 1.5. Fires when the map becomes idle after panning or zooming. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
 
 ### mapLoaded
 
@@ -141,9 +198,32 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapMouseMove
 
+  Added in Release 1.5. This fires when the user moves the mouse over the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
+  * `this.data.lng` = the Longitude of the point where the mouse cursor was positioned
+
 ### mapMouseOver / mapMouseOut
 
+  Added in Release 1.5. This fires when the user's mouse enters or exits the map. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
+  * `this.data.lng` = the Longitude of the point where the mouse cursor was positioned
+
 ### mapProjectionChanged
+
+  Added in Release 1.5. Fires when the map projection is changed. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
 
 ### mapRefreshed
 
@@ -156,11 +236,55 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapTilesLoaded
 
+  Added in Release 1.5. Fires when the visible map tiles have finished loading. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
 ### mapTiltChanged
+
+  Added in Release 1.5. Fires when the map tilt is changed. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
 
 ### mapTypeChanged
 
+  Added in Release 1.5. Fires when the map type (e.g. roadmap, satellite, etc.) is changed. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
 ### mapZoomChanged
+
+  Added in Release 1.5. Fires when the map zoom is changed. The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
 
 ### markerAdded
 
