@@ -300,7 +300,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### markerClick
 
-  This fires when the user clicks on one of the report markers that were shown on the map. The event has the following attributes accessible via Javascript:
+  This fires when the user clicks on one of the report markers that were shown on the map. Works for all the pin-type visualisations. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.id` = the value of the `id` column from the SQL Query
@@ -311,6 +311,8 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.marker` = the [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) object [added in v1.1]
 
   >  NOTE: if the Draggable option is set, the lat/lng will be the marker's current location, not necessarily its original location.
+
+  >  NOTE: for the Info Layer visualisation, the event will fire if the user clicks within the extent of the HTML content rendered.
 
 ### markerDrag
 
