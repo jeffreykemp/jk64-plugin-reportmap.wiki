@@ -18,10 +18,7 @@ Explore many of the features of the plugin in the **[DEMO on apex.oracle.com](ht
 
    a. Open the **Application Builder** / **Import**.
 
-   b. Choose the file to import.
-
-      * If you are on Oracle APEX **18.2** to **19.2**: **`demo_app_182.sql`**.
-      * If you are on Oracle APEX **20.1** or later: **`demo_app_201.sql`**.
+   b. Choose the file: **`demo_app_182.sql`**
 
    c. Follow the steps to complete the installation.
 
