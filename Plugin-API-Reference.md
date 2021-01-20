@@ -10,6 +10,7 @@ To create custom interactions with a map on your page you have three options:
 
 ## API Reference
 
+* [addOverlay](#addoverlay) [v1.5]
 * [click](#click) [v1.0]
 * [deleteAllFeatures](#deleteallfeatures) [v1.1]
 * [deleteSelectedFeatures](#deleteselectedfeatures) [v1.1]
@@ -33,6 +34,47 @@ It is recommended that you set the **Static ID** attribute on your reportmap reg
 Most methods are invoked via the jQuery plugin, e.g.
   ````
   $("#map_mymap").reportmap("...method to call here...");
+  ````
+
+### addOverlay
+
+  Add an overlay (e.g. a map image or an info box containing HTML) on top the map. The overlay may be a staticly sized info region positioned at a particular lat,lng coordinate, or it may be scaled over a set of lat,lng bounds (e.g. to show an alternative ground map for a particular area).
+
+  Takes two parameters:
+
+  1. Content to render (HTML)
+  2. Overlay options - a Javascript object for either a static region or a bounds region:
+     a. Static region - not scaled with map zoom:
+        `pos`              : position the object at this point
+        `horizontalAlign`  : alignment relative to pos - left, center (default), or right
+        `verticalAlign`    : alignment relative to pos - top, middle (default), or bottom
+        `horizontalOffset` : pixel offset (x) (default: no offset)
+        `verticalOffset`   : pixel offset (y) (default: no offset)
+     b. Bounds region - scaled according to map zoom:
+        `bounds`           : null,     // scale the object to match this range of lat,long coordinates (e.g. to show a map image on top of the map)
+     Both types:
+        `minZoom`          : hide if zoomed out past this level (default: none)
+        `maxZoom`          : hide if zoomed in past this level (default: none)
+        `onClickHandler`   : function to call if overlay clicked (null to make not clickable)
+
+  Example 1:
+  ````
+  $("#map_mymap").reportmap("addOverlay",
+      "<div style="background:white">You are Here</div>",
+      {
+          pos           : { lat: -31.957, lng: 115.857 },
+          verticalAlign : "top"
+      });
+  ````
+
+  Example 2:
+  ````
+  const bounds = new google.maps.LatLngBounds(
+      new google.maps.LatLng(-31.960837, 115.852273),
+      new google.maps.LatLng(-31.956112, 115.860740) 
+  );
+  const img = '<img src="path-to-source/image.jpg" style="width:100%; height:100%; position:absolute;">`;
+  $("#map_mymap").reportmap("addOverlay", img, { bounds: bounds });
   ````
 
 ### click
@@ -68,7 +110,7 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Example:
   ````
-  $("#map_mymap").fitBounds( {north:-10, south:-44, west:110, east:155} );
+  $("#map_mymap").reportmap("fitBounds", {north:-10, south:-44, west:110, east:155} );
   ````
 
 ### geolocate
