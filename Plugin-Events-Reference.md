@@ -8,9 +8,24 @@ You can add Dynamic Actions to respond to various events from the map.
 * [directions](#directions) [v1.0]
 * [geolocate](#geolocate) [v1.0]
 * [loadedGeoJson](#loadedgeojson) [v1.1]
+* [mapBoundsChanged](#mapboundschanged) [v1.5]
+* [mapCenterChanged](#mapcenterchanged) [v1.5]
 * [mapClick](#mapclick) [v1.0]
+* [mapContextMenu](#mapcontextmenu) [v1.5]
+* [mapDoubleClick](#mapdoubleclick) [v1.5]
+* [mapDrag](#mapdrag) [v1.5]
+* [mapDragStart / mapDragEnd](#mapdragstart--mapdragend) [v1.5]
+* [mapHeadingChanged](#mapheadingchanged) [v1.5]
+* [mapIdle](#mapidle) [v1.5]
 * [mapLoaded](#maploaded) [v1.0]
+* [mapMouseMove](#mapmousemove) [v1.5]
+* [mapMouseOver / mapMouseOut](#mapmouseover--mapmouseout) [v1.5]
+* [mapProjectionChanged](#mapprojectionchanged) [v1.5]
 * [mapRefreshed](#maprefreshed) [v1.1]
+* [mapTilesLoaded](#maptilesloaded) [v1.5]
+* [mapTiltChanged](#maptiltchanged) [v1.5]
+* [mapTypeChanged](#maptypechanged) [v1.5]
+* [mapZoomChanged](#mapzoomchanged) [v1.5]
 * [markerAdded](#markeradded) [v1.1]
 * [markerClick](#markerclick) [v1.0]
 * [markerDrag](#markerdrag) [v1.0]
@@ -78,6 +93,21 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.features` = array of [google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature)s
   * `this.data.filename` = the name of the file (if available) [PLANNED for v1.5]
 
+### mapBoundsChanged
+
+  Added in Release 1.5. Fires if the bounds (lat,lng points of the northwest, southeast, etc.) of the visible map are changed (e.g. in response to the user panning or zooming the map). The event has the following attributes accessible via Javascript:
+
+  * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
+  * `this.data.center` = the {lat, lng} of the center of the visible map
+  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
+  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
+  * `this.data.zoom` = the zoom level (0..23)
+  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
+  * `this.data.tilt` = the tilt (0 or 45)
+  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
+### mapCenterChanged
+
 ### mapClick
 
   This fires when the user clicks in the free area of the map. The event has the following attributes accessible via Javascript:
@@ -85,6 +115,18 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the user clicked
   * `this.data.lng` = the Longitude of the point where the user clicked
+
+### mapContextMenu
+
+### mapDoubleClick
+
+### mapDrag
+
+### mapDragStart / mapDragEnd
+
+### mapHeadingChanged
+
+### mapIdle
 
 ### mapLoaded
 
@@ -97,6 +139,12 @@ You can add Dynamic Actions to respond to various events from the map.
 
   > To have some JavaScript code run after the map is loaded but prior to the data being retrieved, use the [Initialization JavaScript Code](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#advanced---initialization-javascript-code) attribute.
 
+### mapMouseMove
+
+### mapMouseOver / mapMouseOut
+
+### mapProjectionChanged
+
 ### mapRefreshed
 
   This event is identical to mapLoaded except that it does not fire on the initial page load, but fires whenever the region is subsequently refreshed again. It does not fire if the plugin does not have a data source (i.e. a query). The event has the following attributes accessible via Javascript:
@@ -105,6 +153,14 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.countPins` = number of pins retrieved by the query [added in v1.1]
   * `this.data.southwest` = south-west bound {lat, lng} of the pins retrieved by the query [added in v1.1]
   * `this.data.northeast` = north-east bound {lat, lng} of the pins retrieved by the query [added in v1.1]
+
+### mapTilesLoaded
+
+### mapTiltChanged
+
+### mapTypeChanged
+
+### mapZoomChanged
 
 ### markerAdded
 
