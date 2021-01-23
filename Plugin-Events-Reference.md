@@ -129,7 +129,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapContextMenu
 
-  Added in Release 1.5. Fires when the user invokes the context menu (e.g. using the right mouse button) in the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. Fires when the user invokes the context menu (e.g. using the right mouse button) in the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the user clicked
@@ -137,7 +137,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapDoubleClick
 
-  Added in Release 1.5. Fires when the user double-clicks in the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. Fires when the user double-clicks in the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the user clicked
@@ -145,7 +145,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapDrag
 
-  Added in Release 1.5. Fires repeatedly while the user drags the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. Fires repeatedly while the user drags the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
@@ -153,7 +153,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapDragStart / mapDragEnd
 
-  Added in Release 1.5. Fires when the user starts or stops dragging the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. Fires when the user starts or stops dragging the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
@@ -198,7 +198,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapMouseMove
 
-  Added in Release 1.5. This fires when the user moves the mouse over the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. This fires when the user moves the mouse over the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
@@ -206,7 +206,7 @@ You can add Dynamic Actions to respond to various events from the map.
 
 ### mapMouseOver / mapMouseOut
 
-  Added in Release 1.5. This fires when the user's mouse enters or exits the map. The event has the following attributes accessible via Javascript:
+  Added in Release 1.5. This fires when the user's mouse enters or exits the map. Only fires if the [Detailed Mouse Events](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#option-detailed-mouse-events) option is enabled. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.lat` = the Latitude of the point where the mouse cursor was positioned
