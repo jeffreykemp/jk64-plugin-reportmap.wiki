@@ -91,6 +91,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Remove all GeoJSON features from the map.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Delete All Features" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("deleteAllFeatures");
@@ -100,6 +102,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Remove any selected GeoJSON features from the map. The user can select one or more features by first clicking on them.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Delete Selected Features" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("deleteSelectedFeatures");
@@ -108,6 +112,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 ### fitBounds
 
   Pan/Zoom the map to show the given bounds.
+
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Fit Bounds" calls this method.
 
   Example:
   ````
@@ -120,6 +126,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Go to Device Location" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("geolocate");
@@ -131,6 +139,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Get Address at Location" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("getAddressByPos", -24.8848, 113.6566);
@@ -141,6 +151,8 @@ Most methods are invoked via the jQuery plugin, e.g.
   Search the map for an address using `google.maps.Geocoder`; if found, put a pin at that location and raise addressfound trigger.
 
   > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Search map by Address" calls this method.
 
   Example:
   ````
@@ -160,6 +172,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Parse a string as a lat,long pair and put a pin at that location.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Place Marker" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("gotoPosByString", "-24.8848,113.6566");
@@ -169,6 +183,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Hide the Warning/Error message.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Hide Message" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("hideMessage");
@@ -177,6 +193,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 ### loadGeoJsonString
 
   Load a set of features specified in a GeoJSON object.
+
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Load GeoJSON" calls this method.
 
   Example:
   ````
@@ -193,6 +211,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 ### panToByString
 
   Pan to the given location determined by a lat,long pair or by a street address or other location description.
+
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Pan To" calls this method.
 
   Example:
   ````
@@ -225,6 +245,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Show a Warning/Error message. The message is shown in a light yellow box centered left in the viewing window.
 
+  The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Show Message" calls this method.
+
   Example:
   ````
   $("#map_mymap").reportmap("showMessage", "Carmen Sandiego not found.");
@@ -251,12 +273,16 @@ Most methods are invoked via the jQuery plugin, e.g.
     var m = $("#map_mymap").reportmap("instance").map;
     m.setZoom(13);
     ````
+
+    The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Set Option" may be used to set the Zoom Level.
   
   * Pan the map to a particular location:
     ````
     var m = $("#map_mymap").reportmap("instance").map;
     m.panTo({lat:-24.8848, lng:113.6566});
     ````
+
+    The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Pan To" may be used to do this.
 
   * Pan and zoom the map so that it shows the given extent:
     ````
@@ -276,11 +302,15 @@ Most methods are invoked via the jQuery plugin, e.g.
     m.fitBounds(new google.maps.LatLngBounds(southwest,northeast));
     ````
 
+    The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Fit Bounds" may be used to do this.
+
   * Set tilt:
     ````
     var m = $("#map_mymap").reportmap("instance").map;
     m.setTilt(45);
     ````
+
+    The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Set Option" may be used to set the Tilt.
 
   * Change map type:
     ````
@@ -290,6 +320,8 @@ Most methods are invoked via the jQuery plugin, e.g.
     m.setMapTypeId("satellite");
     m.setMapTypeId("terrain");
     ````
+
+    The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Set Option" may be used to set the Map Type.
 
   * Get the map's current center location:
     ````
