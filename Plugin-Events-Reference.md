@@ -51,30 +51,30 @@ You can add Dynamic Actions to respond to various events from the map.
 
   The following javascript could be put in a dynamic action which would search for certain desired components from the address and put them in items on the page:
 ```
-var components = this.data.result.address_components;
+var ac = this.data.result.address_components;
 
-for (i=0; i<components.length; i++) {
+for (i=0; i<ac.length; i++) {
 
-  switch (components[i].types[0]) {
+  switch (ac[i].types[0]) {
   case "street_number" :
-    $s("P1_STREET_NUMBER", components[i].short_name);
+    $s("P1_STREET_NUMBER", ac[i].short_name);
     break;
   case "route" :
-    $s("P1_STREET_NAME", components[i].short_name);
+    $s("P1_STREET_NAME", ac[i].short_name);
     break;
   case "locality" :
-    $s("P1_LOCALITY", components[i].short_name);
+    $s("P1_LOCALITY", ac[i].short_name);
     break;
   case "administrative_area_level_1" :
-    $s("P1_STATE", components[i].short_name);
-    $s("P1_STATE_NAME", components[i].long_name);
+    $s("P1_STATE", ac[i].short_name);
+    $s("P1_STATE_NAME", ac[i].long_name);
     break;
   case "country" :
-    $s("P1_COUNTRY", components[i].short_name);
-    $s("P1_COUNTRY_NAME", components[i].long_name);
+    $s("P1_COUNTRY", ac[i].short_name);
+    $s("P1_COUNTRY_NAME", ac[i].long_name);
     break;
   case "postal_code" :
-    $s("P1_POSTCODE", components[i].short_name);
+    $s("P1_POSTCODE", ac[i].short_name);
     break;
   }
 
