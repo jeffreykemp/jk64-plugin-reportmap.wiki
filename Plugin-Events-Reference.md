@@ -91,7 +91,7 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.geoJson` = the GeoJSON document as a parsed JSON object
   * `this.data.features` = array of [google.maps.Data.Feature](https://developers.google.com/maps/documentation/javascript/reference/data#Data.Feature)s
-  * `this.data.filename` = the name of the file (if available) [PLANNED for v1.5]
+  * `this.data.filename` = the name of the file (if available) [added in v1.5]
 
 ### mapBoundsChanged
 
