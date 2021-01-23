@@ -217,13 +217,8 @@ You can add Dynamic Actions to respond to various events from the map.
   Added in Release 1.5. Fires when the map projection is changed. The event has the following attributes accessible via Javascript:
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
-  * `this.data.center` = the {lat, lng} of the center of the visible map
-  * `this.data.southwest` = the {lat, lng} of the south-west bound of the visible map
-  * `this.data.northeast` = the {lat, lng} of the north-east bound of the visible map
-  * `this.data.zoom` = the zoom level (0..23)
-  * `this.data.heading` = the heading (compass heading of aerial imagery, degrees clockwise from North)
-  * `this.data.tilt` = the tilt (0 or 45)
-  * `this.data.mapType` = the map type (roadmap, satellite, hybrid or terrain)
+
+  > Tip: call `$("#map_mymap").reportmap("instance").map.getProjection()` to get the [Projection](https://developers.google.com/maps/documentation/javascript/reference/image-overlay#Projection) object.
 
 ### mapRefreshed
 
