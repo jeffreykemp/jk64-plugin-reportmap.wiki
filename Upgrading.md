@@ -48,7 +48,7 @@ After installing v1.*x*, the two versions of the plugin can safely co-exist to g
 
    5. Convert any **Dynamic Actions** to respond to the equivalent event for the new (R1) plugin. The event names haven't changed, but you will need to explicitly change each of them to the new ("R1") actions - refer to [[Plugin Events Reference|Plugin-Events-Reference]] for more information.
 
-   6. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed. Consider using a Dynamic Action based on the **Report Google Map R1 Action** or **Report Google Map R1 Show Directions" plugins (if you installed them).
+   6. Re-implement features that have changed (for example, **Set Item ID on Click**); some features now require using a dynamic action on the plugin. Review the [[Plugin Attributes Reference|Plugin-Attributes-Reference]] for more information on each attribute that has been changed. Consider using a Dynamic Action based on the **Report Google Map R1 Action** or **Report Google Map R1 Show Directions** plugins (if you installed them).
 
    7. Delete the old map region.
 
