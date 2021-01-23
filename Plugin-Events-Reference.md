@@ -33,7 +33,6 @@ You can add Dynamic Actions to respond to various events from the map.
 * [selectFeature / unselectFeature](#selectfeature--unselectfeature) [v1.1]
 * [setGeometry](#setgeometry) [v1.1]
 * [spiderfy / unspiderfy](#spiderfy--unspiderfy) [v1.2]
-* [Appendix](#appendix)
 
 *NOTE:* make sure to set **Fire on Initialization** set to **No** on the Action for your dynamic actions; otherwise you will get javascript errors like "Cannot read property 'lat' of undefined TypeError: Cannot read property 'lat' of undefined".
 
@@ -45,10 +44,44 @@ You can add Dynamic Actions to respond to various events from the map.
   * `this.data.lat` = the Latitude of the address location
   * `this.data.lng` = the Longitude of the address location
   * `this.data.result` = the [GeocoderResult](https://developers.google.com/maps/documentation/javascript/reference#GeocoderResult) - this will be an object comprising the following attributes, among others:
-    * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`.
+    * `address_components` - an array of [GeocoderAddressComponent](https://developers.google.com/maps/documentation/javascript/reference#GeocoderAddressComponent), each consisting of an array of types (usually the first one is the most useful, e.g. "street_number"), a `short_name` and a `long_name`. See below for more details.
     * `formatted_address` - the formatted address string
 
-  Refer to the bottom of this page for some sample code for interpreting `this.data.result.address_components`.
+  **this.data.result.address_components**
+
+  The following javascript could be put in a dynamic action which would search for certain desired components from the address and put them in items on the page:
+```
+var components = this.data.result.address_components;
+
+for (i=0; i<components.length; i++) {
+
+  switch (components[i].types[0]) {
+  case "street_number" :
+    $s("P1_STREET_NUMBER", components[i].short_name);
+    break;
+  case "route" :
+    $s("P1_STREET_NAME", components[i].short_name);
+    break;
+  case "locality" :
+    $s("P1_LOCALITY", components[i].short_name);
+    break;
+  case "administrative_area_level_1" :
+    $s("P1_STATE", components[i].short_name);
+    $s("P1_STATE_NAME", components[i].long_name);
+    break;
+  case "country" :
+    $s("P1_COUNTRY", components[i].short_name);
+    $s("P1_COUNTRY_NAME", components[i].long_name);
+    break;
+  case "postal_code" :
+    $s("P1_POSTCODE", components[i].short_name);
+    break;
+  }
+
+}
+```
+
+   The various values that may be found in `types` may be found [here](https://developers.google.com/maps/documentation/geocoding/start#Types).
 
 ### addFeature / removeFeature
 
@@ -354,43 +387,3 @@ You can add Dynamic Actions to respond to various events from the map.
 
   * `this.data.map` = the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object
   * `this.data.markers` = an array of [google.maps.Marker](https://developers.google.com/maps/documentation/javascript/markers) objects that were spiderfied or unspiderfied
-
------
-
-### Appendix
-
-**this.data.result.address_components**
-
-The following javascript could be put in a dynamic action which would search for certain desired components from the address and put them in items on the page:
-```
-var components = this.data.result.address_components;
-
-for (i=0; i<components.length; i++) {
-
-  switch (components[i].types[0]) {
-  case "street_number" :
-    $s("P1_STREET_NUMBER", components[i].short_name);
-    break;
-  case "route" :
-    $s("P1_STREET_NAME", components[i].short_name);
-    break;
-  case "locality" :
-    $s("P1_LOCALITY", components[i].short_name);
-    break;
-  case "administrative_area_level_1" :
-    $s("P1_STATE", components[i].short_name);
-    $s("P1_STATE_NAME", components[i].long_name);
-    break;
-  case "country" :
-    $s("P1_COUNTRY", components[i].short_name);
-    $s("P1_COUNTRY_NAME", components[i].long_name);
-    break;
-  case "postal_code" :
-    $s("P1_POSTCODE", components[i].short_name);
-    break;
-  }
-
-}
-```
-
-   The various values that may be found in `types` may be found here: https://developers.google.com/maps/documentation/geocoding/start#Types
