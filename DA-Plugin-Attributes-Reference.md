@@ -83,9 +83,13 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
 
   This runs the [gotoAddress](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#gotoaddress) API for the address indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
 
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
+
 ## Get Address at Location
 
   This runs the [getAddressByPos](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#getaddressbypos) API for the lat/long indicated by the triggering element (e.g. an item on the page), a specified item on the page, a static value, a JavaScript expression, or jQuery selector.
+
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
 ## Place Marker
 
@@ -96,6 +100,8 @@ If you have installed the optional **JK64 Report Google Map R1 Action** plugin, 
   This runs the [geolocate](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#geolocate) API to search for the user device's location using navigator.geolocation.getCurrentPosition, if possible (and allowed by the user). This does not actually change the map on its own; you need to add an event handler to the map to respond to the [geolocate event](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Events-Reference#geolocate), e.g. to zoom or pan the map to the device's location.
 
   > TODO: this action was misnamed, it should be "Get Device Location".
+
+  > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
 ## Fit Bounds
 
