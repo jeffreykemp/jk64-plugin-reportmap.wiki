@@ -11,6 +11,8 @@ The following options require libraries loaded at page load, and may exhibit thi
 * [Language](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#language)
 * [Region](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#region)
 
-One workaround that can work in some cases is to change the order that the map regions are rendered. This takes advantage of the fact that the first map region that is rendered dictates which library gets loaded; if other maps on the page don't require any library they will be able to re-use the same Google Maps API loaded by the first map.
+Workaround #1: What can work in some cases is to change the order that the map regions are rendered. This takes advantage of the fact that the first map region that is rendered dictates which library gets loaded; if other maps on the page don't require any library they will be able to re-use the same Google Maps API loaded by the first map.
 
-The other alternative is to render each map in a separate page - e.g. in a popup page, or add navigation buttons or a menu to switch between different pages.
+Workaround #2: Add a selector (e.g. a select list, or checkboxes) that causes the page to only show one map at a time; when the user changes the value of the selector, reload the page so that the correct library for the desired map is loaded.
+
+Workaround #3: Render each map in a separate page - e.g. in a popup page, or add navigation buttons or a menu to switch between different pages.
