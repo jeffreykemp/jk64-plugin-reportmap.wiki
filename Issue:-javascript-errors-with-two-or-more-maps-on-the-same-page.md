@@ -2,7 +2,7 @@ When two or more map regions are rendered on the same page, depending on which v
 
 The browser console log will show errors like `"Uncaught TypeError: Cannot read property 'HeatmapLayer' of undefined"`.
 
-This is caused by a limitation of the plugin: only one copy of the Google Maps API will be loaded on page load; the first map rendered on the page (in region order) will dictate which libraries get loaded. If another map on the same page needs a library that was not loaded by the first map, they will fail.
+This is caused by a limitation of the plugin: only one copy of the Google Maps API will be loaded on page load; the first map rendered on the page (in region order) will dictate which library gets loaded. If another map on the same page needs a library that was not loaded by the first map, they will fail.
 
 The following options require libraries loaded at page load, and may exhibit this issue:
 
