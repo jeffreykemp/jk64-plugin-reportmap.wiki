@@ -1,3 +1,5 @@
+## Javascript errors with two or more maps on the same page
+
 When two or more map regions are rendered on the same page, depending on which visualisation or other options are chosen, one or more of the maps will not render correctly (or at all).
 
 The browser console log will show errors like `"Uncaught TypeError: Cannot read property 'HeatmapLayer' of undefined"`.
