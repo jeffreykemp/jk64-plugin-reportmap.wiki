@@ -22,7 +22,7 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 
 ## Dynamic Action Plugin: JK64 Report Google Map R1 Action
 
-* [[Plugin Attributes|da-plugin-attributes-reference]]
+* [[Plugin Attributes|Action-Plugin-Reference]]
 
 ### Release 1.0
 * Status: [Released Aug 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
