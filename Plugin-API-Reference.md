@@ -1,6 +1,6 @@
 To create custom interactions with a map on your page you have three options:
 
-1. Create dynamic actions using the [JK64 Report Google Map R1 Action plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) or the [JK64 Report Google Map R1 Directions plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Directions-Plugin-Attributes-Reference). This is usually the easiest method, although not all API calls listed on this page are supported.
+1. Create dynamic actions using the [[JK64 Report Google Map R1 Action]] or the [[JK64 Report Google Map R1 Directions]]. This is usually the easiest method, although not all API calls listed on this page are supported.
 
 2. Call any of the plugin API methods listed below. This may be more convenient if you are writing a lot of custom javascript.
 
