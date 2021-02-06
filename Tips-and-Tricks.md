@@ -1,5 +1,6 @@
 * [Add a Google Maps Layer to a map](#add-a-google-maps-layer-to-a-map)
 * [Geocode Search](#geocode-search) - find an address on the map
+* [Hide the Info Window](#hide-the-info-window) - programmatically hide the info window that pops up when the user clicks a pin
 
 # Add a Google Maps Layer to a map
 
@@ -62,3 +63,14 @@ In this example, we have a Country list (which is used to set the **Country** at
 If the user enters an address or location in the Search field, the map will pan to and zoom to the selected location. If Country was set, the search will be limited to that country (Note: the Country field refreshes the page on change). If the user clicks on the map, the (closest) address will be copied into the Address field.
 
 For more details, and sample code, check out the [DEMO](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Demo-Application).
+
+# Hide the Info Window
+
+When a user clicks a pin that has associated Information text, an info window pops up. If they click elsewhere on the map or on another pin, the window is removed.
+
+To remove the info window programmatically, execute the following javascript:
+
+    var m = $("#map_mymap").reportmap("instance");
+    if (m.infoWindow) m.infoWindow.close();
+
+(replace `mymap` with the Static ID of your map region).
