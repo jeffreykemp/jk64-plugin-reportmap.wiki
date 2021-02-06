@@ -20,15 +20,6 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
-## Dynamic Action Plugin: JK64 Report Google Map R1 Show Directions
-
-* [[Directions Plugin Reference|Directions-Plugin-Reference]]
-
-### Release 1.0
-* Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
-* Plugin Name: **JK64 Report Google Map R1 Show Directions**
-* Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_DIRECTIONS_DA**
-
 ## Useful external links:
 
 * [Google Maps JavaScript API Reference](https://developers.google.com/maps/documentation/javascript/reference)
