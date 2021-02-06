@@ -4,7 +4,7 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 
 * [Region Plugin: JK64 Report Google Map R1](#region-plugin-jk64-report-google-map-r1)
 * [[Dynamic Action Plugin: JK64 Report Google Map R1 Action|JK64-Report-Google-Map-R1-Action]]
-* [Dynamic Action Plugin: JK64 Report Google Map R1 Show Directions](#dynamic-action-plugin-jk64-report-google-map-r1-show-directions)
+* [[Dynamic Action Plugin: JK64 Report Google Map R1 Show Directions|JK64-Report-Google-Map-R1-Show-Directions]]
 
 ## Region Plugin: JK64 Report Google Map R1
 
