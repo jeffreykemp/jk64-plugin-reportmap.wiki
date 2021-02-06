@@ -194,7 +194,7 @@ Set these on the plugin region **Attributes**.
 
 ### Zoom Level on Click
 
-  When the user clicks on a map marker, or adds a new marker, zoom the map to this level (0..23). Set to blank to not zoom on click.
+  Zoom the map to this level (0..23) when the user clicks on a map marker, adds a new marker, or the [geolocate](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#geolocate) action finds the device location. Set to blank to not zoom on any of these events.
 
   See also: **Pan on click** below.
 
