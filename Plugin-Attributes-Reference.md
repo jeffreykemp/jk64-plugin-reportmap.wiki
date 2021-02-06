@@ -402,7 +402,7 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
 ### infoLayerFormatFn
 
-  TODO
+  Set this to a JavaScript function that will be called for each Info Layer. This is only applicable if Visualisation is InfoLayer (or the showInfoLayer option is true).
 
 ### markerFormatFn
 
@@ -447,15 +447,15 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
 ### showInfoLayer
 
-  TODO
+  If true, the `info` column is rendered directly in a div on the map at the location of the pin. This option is set to true if the Visualisation is set to InfoLayer.
 
 ### showInfoPopups
 
-  TODO
+  If true, when the user clicks on a pin, an Info Window will popup with the content of the `info` column rendered within it. This option is set to true if the Visualisation is any of the pin-type visualisation, false if the Visualisation is set to InfoLayer.
 
 ### showPins
 
-  TODO
+  If true, a pin is rendered at the location of each data point. This option is set to true if the Visualisation is any of the pin-type visualisation, false if the Visualisation is set to InfoLayer.
 
 ### spiderfier options
 
