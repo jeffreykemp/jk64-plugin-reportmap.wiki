@@ -1,1 +1,0 @@
-## [Multiple maps on same page with different options](Issue:-javascript-errors-with-two-or-more-maps-on-the-same-page)
