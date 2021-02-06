@@ -1,4 +1,6 @@
-# Add a Layer to a map
+* [Add a Google Maps Layer to a map](add-a-google-maps-layer-to-a-map)
+
+# Add a Google Maps Layer to a map
 
 This overlays a Google Maps Layer on the map, e.g.
 
