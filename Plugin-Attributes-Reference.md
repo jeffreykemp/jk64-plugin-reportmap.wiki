@@ -362,7 +362,9 @@ This option allows you to make scrolling more intuitive and less frustrating map
   Set this to run additional javascript code when the Google Map object has been instantiated. Use `this.map` to refer to the [google.maps.Map](https://developers.google.com/maps/documentation/javascript/reference/map#Map) object. For example, to hide most of the default UI elements that Google Maps renders on the map:
 
   ````
-  this.map.setOptions({"disableDefaultUI":true});
+  this.map.setOptions({
+      "disableDefaultUI": true
+  });
   ````
 
   You can overwrite some plugin attributes (including a lot of the options that may have been set declaratively) here as well, such as `this.options.maximumRows`, `this.options.rowsPerBatch`, `this.clickZoomLevel`, etc. - but not all options can be changed this way, if their effect on the plugin has already been set. Feel free to experiment and see.
@@ -402,46 +404,53 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
 ### infoLayerFormatFn
 
-  Set this to a JavaScript function that will be called for each Info Layer. This is only applicable if Visualisation is InfoLayer (or the showInfoLayer option is true).
+  Set this to a JavaScript function that will be called for each Info Layer. This is only applicable if Visualisation is InfoLayer (or the showInfoLayer option is true). For example:
+  ````
+  this.options.infoLayerFormatFn =
+      function(layer, marker) {
+      };
+  ````
 
 ### markerFormatFn
 
   Set this to a JavaScript function that will be called for each marker. It may be used to customise the format of the marker using whatever logic you may require. For example:
   ````
-  this.options.markerFormatFn = function(marker) {
+  this.options.markerFormatFn =
+      function(marker) {
 
-      // if id is even, change the icon to a circle; odd are squares
-      var iconUrl = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
-          + (marker.reportmapId % 2 == 0)
-          ? 'spotlight-waypoint-blue.png&scale=1.5'
-          : 'spotlight-waypoint-a.png&scale=1.5'
-      marker.icon = {
-          url: iconUrl,
-          anchor: new google.maps.Point(14,16)
-      };
+          // if id is even, change the icon to a circle; odd are squares
+          var iconUrl = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
+              + (marker.reportmapId % 2 == 0)
+              ? 'spotlight-waypoint-blue.png&scale=1.5'
+              : 'spotlight-waypoint-a.png&scale=1.5'
+          marker.icon = {
+              url: iconUrl,
+              anchor: new google.maps.Point(14,16)
+          };
 
-      // you can change other attributes of the marker as well
-      marker.title = marker.title.toUpperCase();
+          // you can change other attributes of the marker as well
+          marker.title = marker.title.toUpperCase();
     
-      // we can call google.maps.Marker object methods as well
-      marker.setOpacity(0.5);
+          // we can call google.maps.Marker object methods as well
+          marker.setOpacity(0.5);
 
-      if (marker.title == 'HOME') {
-          // we can shift the marker position
-          marker.setPosition( {lat: -31.82531, lng: 115.84366} );
-      }
-  }
+          if (marker.title == 'HOME') {
+              // we can shift the marker position
+              marker.setPosition( {lat: -31.82531, lng: 115.84366} );
+          }
+      };
   ````
 
   > The following feature is planned for v1.3
 
   If your logic needs to access the data from your query's "flex" fields, these may be accessed in the marker's data:
   ````
-  this.options.markerFormatFn = function(marker) {
-      if (marker.data.attr01 == 'hospital') {
-          marker.icon = 'https://maps.google.com/mapfiles/ms/icons/hospitals.png';
-      }
-  }
+  this.options.markerFormatFn =
+      function(marker) {
+          if (marker.data.attr01 == 'hospital') {
+              marker.icon = 'https://maps.google.com/mapfiles/ms/icons/hospitals.png';
+          }
+      };
   ````
   You can refer to the flex fields using `marker.data.attr01`, `marker.data.attr02`, ... `marker.data.attr10`. They will all be strings so if you need to do math on them you would convert them to numbers first (e.g. using `parseInt` or `parseFloat`).
 
@@ -519,21 +528,22 @@ These attributes are not set declaratively on the plugin. They can be set by add
   By default, features will be styled using the featureColor / featureColorSelected options. You can override the styling of the features by providing a JavaScript function that, given a feature object, returns a [google.maps.Data.StyleOptions](https://developers.google.com/maps/documentation/javascript/reference/data#Data.StyleOptions) object.
 
   ````
-  this.options.featureStyleFn = function(feature) {
-      var color;
-      if (feature.getProperty('isSelected')) {
-          color = "#de90c5";
-      } else if (feature.getProperty('attr01')=="xyzzy") {
-          color = "#eb4909";
-      } else {
-          color = "#d12a9c";
-      }
-      return /** @type {!google.maps.Data.StyleOptions} */({
-          fillColor    : color,
-          strokeColor  : color,
-          strokeWeight : 2
-      });
-  });
+  this.options.featureStyleFn =
+      function(feature) {
+          var color;
+          if (feature.getProperty('isSelected')) {
+              color = "#de90c5";
+          } else if (feature.getProperty('attr01')=="xyzzy") {
+              color = "#eb4909";
+          } else {
+              color = "#d12a9c";
+          }
+          return /** @type {!google.maps.Data.StyleOptions} */({
+              fillColor    : color,
+              strokeColor  : color,
+              strokeWeight : 2
+          });
+      };
   ````
 
 -----
