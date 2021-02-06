@@ -101,13 +101,13 @@ It is recommended to move the PL/SQL to the database. To do this, follow these s
 
 # Zoom to user's current location
 
-You can have the map automatically show the user's current location:
+You can have the map automatically show the user's current location, using either the action plugin, or your own custom JavaScript.
 
 1. **Method #1: use the action plugin**
 
-   This is the simplest method. You need to have installed the **JK64 Google Map R1 Action** plugin.
+   This is the simplest method. You need to have installed the [[JK64 Report Google Map R1 Action]] plugin.
 
-   Add a dynamic action to execute two actions, both using the **JK64 Google Map R1 Action** plugin.
+   Add a dynamic action to execute two actions:
 
    On the first action, set the Action to **Go to Device Location** (geolocate).
 
