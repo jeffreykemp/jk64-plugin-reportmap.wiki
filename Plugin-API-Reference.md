@@ -124,6 +124,8 @@ Most methods are invoked via the jQuery plugin, e.g.
 
   Search for the user device's location using `navigator.geolocation.getCurrentPosition`, if possible (and allowed by the user).
 
+  The map will be panned to bring the location into view. In addition, if the [Zoom Level on Click](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-Attributes-Reference#zoom-level-on-click) attribute is set, the map will zoom after the location is found.
+
   > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
   > The [DA plugin](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/DA-Plugin-Attributes-Reference) action "Go to Device Location" calls this method.
