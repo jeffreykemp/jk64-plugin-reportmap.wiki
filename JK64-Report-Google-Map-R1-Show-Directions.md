@@ -1,4 +1,11 @@
-If you have installed the optional **JK64 Report Google Map R1 Show Directions** plugin, you can use it to add a dynamic action that requests directions and illustrates them on the map plugin region.
+## Dynamic Action Plugin: JK64 Report Google Map R1 Show Directions
+
+If you have installed this optional plugin, you can use it to add a dynamic action that requests directions and illustrates them on the map plugin region.
+
+### Release 1.0
+* Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+* Plugin Name: **JK64 Report Google Map R1 Show Directions**
+* Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_DIRECTIONS_DA**
 
   > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
 
