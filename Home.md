@@ -17,6 +17,7 @@ In addition, companion Dynamic Action plugins may be installed to be used in con
 * [[Plugin API|plugin-api-reference]]
 * [[Upgrading from an earlier version|Upgrading]]
 * [[Known Issues]]
+* [[Tips and Tricks]]
 
 ### Release 1.5
 * Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
