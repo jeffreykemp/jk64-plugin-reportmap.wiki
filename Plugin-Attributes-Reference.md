@@ -424,25 +424,25 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
   The MapOverlay object provides the following interface:
 
-      `layer.pos` = get or set the marker position for the info layer; the content will not be scaled
-      `layer.bounds` = get or set the bounds for the info layer; the content will be scaled to match this range of lat,lng coordinates (e.g. to show a map image on top of the map)
-      `layer.content` = get or set the content of the info layer div
-      `layer.div` = returns a reference to the info layer div container
-      `layer.options` = get or set the options for the layer:
-          ````
-          {
-              horizontalAlign  : "left" / "center" / "right" (pos only)
-              verticalAlign    : "top" / "middle" / "bottom" (pos only)
-              horizontalOffset : pixel offset (x) (pos only)
-              verticalOffset   : pixel offset (y) (pos only)
-              minZoom          : (0..23) hide if zoomed out past this level
-              maxZoom          : (0..23) hide if zoomed in past this level
-              onClickHandler   : function to call if overlay clicked (set to null to stop the info layer responding to clicks)
-          }
-          ````
-      `layer.hide()` = hide the info layer
-      `layer.show()` = show the info layer
-      `layer.toggle()` = hide or show the info layer
+  * `layer.pos` = get or set the marker position for the info layer; the content will not be scaled
+  * `layer.bounds` = get or set the bounds for the info layer; the content will be scaled to match this range of lat,lng coordinates (e.g. to show a map image on top of the map)
+  * `layer.content` = get or set the content of the info layer div
+  * `layer.div` = returns a reference to the info layer div container
+  * `layer.options` = get or set the options for the layer:
+     ````
+     {
+         horizontalAlign  : "left" / "center" / "right" (pos only)
+         verticalAlign    : "top" / "middle" / "bottom" (pos only)
+         horizontalOffset : pixel offset (x) (pos only)
+         verticalOffset   : pixel offset (y) (pos only)
+         minZoom          : (0..23) hide if zoomed out past this level
+         maxZoom          : (0..23) hide if zoomed in past this level
+         onClickHandler   : function to call if overlay clicked (set to null to stop the info layer responding to clicks)
+     }
+     ````
+  * `layer.hide()` = hide the info layer
+  * `layer.show()` = show the info layer
+  * `layer.toggle()` = hide or show the info layer
 
 ### markerFormatFn
 
