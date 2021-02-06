@@ -20,7 +20,7 @@ The plugin uses the positional order of the columns in your query. See below for
 
 ### **PL/SQL Function Body returning SQL Query**
 
-The PL/SQL function must return a SQL Query that conforms to the same rules as per SQL Query. See below for examples.
+The PL/SQL function must return a SQL query string that conforms to the same rules as per SQL Query. See below for examples.
 
 ## SQL Query Examples
 
@@ -69,15 +69,6 @@ The PL/SQL function must return a SQL Query that conforms to the same rules as p
 
   > By default, any special characters (such as < and >) will be escaped prior to loading into the map. If your application requires the original data to be preserved, set the plugin attribute **Escape special characters** to No.
 
-* **Heatmap**
-
-  > This query structure is required if you use Visualisation **Heatmap**.
-
-  ````
-  SELECT lat, lng, weight
-  FROM mydata;
-  ````
-
 * **Get only the data within a certain distance from a chosen point**
 
   ````
@@ -108,6 +99,15 @@ The PL/SQL function must return a SQL Query that conforms to the same rules as p
                    ,sdo_ordinates => null)
                ,tol   => 0.0001 /*metres*/
                ,unit  => 'unit=KM') < :p1_radius)
+  ````
+
+* **Heatmap**
+
+  > This query structure is required if you use Visualisation **Heatmap**.
+
+  ````
+  SELECT lat, lng, weight
+  FROM mydata;
   ````
 
 * **geoJson** [v1.3]
