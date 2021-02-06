@@ -31,7 +31,7 @@ This region plugin for Oracle Application Express renders a Google Map, showing 
 
 ## Dynamic Action Plugin: JK64 Report Google Map R1 Show Directions
 
-* [[Plugin Attributes|directions-plugin-attributes-reference]]
+* [[Directions Plugin Reference|Directions-Plugin-Reference]]
 
 ### Release 1.0
 * Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
