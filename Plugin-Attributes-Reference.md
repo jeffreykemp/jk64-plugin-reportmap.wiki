@@ -404,12 +404,45 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
 ### infoLayerFormatFn
 
-  Set this to a JavaScript function that will be called for each Info Layer. This is only applicable if Visualisation is InfoLayer (or the showInfoLayer option is true). For example:
+  Set this to a JavaScript function that will be called for each Info Layer. This is only applicable if Visualisation is InfoLayer (or the [showInfoLayer](#showinfolayer) option is true). For example:
   ````
   this.options.infoLayerFormatFn =
       function(layer, marker) {
+
+          //layer points to a MapOverlay object
+          layer.options.verticalAlign = "bottom";
+          layer.options.horizontalOffset = -10; //pixels
+          layer.options.minZoom = 2; // hide the info layer if zoomed out past this level
+
+          //marker points to the marker info object
+          if (marker.data.name == "HOME") {
+              layer.options.div.classList.add("homestyle");
+          }
+
       };
   ````
+
+  The MapOverlay object provides the following interface:
+
+  `layer.pos` = get or set the marker position for the info layer; the content will not be scaled
+  `layer.bounds` = get or set the bounds for the info layer; the content will be scaled to match this range of lat,lng coordinates (e.g. to show a map image on top of the map)
+  `layer.content` = get or set the content of the info layer div
+  `layer.div` = returns a reference to the info layer div container
+  `layer.options` = get or set the options for the layer:
+      ````
+      {
+          horizontalAlign  : "left" / "center" / "right" (pos only)
+          verticalAlign    : "top" / "middle" / "bottom" (pos only)
+          horizontalOffset : pixel offset (x) (pos only)
+          verticalOffset   : pixel offset (y) (pos only)
+          minZoom          : (0..23) hide if zoomed out past this level
+          maxZoom          : (0..23) hide if zoomed in past this level
+          onClickHandler   : function to call if overlay clicked (set to null to stop the info layer responding to clicks)
+      }
+      ````
+  `layer.hide()` = hide the info layer
+  `layer.show()` = show the info layer
+  `layer.toggle()` = hide or show the info layer
 
 ### markerFormatFn
 
