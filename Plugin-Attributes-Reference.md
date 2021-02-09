@@ -453,7 +453,7 @@ These attributes are not set declaratively on the plugin. They can be set by add
 
           // if id is even, change the icon to a circle; odd are squares
           var iconUrl = 'https://mt.googleapis.com/vt/icon/name=icons/spotlight/'
-              + (marker.reportmapId % 2 == 0)
+              + (marker.data.id % 2 == 0)
               ? 'spotlight-waypoint-blue.png&scale=1.5'
               : 'spotlight-waypoint-a.png&scale=1.5'
           marker.icon = {
