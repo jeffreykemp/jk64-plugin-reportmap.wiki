@@ -1,13 +1,13 @@
 The following are known issues that have been encountered, with workarounds presented where possible. No fixes are expected.
 
-* [Javascript errors with two or more maps on the same page](#javascript-errors-with-two-or-more-maps-on-the-same-page)
+* [Problems with two or more maps on the same page](#problems-with-two-or-more-maps-on-the-same-page)
 * [Some browsers show [object Object] error page](#some-browsers-show-object-object-error-page)
 
-## Javascript errors with two or more maps on the same page
+## Problems with two or more maps on the same page
 
 When two or more map regions are rendered on the same page, depending on which visualisation or other options are chosen, one or more of the maps will not render correctly (or at all).
 
-The browser console log will show errors like `"Uncaught TypeError: Cannot read property 'HeatmapLayer' of undefined"`.
+The browser console log *may* show errors like `"Uncaught TypeError: Cannot read property 'HeatmapLayer' of undefined"`. Alternatively, the map tiles might simply not show up or be "all grey".
 
 This is caused by a limitation of the plugin: only one copy of the Google Maps API will be loaded on page load; the first map rendered on the page (in region order) will dictate which API options get loaded. If another map on the same page needs an option that was not loaded by the first map, they will fail.
 
