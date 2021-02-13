@@ -125,5 +125,3 @@ You can have the map automatically show the user's current location, using eithe
        $("#map_mymap").reportmap("instance").map.setZoom(15);
 
 This will smoothly pan the map to the user's current location (if known) and zoom to the specified zoom level.
-
-> **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
