@@ -1,4 +1,5 @@
 * [Add a Google Maps Layer to a map](#add-a-google-maps-layer-to-a-map)
+* [Faceted Search](#faceted-search)
 * [Geocode Search](#geocode-search) - find an address on the map
 * [Hide the Info Window](#hide-the-info-window) - programmatically hide the info window that pops up when the user clicks a pin
 * [Move the PL/SQL to the database](#move-the-plsql-to-the-database) - may improve performance on page load
@@ -54,7 +55,35 @@ This overlays a Google Maps Layer on the map, e.g.
 
 For more details, and sample code, check out the **[DEMO](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Demo-Application)**.
 
-## Geocode Search
+# Faceted Search
+
+To integrate a facet search region with the map, you must manually add suitable predicates to the SQL Query used for the map, and add a dynamic action to refresh the map whenever the user changes a facet filter.
+
+1. Add a **classic report** to the page with the SQL query used for the map.
+
+2. Add a **Faceted Search** region to the page, linked to the classic report. Add one or more facets, e.g. `P1_STATE`.
+   Note that a facet item based on a **Checkbox Group** may be set to multiple values; these will be represented in colon delimited form, e.g. `'WA:NSW:VIC'`
+
+3. On the **ReportMap plugin region**, add predicates to the **SQL Query** so that it only shows pins that match the facet criteria. For example:
+
+       select l.lat, l.lng, l.name, l.id
+       from mylocations l
+       where (instr(':' || :P1_STATE || ':', ':' || l.state || ':') > 0
+              or :P1_STATE is null);
+
+   The form of the predicate may differ depending on the type of facet used.
+
+4. On the **ReportMap plugin region**, add each facet item to the **Page Items to Submit**, e.g. `P1_STATE`.
+
+5. On the **Faceted Search** region, add a Dynamic Action on the event **Facets Change** that runs the **Refresh** action on the map region.
+
+If you wish to hide the classic report region (i.e. just show the Faceted Search and the map regions):
+
+1. Set the Static ID attribute on the classic report region, e.g. `reportHidden`
+
+2. Set the page CSS Inline property to `#reportHidden { display: none; }` using the static ID used for the report
+
+# Geocode Search
 
 > **PRE-REQUISITE:** to use Geocoding you must enable the **Geocoding API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/geocoding to enable the Geocoding API.
 
