@@ -7,6 +7,8 @@
 
 # Add a Google Maps Layer to a map
 
+![Google Map bicycling layer](https://github.com/jeffreykemp/jk64-plugin-reportmap/raw/master/demo_src/images/bicycling_layer.png)
+
 This overlays a Google Maps Layer on the map, e.g.
 
 * Traffic: red lines where traffic is currently heavy
@@ -56,6 +58,8 @@ This overlays a Google Maps Layer on the map, e.g.
 For more details, and sample code, check out the **[DEMO](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Demo-Application)**.
 
 # Faceted Search
+
+![Map integrated with Faceted Search](https://github.com/jeffreykemp/jk64-plugin-reportmap/raw/master/demo_src/images/faceted_search.png)
 
 To integrate a facet search region with the map, you must manually add suitable predicates to the SQL Query used for the map, and add a dynamic action to refresh the map whenever the user changes a facet filter.
 
