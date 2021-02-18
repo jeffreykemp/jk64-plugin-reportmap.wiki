@@ -1,5 +1,5 @@
-* [Add a Google Maps Layer to a map](#add-a-google-maps-layer-to-a-map)
-* [Faceted Search](#faceted-search)
+* [Add a Google Maps Layer to a map](#add-a-google-maps-layer-to-a-map) - show the Traffic, Transit or Bicycling layer on the map
+* [Faceted Search](#faceted-search) - integrate the map with Faceted Search
 * [Geocode Search](#geocode-search) - find an address on the map
 * [Hide the Info Window](#hide-the-info-window) - programmatically hide the info window that pops up when the user clicks a pin
 * [Move the PL/SQL to the database](#move-the-plsql-to-the-database) - may improve performance on page load
