@@ -83,9 +83,9 @@ To integrate a facet search region with the map, you must manually add suitable 
 
 If you wish to hide the classic report region (i.e. just show the Faceted Search and the map regions):
 
-1. Set the Static ID attribute on the classic report region, e.g. `reportHidden`
+1. Set the **Static ID** attribute on the classic report region, e.g. `reportHidden`
 
-2. Set the page CSS Inline property to `#reportHidden { display: none; }` using the static ID used for the report
+2. Set the page **CSS Inline** to `#reportHidden { display: none; }` using the static ID used for the report
 
 # Geocode Search
 
