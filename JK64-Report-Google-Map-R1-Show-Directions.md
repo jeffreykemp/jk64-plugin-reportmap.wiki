@@ -2,24 +2,25 @@
 
 If you have installed this optional plugin, you can use it to add a dynamic action that requests directions and illustrates them on the map plugin region.
 
+  > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
+
+  > Directions can alternatively be requested using your own JavaScript code but it's easier (and more future-proof) to use the Dynamic Action plugin.
+
 ### Release 1.0
 * Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
 * Plugin Name: **JK64 Report Google Map R1 Show Directions**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_DIRECTIONS_DA**
 
-  > **PRE-REQUISITE:** to use Directions you must enable the **Directions API** on your Google Cloud Platform project. Read "Getting started" at https://developers.google.com/maps/documentation/javascript/directions to enable the Directions API.
-
-  > Directions can alternatively be requested using your own JavaScript code but it's easier (and more future-proof) to use the Dynamic Action plugin.
-
-  * [Source Type](#source-type)
-    * [Page Item](#page-item)
-    * [jQuery Selector](#jquery-selector)
-    * [JavaScript Expression](#javascript-expression)
-    * [Static Value](#static-value)
-  * [Origin](#origin)
-  * [Destination](#destination)
-  * [Travel Mode](#travel-mode)
-  * [Affected Elements](#affected-elements)
+### Attributes
+* [Source Type](#source-type)
+  * [Page Item](#page-item)
+  * [jQuery Selector](#jquery-selector)
+  * [JavaScript Expression](#javascript-expression)
+  * [Static Value](#static-value)
+* [Origin](#origin)
+* [Destination](#destination)
+* [Travel Mode](#travel-mode)
+* [Affected Elements](#affected-elements)
 
 ----
 
