@@ -4,8 +4,8 @@ If you have installed this optional plugin, you can use it to add dynamic action
 
 > These actions can alternatively be implemented using your own JavaScript code but it's easier (and more future-proof) to use the Dynamic Action plugin.
 
-## Release 1.0
-* Status: [Released Aug 2020](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+## Release 1.1
+* Status: [Released Dec 2023](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
 * Plugin Name: **JK64 Report Google Map R1 Action**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_DA_R1**
 
