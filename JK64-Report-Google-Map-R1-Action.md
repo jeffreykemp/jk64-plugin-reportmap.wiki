@@ -37,6 +37,7 @@ If you have installed this optional plugin, you can use it to add dynamic action
   * [Load GeoJSON](#load-geojson)
   * [Delete All Features](#delete-all-features)
   * [Delete Selected Features](#delete-selected-features)
+  * [Click](#click)
   * [Show Message](#show-message)
   * [Hide Message](#hide-message)
 
@@ -144,6 +145,10 @@ If you have installed this optional plugin, you can use it to add dynamic action
 ## Delete Selected Features
 
   This runs the [deleteSelectedFeatures](https://github.com/jeffreykemp/jk64-plugin-reportmap/wiki/Plugin-API-Reference#deleteselectedfeatures) API to remove any selected GeoJSON features from the map. The user can select one or more features by first clicking on them.
+
+## Click
+
+  Search the report for a pin by its ID value, and "click" it.
 
 ## Show Message
 
