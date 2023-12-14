@@ -19,8 +19,8 @@ In addition, companion Dynamic Action plugins may be installed to be used in con
 * [[Known Issues]]
 * [[Tips and Tricks]]
 
-### Release 1.5
-* Status: [Released Jan 2021](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
+### Release 1.6
+* Status: [Released Dec 2023](https://github.com/jeffreykemp/jk64-plugin-reportmap/releases/latest)
 * Plugin Name: **JK64 Report Google Map R1**
 * Internal Name: **COM.JK64.REPORT_GOOGLE_MAP_R1**
 
